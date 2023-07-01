@@ -1,0 +1,108 @@
+Red Hat Enterprise Linux Setup Note
+========================================================================
+
+Initial Setup
+------------------------------------------------------------------------
+
+### Installer Selection
+
+ * Language & Keyboard
+   * Japanese
+ * Software Selection
+   * Server with GUI
+   * Debugging Tools
+   * Perfoemance Tools
+   * Development Tools
+
+### Optional: Enable Proxy
+
+```bash
+sudo vim /etc/environment
+# set *_proxy environmental variables
+```
+
+### Enable Subscription
+
+```bash
+sudo hostnamectl set-hostname HOSTNAME
+sudo subscription-manager config --server.proxy_hostname=PROXY_HOST --server.proxy_port=PROXY_PORT
+sudo subscription-manager register
+sudo subscription-manager attach
+```
+
+### Prepare Essential Utils
+
+```bash
+sudo dnf install -y vim tmux zsh
+```
+
+### Enable Automatic Update
+
+```bash
+sudo dnf install -y dnf-automatic
+```
+
+```bash
+sudo dnf /etc/dnf/automatic.conf
+```
+
+```bash
+sudo systemctl enable --now dnf-automatic.timer
+```
+
+### Enable Time Syncing
+
+```bash
+sudo dnf install -y chrony
+```
+
+```bash
+sudo vim /etc/chrony/chrony.conf
+# => modify ntp server(s)
+```
+
+```bash
+sudo systemctl enable chronyd
+sudo systemctl restart chronyd
+sudo chronyc -a makestep
+```
+
+### Optional: Install Root CA Certificates
+
+Place certs under `/etc/pki/ca-trust/source/anchors/`.
+
+Then,
+
+```
+sudo update-ca-trust extract
+```
+
+### Optional: Update Folder Names
+
+```bash
+LANG=C xdg-user-dirs-gtk-update
+```
+
+### Optional: Install Network Filesystems
+
+```bash
+sudo dnf install -y cifs-utils nfs-utils
+```
+
+### Optional: Enable Cockpit Web Console
+
+```bash
+sudo dnf install -y cockpit
+sudo systemctl enable --now cockpit
+```
+
+### Refresh dnf packages
+
+```bash
+sudo dnf update -y; sudo dnf autoremove -y
+```
+
+Console Applications
+------------------------------------------------------------------------
+
+See: [Ubuntu Setup Note](Ubuntu.md).

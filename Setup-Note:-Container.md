@@ -1,0 +1,107 @@
+Container Setup Note
+========================================================================
+
+Installation
+------------------------------------------------------------------------
+
+### Daemon Setup
+
+See:
+
+* https://docs.docker.com/engine/install/
+* https://podman.io/docs/installation
+* https://kubernetes.io/ja/docs/setup/production-environment/tools/kubeadm/install-kubeadm/
+
+### Client Setup
+
+For macOS, do:
+
+```bash
+brew install \
+  docker-completion \
+  docker-compose-completion \
+  docker-machine-completion \
+  packer-completion \
+  vagrant-completion
+```
+
+Docker Configuration
+------------------------------------------------------------------------
+
+### Proxy Configuration
+
+```bash
+mkdir -p /etc/systemd/system/docker.service.d
+vim /etc/systemd/system/docker.service.d/http-proxy.conf
+```
+
+```
+[Service]
+EnvironmentFile=/etc/environment
+```
+
+### Daemon Configuration
+
+```bash
+vim /etc/docker/daemon.json
+```
+
+```
+{
+  "log-driver": "json-file",
+  "log-opts": {
+    "max-size": "100m"
+  },
+  "registry-mirrors": ["http://DOCKER_REGISTRY_MIRROR/"],
+  "insecure-registries": ["http://DOCKER_REGISTRY_MIRROR/"]
+}
+```
+
+```bash
+systemctl daemon-reload
+systemctl restart docker
+```
+
+See also:
+
+ * https://docs.docker.com/config/daemon/systemd/
+ * https://docs.docker.com/registry/recipes/mirror/
+ * https://docs.docker.com/registry/insecure/
+ * https://docs.docker.com/config/containers/logging/json-file/
+ * https://docs.docker.com/engine/reference/commandline/dockerd/
+ 
+### Client configuration
+
+```bash
+mkdir -p /root/.docker
+vim /root/.docker/config.json
+```
+
+```
+{
+  "proxies": {
+    "default": {
+      "httpProxy": "http://HOST:PORT",
+      "httpsProxy": "http://HOST:PORT",
+      "ftpProxy": "http://HOST:PORT",
+      "noProxy": "NO_PROXY_HOSTS"
+    }
+  }
+}
+```
+
+See also:
+
+ * https://docs.docker.com/network/proxy/
+
+Workarounds
+------------------------------------------------------------------------
+
+For Docker on WSL2 only.
+
+```bash
+sudo update-alternatives --config iptables
+# select 1
+```
+
+* https://patrickwu.space/2021/03/09/wsl-solution-to-native-docker-daemon-not-starting/

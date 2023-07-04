@@ -97,7 +97,11 @@ See also:
 Workarounds
 ------------------------------------------------------------------------
 
-For Docker on WSL2 only.
+### WSL2
+
+Enable systemd.
+
+* <https://learn.microsoft.com/ja-jp/windows/wsl/wsl-config>
 
 ```bash
 sudo update-alternatives --config iptables

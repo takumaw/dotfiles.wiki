@@ -8,9 +8,8 @@ Installation
 
 See:
 
-* https://docs.docker.com/engine/install/
-* https://podman.io/docs/installation
-* https://kubernetes.io/ja/docs/setup/production-environment/tools/kubeadm/install-kubeadm/
+* <https://docs.docker.com/engine/install/>
+* <https://kubernetes.io/ja/docs/setup/production-environment/tools/kubeadm/install-kubeadm/>
 
 ### Client Setup
 
@@ -58,6 +57,7 @@ vim /etc/docker/daemon.json
 ```
 
 ```bash
+systemctl enable --now docker
 systemctl daemon-reload
 systemctl restart docker
 ```

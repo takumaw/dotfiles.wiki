@@ -180,6 +180,7 @@ brew install \
 
 ```bash
 brew install \
+  keyring \
   pipx
 ```
 

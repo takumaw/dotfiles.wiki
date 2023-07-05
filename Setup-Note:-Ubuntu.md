@@ -235,6 +235,8 @@ sudo apt install -y \
 ```bash
 sudo apt install -y \
   pipx \
+  python3-keyring \
+  python3-keyrings.alt \
   python3-pip \
   python3-venv
 ```

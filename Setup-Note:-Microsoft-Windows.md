@@ -51,6 +51,10 @@ Run on PowerShell in Priviledged mode:
 wsl --update
 ```
 
+This also enables WSLg.
+
+* <https://github.com/microsoft/wslg>
+
 If you are behind WSUS, see:
 
 * <https://community.spiceworks.com/how_to/138033-wsus-bypass-to-windows-updates-online>

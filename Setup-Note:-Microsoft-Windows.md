@@ -30,13 +30,13 @@ See:
 
 * <https://learn.microsoft.com/ja-jp/windows/package-manager/winget/>
 
-### Enabling Hyper-V
+### Enable Hyper-V
 
 See:
 
 * <https://learn.microsoft.com/ja-jp/virtualization/hyper-v-on-windows/quick-start/enable-hyper-v>
 
-### Install WSL2
+### Enable WSL2
 
 See:
 
@@ -83,16 +83,40 @@ See:
 ```bash
 sudo add-apt-repository ppa:wslutilities/wslu
 sudo apt update
-sudo apt install wslu
+sudo apt install -y wslu
 ```
 
 See:
 
 * <https://wslutiliti.es/wslu/install.html>
 
-### Enabling WSL2 to Hyper-V machines access
+### Disabling newer kernel warning
 
-From Task Scheduler, run the command below on PowerShell (Priviledged mode):
+Put `/etc/needrestart/conf.d/kernelhints.conf` on Ubuntu:
+
+```
+$nrconf{kernelhints} = -1;
+```
+
+See also:
+
+* <https://serverfault.com/questions/743707/how-to-disable-the-newer-kernel-warning-in-debian-jessie>
+
+### Enable Ubuntu Automatic Update
+
+On the Task Scheduler, define a task to run the command below on PowerShell (in Priviledged mode):
+
+```powershell
+wsl --distribution Ubuntu --user root --cd ~ -- /bin/zsh -c " sudo apt update; sudo apt upgrade -y; sudo apt autoremove -y; sudo apt autoclean"
+```
+
+See also:
+
+* <https://gist.github.com/takumaw/eaa751aa41a3ba5dbd941b45b659df6e>
+
+### Enable WSL2-Hyper-V access
+
+On the Task Scheduler, define a task to run the command below on PowerShell (in Priviledged mode):
 
 ```powershell
 wsl --distribution Ubuntu --user root --cd ~ -- true
@@ -106,29 +130,12 @@ See also:
 * <http://ogawa.s18.xrea.com/tdiary/20201208p01.html>
 * <https://gist.github.com/takumaw/693f1e1071ed3b0f79d981c7c4ec7866>
 
-### Enable WSL2 Ubuntu's Automatic Update
+### Allow firewall to access to the Internet from WSL
 
-From Task Scheduler, run the command below on PowerShell (Priviledged mode):
+See:
 
-```powershell
-wsl --distribution Ubuntu --user root --cd ~ -- /bin/zsh -c "sudo apt update; sudo apt upgrade -y; sudo apt autoremove -y; sudo apt autoclean"
-```
-
-See also:
-
-* <https://gist.github.com/takumaw/eaa751aa41a3ba5dbd941b45b659df6e>
-
-### Disabling newer kernel warning
-
-Put `/etc/needrestart/conf.d/kernelhints.conf` on Ubuntu:
-
-```
-$nrconf{kernelhints} = -1;
-```
-
-See also:
-
-* <https://serverfault.com/questions/743707/how-to-disable-the-newer-kernel-warning-in-debian-jessie>
+* <https://learn.microsoft.com/en-my/windows/wsl/faq#why-do-i-not-have-internet-access-from-wsl->
+* <https://knowledge.broadcom.com/external/article/250344/windows-subsystem-for-linux-v2-windows.html>
 
 Console Applications
 ------------------------------------------------------------------------

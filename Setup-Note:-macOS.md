@@ -22,16 +22,6 @@ sudo vim /etc/pam.d/sudo
 auth       sufficient     pam_tid.so
 ```
 
-### Make sudo to ask password everytime
-
-```bash
-sudo visudo
-```
-
-```
-Defaults        timestamp_timeout=0
-```
-
 ### Install Xcode Command Line Tools
 
 ```bash

@@ -150,7 +150,7 @@ brew install \
 ```bash
 brew install \
   mysql \
-  postgresql \
+  postgresql@15 \
   sqlite
 ```
 
@@ -192,7 +192,7 @@ brew install \
 ### Java-specific
 
 ```bash
-brew install --cask temurin8
+brew install --cask temurin17
 ```
 
 ```bash

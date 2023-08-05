@@ -319,7 +319,6 @@ Graphical Applications
  * DaisyDisk
  * MacUpdater
  * The Unarchiver
- * TripMode
 
 ### Development
 
@@ -328,13 +327,11 @@ Graphical Applications
  * DBeaver
  * Docker Desktop for Mac
  * Electron Fiddle
- * Emacs
  * iTerm2
  * JamWiFi
  * JetBrains DataGrip
  * JetBrains IntelliJ IDEA
  * JetBrains PyCharm
- * MacVim
  * Micsoroft Visual Studio
  * Micsoroft Visual Studio Code
  * MongoDB Compass

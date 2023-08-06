@@ -286,7 +286,6 @@ Graphical Applications
 ### Office & Documents
 
  * LibreOffice
- * LyX
  * MacTeX
  * Mendeley Reference Manager
  * Microsoft Office
@@ -315,20 +314,15 @@ Graphical Applications
  * Amphetamine
  * AppCleaner
  * balenaEtcher
- * Battery Monitor
- * DaisyDisk
  * MacUpdater
- * The Unarchiver
 
 ### Development
 
  * Burp Suite
  * Cyberduck
  * DBeaver
- * Docker Desktop for Mac
+ * Docker Desktop
  * Electron Fiddle
- * iTerm2
- * JamWiFi
  * JetBrains DataGrip
  * JetBrains IntelliJ IDEA
  * JetBrains PyCharm
@@ -337,7 +331,6 @@ Graphical Applications
  * MongoDB Compass
  * Sourcetree
  * VMware Fusion
- * WiFi Explorer
  * Wireshark
  * Xcode
  * XQuartz

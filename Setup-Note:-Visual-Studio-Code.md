@@ -5,6 +5,7 @@ Must-have Extensions
 ------------------------------------------------------------------------
 
  * Ansible <https://marketplace.visualstudio.com/items?itemName=redhat.ansible>
+ * Black Formatter <https://marketplace.visualstudio.com/items?itemName=ms-python.black-formatter>
  * C/C++ <https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools>
  * C/C++ Extension Pack <https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-extension-pack>
  * C/C++ Themes <https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-themes>
@@ -14,6 +15,7 @@ Must-have Extensions
  * Doxygen Documentation Generator <https://marketplace.visualstudio.com/items?itemName=cschlosser.doxdocgen>
  * EditorConfig for VS Code <https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig>
  * ESLint <https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint>
+ * Git Graph <https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph>
  * GitHub Actions <https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-github-actions>
  * GitHub Copilot <https://marketplace.visualstudio.com/items?itemName=GitHub.copilot>
  * GitHub Pull Requests and Issues <https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github>

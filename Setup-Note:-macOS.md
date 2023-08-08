@@ -339,7 +339,7 @@ Graphical Applications
 
  * Isabelle/HOL
 
-Automater Snippets
+Automater Apps & Workflows
 ------------------------------------------------------------------------
 
 ### Reset Launchpad Layout
@@ -347,3 +347,9 @@ Automater Snippets
 ```bash
 /usr/bin/defaults write com.apple.dock ResetLaunchPad -bool true; /usr/bin/killall Dock
 ```
+
+### Launch Terminal
+
+See:
+
+* <https://dev.to/chanyayun/set-up-keyboard-shortcut-to-open-terminal-in-mac-47f5>

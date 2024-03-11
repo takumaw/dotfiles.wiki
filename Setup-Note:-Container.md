@@ -58,7 +58,7 @@ vim /etc/docker/daemon.json
       "base": "10.0.0.0/16",
       "size": 24
     }
-  ],ZZ
+  ],
   "max-concurrent-downloads": 10,
   "max-concurrent-uploads": 10,
   "registry-mirrors": [

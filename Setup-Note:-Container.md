@@ -51,8 +51,19 @@ vim /etc/docker/daemon.json
   "log-opts": {
     "max-size": "100m"
   },
-  "registry-mirrors": ["http://DOCKER_REGISTRY_MIRROR/"],
-  "insecure-registries": ["http://DOCKER_REGISTRY_MIRROR/"]
+  "registry-mirrors": [
+    "http://DOCKER_REGISTRY_MIRROR/"
+  ],
+  "insecure-registries": [
+    "http://DOCKER_REGISTRY_MIRROR/"
+  ],
+  "bip": "10.0.0.1/24",
+  "default-address-pools": [
+    {
+      "base": "10.0.0.0/16",
+      "size": 24
+    }
+  ]
 }
 ```
 

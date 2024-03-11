@@ -51,18 +51,24 @@ vim /etc/docker/daemon.json
   "log-opts": {
     "max-size": "100m"
   },
-  "registry-mirrors": [
-    "http://DOCKER_REGISTRY_MIRROR/"
-  ],
-  "insecure-registries": [
-    "http://DOCKER_REGISTRY_MIRROR/"
-  ],
+  "live-restore": true,
   "bip": "10.0.0.1/24",
   "default-address-pools": [
     {
       "base": "10.0.0.0/16",
       "size": 24
     }
+  ],ZZ
+  "max-concurrent-downloads": 10,
+  "max-concurrent-uploads": 10,
+  "http-proxy": "http://MY_PROXY:8080",
+  "https-proxy": "http://MY_PROXY:8080",
+  "no-proxy": "MY_HOST1,MY_HOST2",
+  "registry-mirrors": [
+    "http://DOCKER_REGISTRY_MIRROR/"
+  ],
+  "insecure-registries": [
+    "http://DOCKER_REGISTRY_MIRROR/"
   ]
 }
 ```

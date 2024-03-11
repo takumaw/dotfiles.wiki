@@ -61,9 +61,6 @@ vim /etc/docker/daemon.json
   ],ZZ
   "max-concurrent-downloads": 10,
   "max-concurrent-uploads": 10,
-  "http-proxy": "http://MY_PROXY:8080",
-  "https-proxy": "http://MY_PROXY:8080",
-  "no-proxy": "MY_HOST1,MY_HOST2",
   "registry-mirrors": [
     "http://DOCKER_REGISTRY_MIRROR/"
   ],

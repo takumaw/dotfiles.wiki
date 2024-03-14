@@ -43,7 +43,7 @@ sudo dnf install -y dnf-automatic
 ```
 
 ```bash
-sudo dnf /etc/dnf/automatic.conf
+sudo vim /etc/dnf/automatic.conf
 ```
 
 ```bash
@@ -57,7 +57,7 @@ sudo dnf install -y chrony
 ```
 
 ```bash
-sudo vim /etc/chrony/chrony.conf
+sudo vim /etc/chrony.conf
 # => modify ntp server(s)
 ```
 

@@ -1,7 +1,21 @@
 Container Setup Note
 ========================================================================
 
-Installation
+Podman Installation
+------------------------------------------------------------------------
+
+### Daemon Setup
+
+```bash
+sudo apt install -y podman podman-compose
+```
+
+See:
+
+* <https://podman-desktop.io/downloads>
+* <https://podman-desktop.io/docs/podman/accessing-podman-from-another-wsl-instance>
+
+Docker Installation
 ------------------------------------------------------------------------
 
 ### Daemon Setup
@@ -106,20 +120,19 @@ vim /root/.docker/config.json
 
 See also:
 
- * https://docs.docker.com/network/proxy/
+ * <https://docs.docker.com/network/proxy/>
 
-Workarounds
-------------------------------------------------------------------------
-
-### WSL2
+### WSL2 Workarounds
 
 Enable systemd.
 
 * <https://learn.microsoft.com/ja-jp/windows/wsl/wsl-config>
 
+Change `iptables` to classic iptables.
+ 
 ```bash
 sudo update-alternatives --config iptables
 # select 1
 ```
 
-* https://patrickwu.space/2021/03/09/wsl-solution-to-native-docker-daemon-not-starting/
+* <https://patrickwu.space/2021/03/09/wsl-solution-to-native-docker-daemon-not-starting/>

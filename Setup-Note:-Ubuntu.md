@@ -118,7 +118,6 @@ sudo apt install -y \
   corkscrew \
   iperf \
   mitmproxy \
-  netcat \
   nmap \
   socat \
   telnet
@@ -215,7 +214,7 @@ See:
  
 ```bash
 sudo apt install -y \
-  sqlite
+  sqlite3
 ```
 
 ### Terminal-based

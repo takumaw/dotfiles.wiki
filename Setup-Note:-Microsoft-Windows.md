@@ -63,8 +63,7 @@ If you are behind WSUS, see:
 ### Install wslu
 
 ```bash
-sudo add-apt-repository ppa:wslutilities/wslu
-sudo apt update
+sudo add-apt-repository -y --update ppa:wslutilities/wslu
 sudo apt install -y wslu
 ```
 

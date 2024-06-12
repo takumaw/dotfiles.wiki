@@ -29,6 +29,7 @@ See:
 See:
 
 * <https://learn.microsoft.com/ja-jp/windows/package-manager/winget/>
+* <https://www.marticliment.com/wingetui/>
 
 ### Enable Hyper-V
 
@@ -58,29 +59,6 @@ This also enables WSLg.
 If you are behind WSUS, see:
 
 * <https://community.spiceworks.com/how_to/138033-wsus-bypass-to-windows-updates-online>
-
-### Enable systemd
-
-Seel
-
-* <https://learn.microsoft.com/ja-jp/windows/wsl/systemd>
-
-### Fix systemd units known to fail
-
-```bash
-sudo systemctl disable --now apparmor.service
-sudo systemctl disable --now cloud-init.service
-sudo systemctl disable --now multipathd.service
-sudo systemctl disable --now ssh.service
-```
-
-```bash
-sudo e2label $(findmnt --target / --output SOURCE --noheadings) cloudimg-rootfs
-```
-
-See:
-
-* <https://github.com/arkane-systems/genie/wiki/Systemd-units-known-to-be-problematic-under-WSL>
 
 ### Install wslu
 

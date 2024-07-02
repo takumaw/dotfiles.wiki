@@ -15,6 +15,18 @@ See:
 * <https://podman-desktop.io/downloads>
 * <https://podman-desktop.io/docs/podman/accessing-podman-from-another-wsl-instance>
 
+```bash
+vim /etc/containers/registries.conf
+```
+
+```toml
+unqualified-search-registries = ["registry.access.redhat.com", "registry.redhat.io", "docker.io"]
+```
+
+See:
+
+* <https://github.com/containers/image/blob/main/docs/containers-registries.conf.5.md>
+
 Docker Installation
 ------------------------------------------------------------------------
 

@@ -10,9 +10,16 @@ Initial Setup
    * Japanese
  * Software Selection
    * Server with GUI
-   * Debugging Tools
-   * Perfoemance Tools
    * Development Tools
+   * Perfoemance Tools
+   * Debugging Tools
+
+```bash
+sudo dnf group install "Server with GUI"
+sudo dnf group install "Development"
+sudo dnf group install "Performance"
+sudo dnf group install "Debugging"
+```
 
 ### Optional: Enable Proxy
 

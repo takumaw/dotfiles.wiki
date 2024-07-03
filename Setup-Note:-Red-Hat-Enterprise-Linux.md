@@ -43,6 +43,10 @@ sudo subscription-manager attach
 sudo dnf install -y vim tmux zsh
 ```
 
+```bash
+sudo dnf install -y yum-utils
+```
+
 ### Enable Automatic Update
 
 ```bash

@@ -67,6 +67,11 @@ sudo add-apt-repository -y --update ppa:wslutilities/wslu
 sudo apt install -y wslu
 ```
 
+```bash
+sudo dnf copr enable wslutilities/wslu
+sudo dnf install wslu
+```
+
 See:
 
 * <https://wslutiliti.es/wslu/install.html>

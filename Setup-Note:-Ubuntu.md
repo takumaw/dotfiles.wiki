@@ -9,7 +9,7 @@ Initial Setup
  * Language & Keyboard
    * Japanese
  * Updates and other software
-   * Minimal Installation
+   * Server
 
 ### Optional: Enable Proxy
 
@@ -22,6 +22,10 @@ sudo vim /etc/environment
 
 ```bash
 sudo apt install -y vim zsh
+```
+
+```bash
+sudo apt install aptitude
 ```
 
 ### Enable Automatic Update

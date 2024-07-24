@@ -76,18 +76,6 @@ See:
 
 * <https://wslutiliti.es/wslu/install.html>
 
-### Disabling newer kernel warning
-
-Put `/etc/needrestart/conf.d/kernelhints.conf` on Ubuntu:
-
-```
-$nrconf{kernelhints} = -1;
-```
-
-See also:
-
-* <https://serverfault.com/questions/743707/how-to-disable-the-newer-kernel-warning-in-debian-jessie>
-
 ### Enable Ubuntu Automatic Update
 
 On the Task Scheduler, define a task to run the command below on PowerShell (in Priviledged mode):

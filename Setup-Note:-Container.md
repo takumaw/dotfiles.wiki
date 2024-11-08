@@ -22,6 +22,19 @@ See:
 
 * <https://github.com/containers/image/blob/main/docs/containers-registries.conf.5.md>
 
+### WSL2 Workarounds
+
+Mount / as recursively shared.
+
+```
+/etc/wsl.conf
+```
+
+```
+[boot]
+command="mount --make-rshared /"
+```
+
 Kubernetes Installation (Local)
 ------------------------------------------------------------------------
 
@@ -166,12 +179,3 @@ See also:
 Enable systemd.
 
 * <https://learn.microsoft.com/ja-jp/windows/wsl/wsl-config>
-
-Change `iptables` to classic iptables.
- 
-```bash
-sudo update-alternatives --config iptables
-# select 1
-```
-
-* <https://patrickwu.space/2021/03/09/wsl-solution-to-native-docker-daemon-not-starting/>

@@ -4,7 +4,7 @@
 
 Put these lines to shell env file:
 
-```
+```bash
 # Debian-like
 export REQUESTS_CA_BUNDLE=/etc/ssl/certs/ca-certificates.crt
 

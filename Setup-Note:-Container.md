@@ -7,25 +7,52 @@ Podman Installation
 ### Daemon Setup
 
 ```bash
-sudo apt install -y podman podman-compose
+sudo apt install -y podman podman-compose podman-remote podman-docker
 ```
 
-See:
-
-* <https://podman-desktop.io/downloads>
-* <https://podman-desktop.io/docs/podman/accessing-podman-from-another-wsl-instance>
-
 ```bash
-vim /etc/containers/registries.conf
+vim /etc/containers/registries.conf.d/registries.conf
 ```
 
 ```toml
-unqualified-search-registries = ["registry.access.redhat.com", "registry.redhat.io", "docker.io"]
+unqualified-search-registries = ["registry.access.redhat.com", "registry.redhat.io", "quay.io", "docker.io"]
 ```
 
 See:
 
 * <https://github.com/containers/image/blob/main/docs/containers-registries.conf.5.md>
+
+Kubernetes Installation (Local)
+------------------------------------------------------------------------
+
+### Install Kubelet
+
+See:
+
+* <https://kubernetes.io/ja/docs/setup/production-environment/tools/kubeadm/install-kubeadm/>
+
+### Install CRI-O
+
+See:
+
+* <https://cri-o.io/>
+* <https://github.com/cri-o/packaging/blob/main/README.md>
+
+### Install Minikube
+
+See:
+
+* <https://minikube.sigs.k8s.io/docs/start/?arch=%2Flinux%2Fx86-64%2Fstable%2Fdebian+package>
+
+### Setup Kubernetes Cluster
+
+```bash
+minikube start --driver=podman --container-runtime=cri-o
+```
+
+See:
+
+* <https://minikube.sigs.k8s.io/docs/drivers/podman/>
 
 Docker Installation
 ------------------------------------------------------------------------

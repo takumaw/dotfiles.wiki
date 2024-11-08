@@ -32,8 +32,13 @@ Mount / as recursively shared.
 
 ```
 [boot]
-command="mount --make-rshared /"
+systemd=false
+command=mount --make-rshared /
 ```
+
+See:
+
+* <https://github.com/microsoft/WSL/issues/7477>
 
 Kubernetes Installation (Local)
 ------------------------------------------------------------------------

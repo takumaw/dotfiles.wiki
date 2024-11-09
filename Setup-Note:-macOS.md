@@ -278,7 +278,6 @@ Graphical Applications
 ### Office
 
  * Pages & Numbers & Keynotes
-
  * Microsoft Office
  * LibreOffice
  * Mozilla Thunderbird
@@ -293,10 +292,8 @@ Graphical Applications
 ### Creativity
 
  * Adobe Creative Cloud
-
  * GarageBand
  * FinalCut
-
  * GIMP
  * Inkscape
  * Blender
@@ -312,26 +309,20 @@ Graphical Applications
 
  * AppCleaner
  * MacUpdater
-
  * Amphetamine
- * balenaEtcher
 
 ### Development
 
  * Xcode
  * XQuartz
-
  * Google Chrome
  * Mozilla Firefox
  * TorBrowser
-
  * Micsoroft Visual Studio Code
  * JetBrains DataGrip
  * JetBrains IntelliJ IDEA
-
  * Eclipse
  * DBeaver
-
  * Wireshark
  * Burp Suite
 

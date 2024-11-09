@@ -67,8 +67,8 @@ See also:
 ### Client Configuration
 
 ```bash
-mkdir -p /root/.docker
-vim /root/.docker/config.json
+mkdir -p ~/.docker
+vim ~/.docker/config.json
 ```
 
 ```json

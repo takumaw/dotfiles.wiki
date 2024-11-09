@@ -32,7 +32,7 @@ xcode-select --install
 
 See:
 
-* <http://brew.sh/>
+* <https://brew.sh>
 
 ```bash
 brew tap homebrew/services
@@ -275,69 +275,66 @@ brew install \
 Graphical Applications
 ------------------------------------------------------------------------
 
-### Web & Email
+### Office
 
- * Google Chrome
- * GPGTools
- * Mozilla Firefox
- * Mozilla Thunderbird
- * TorBrowser
+ * Pages & Numbers & Keynotes
 
-### Office & Documents
-
- * LibreOffice
- * MacTeX
- * Mendeley Reference Manager
  * Microsoft Office
- * Microsoft OneNote
- * Microsoft To-Do
- * TextMate
+ * LibreOffice
+ * Mozilla Thunderbird
+ * GPGTools
+
+### Writing & Reference Management
+
+ * MacTeX
+ * LyX
+ * Mendeley Reference Manager
 
 ### Creativity
 
  * Adobe Creative Cloud
- * Audacity
- * Blender
+
  * GarageBand
+ * FinalCut
+
  * GIMP
- * HandBrake
  * Inkscape
- * Kid3
+ * Blender
+ * Audacity
  * MuseScore
-
-### Online Storage
-
- * Dropbox
-
-### Utilities
-
- * Amphetamine
- * AppCleaner
- * balenaEtcher
- * MacUpdater
-
-### Development
-
- * Burp Suite
- * Cyberduck
- * DBeaver
- * Docker Desktop
- * Electron Fiddle
- * JetBrains DataGrip
- * JetBrains IntelliJ IDEA
- * JetBrains PyCharm
- * Micsoroft Visual Studio
- * Micsoroft Visual Studio Code
- * MongoDB Compass
- * Sourcetree
- * VMware Fusion
- * Wireshark
- * Xcode
- * XQuartz
 
 ### Scientific
 
+ * Coq
  * Isabelle/HOL
+
+### Utilities
+
+ * AppCleaner
+ * MacUpdater
+
+ * Amphetamine
+ * balenaEtcher
+
+### Development
+
+ * Xcode
+ * XQuartz
+
+ * Google Chrome
+ * Mozilla Firefox
+ * TorBrowser
+
+ * Micsoroft Visual Studio Code
+ * JetBrains DataGrip
+ * JetBrains IntelliJ IDEA
+
+ * Eclipse
+ * DBeaver
+
+ * Wireshark
+ * Burp Suite
+
 
 Automater Apps & Workflows
 ------------------------------------------------------------------------

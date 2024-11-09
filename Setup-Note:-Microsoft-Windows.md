@@ -166,7 +166,6 @@ Graphical Applications
  * Git for Windows
  * Google Chrome
  * Mozilla Firefox
- * TorBrowser
  * Micsoroft Visual Studio Code
  * JetBrains Datagrip
  * JetBrains IntelliJ IDEA

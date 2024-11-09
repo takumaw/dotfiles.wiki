@@ -189,6 +189,13 @@ brew install \
   ruff
 ```
 
+### Ruby-specific
+
+```bash
+brew install \
+  ruby-completion
+```
+
 ### Java-specific
 
 ```bash

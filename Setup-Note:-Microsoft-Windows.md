@@ -118,7 +118,7 @@ Console Applications
 
 Setup console applications inside WSL2.
 
-See: [Setup Note: Ubuntu](Setup Note: Ubuntu)
+See: [[Setup Note: Ubuntu]]
 
 Graphical Applications
 ------------------------------------------------------------------------

@@ -54,7 +54,6 @@ sudo vim /etc/docker/daemon.json
 
 ```bash
 sudo systemctl enable --now docker
-sudo systemctl daemon-reload
 sudo systemctl restart docker
 ```
 

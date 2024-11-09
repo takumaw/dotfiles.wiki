@@ -285,30 +285,25 @@ Graphical Applications
 ### Office
 
  * Pages & Numbers & Keynotes
- * Microsoft Office
  * LibreOffice
- * Mozilla Thunderbird
  * GPGTools
-
-### Writing & Reference Management
-
- * MacTeX
- * LyX
- * Mendeley Reference Manager
 
 ### Creativity
 
  * Adobe Creative Cloud
- * GarageBand
- * FinalCut
  * GIMP
  * Inkscape
  * Blender
  * Audacity
  * MuseScore
+ * GarageBand
+ * iMovie
 
 ### Scientific
 
+ * MacTeX
+ * LyX
+ * Mendeley
  * Coq
  * Isabelle/HOL
 

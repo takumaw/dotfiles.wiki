@@ -127,19 +127,10 @@ Graphical Applications
 
  * Microsoft Office
  * Microsoft OneNote
- * Microsoft Teams
  * Microsoft To-Do
  * Microsoft Whiteboard
- * LibreOffice
  * Adobe Reader
- * Mozilla Thunderbird
  * Gpg4win
-
-### Writing & Reference Management
-
- * TeX Live
- * LyX
- * Mendeley Reference Manager
 
 ### Creativity
 
@@ -152,13 +143,16 @@ Graphical Applications
 
 ### Scientific
 
+ * TeX Live
+ * LyX
+ * Mendeley
  * Coq
  * Isabelle/HOL
 
 ### Utilities
 
  * PowerToys
- * Power Automate Desktop
+ * Power Automate
  * Caffeine
 
 ### Development

@@ -72,11 +72,10 @@ sudo systemctl restart docker
 
 See also:
 
- * <https://docs.docker.com/config/daemon/systemd/>
- * <https://docs.docker.com/registry/recipes/mirror/>
- * <https://docs.docker.com/registry/insecure/>
- * <https://docs.docker.com/config/containers/logging/json-file/>
- * <https://docs.docker.com/engine/reference/commandline/dockerd/>
+ * <https://docs.docker.com/engine/daemon/proxy/>
+ * <https://docs.docker.com/docker-hub/mirror/>
+ * <https://docs.docker.com/engine/logging/drivers/json-file/>
+ * <https://docs.docker.com/reference/cli/dockerd/>
  
 ### Client configuration
 
@@ -100,7 +99,7 @@ vim /root/.docker/config.json
 
 See also:
 
- * <https://docs.docker.com/network/proxy/>
+ * <https://docs.docker.com/engine/cli/proxy/>
 
 ### WSL2 Workarounds
 

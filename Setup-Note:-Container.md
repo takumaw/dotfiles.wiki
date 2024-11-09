@@ -1,36 +1,19 @@
 Container Setup Note
 ========================================================================
 
-Docker Installation
+Docker Setup
 ------------------------------------------------------------------------
 
-### Daemon Setup
+### Docker Installation
 
 See:
 
 * <https://docs.docker.com/engine/install/>
 
-### Client Setup
-
-For macOS, do:
+For macOS, also do:
 
 ```bash
 brew install docker-completion
-```
-
-Docker Configuration
-------------------------------------------------------------------------
-
-### Proxy Configuration
-
-```bash
-sudo mkdir -p /etc/systemd/system/docker.service.d
-sudo vim /etc/systemd/system/docker.service.d/http-proxy.conf
-```
-
-```ini
-[Service]
-EnvironmentFile=/etc/environment
 ```
 
 ### Daemon Configuration
@@ -60,7 +43,12 @@ sudo vim /etc/docker/daemon.json
   ],
   "insecure-registries": [
     "http://DOCKER_REGISTRY_MIRROR/"
-  ]
+  ],
+  "proxies": {
+    "http-proxy": "http://HOST:PORT",
+    "https-proxy": "http://HOST:PORT",
+    "no-proxy": "NO_PROXY_HOSTS"
+  }
 }
 ```
 
@@ -77,14 +65,14 @@ See also:
  * <https://docs.docker.com/engine/logging/drivers/json-file/>
  * <https://docs.docker.com/reference/cli/dockerd/>
  
-### Client configuration
+### Client Configuration
 
 ```bash
 mkdir -p /root/.docker
 vim /root/.docker/config.json
 ```
 
-```
+```json
 {
   "proxies": {
     "default": {
@@ -103,22 +91,36 @@ See also:
 
 ### WSL2 Workarounds
 
-Enable systemd.
+Enable systemd:
+
+```bash
+sudo vim /etc/wsl.conf
+```
+
+```ini
+[boot]
+systemd=true
+```
+
+See:
 
 * <https://learn.microsoft.com/ja-jp/windows/wsl/wsl-config>
 
-Podman Installation
+Podman Setup
 ------------------------------------------------------------------------
 
-### Daemon Setup
+### Podman Installation
 
 ```bash
 sudo apt install -y \
   podman \
-  podman-compose \
   podman-remote \
-  podman-docker
+  podman-docker \
+  podman-compose
+  
 ```
+
+### Podman Configuration
 
 ```bash
 vim /etc/containers/registries.conf.d/registries.conf
@@ -134,13 +136,13 @@ See:
 
 ### WSL2 Workarounds
 
-Mount / as recursively shared.
+Mount / as recursively shared:
 
-```
-/etc/wsl.conf
+```bash
+sudo vim /etc/wsl.conf
 ```
 
-```
+```ini
 [boot]
 systemd=false
 command=mount --make-rshared /
@@ -149,30 +151,31 @@ command=mount --make-rshared /
 See:
 
 * <https://github.com/microsoft/WSL/issues/7477>
+* <https://learn.microsoft.com/ja-jp/windows/wsl/wsl-config>
 
-Kubernetes Installation (Local)
+Kubernetes Installation
 ------------------------------------------------------------------------
 
-### Install Kubelet
+### Kubelet Installation
 
 See:
 
 * <https://kubernetes.io/ja/docs/setup/production-environment/tools/kubeadm/install-kubeadm/>
 
-### Install CRI-O
+### CRI-O Installation
 
 See:
 
 * <https://cri-o.io/>
 * <https://github.com/cri-o/packaging/blob/main/README.md>
 
-### Install Minikube
+### Minikube Installation
 
 See:
 
 * <https://minikube.sigs.k8s.io/docs/start/?arch=%2Flinux%2Fx86-64%2Fstable%2Fdebian+package>
 
-### Setup Kubernetes Cluster
+### Minikube Initialization
 
 ```bash
 minikube start --driver=podman --container-runtime=cri-o

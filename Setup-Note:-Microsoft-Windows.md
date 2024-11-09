@@ -130,7 +130,6 @@ Graphical Applications
  * Microsoft Teams
  * Microsoft To-Do
  * Microsoft Whiteboard
-
  * LibreOffice
  * Adobe Reader
  * Mozilla Thunderbird
@@ -145,7 +144,6 @@ Graphical Applications
 ### Creativity
 
  * Adobe Creative Cloud
-
  * GIMP
  * Inkscape
  * Blender
@@ -161,25 +159,18 @@ Graphical Applications
 
  * PowerToys
  * Power Automate Desktop
-
  * Caffeine
- * Everything
- * balenaEtcher
 
 ### Development
 
  * Git for Windows
-
  * Google Chrome
  * Mozilla Firefox
  * TorBrowser
-
  * Micsoroft Visual Studio Code
  * JetBrains Datagrip
  * JetBrains IntelliJ IDEA
-
  * Eclipse
  * DBeaver
-
  * Wireshark
  * Burp Suite

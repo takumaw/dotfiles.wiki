@@ -317,7 +317,6 @@ Graphical Applications
  * XQuartz
  * Google Chrome
  * Mozilla Firefox
- * TorBrowser
  * Micsoroft Visual Studio Code
  * JetBrains DataGrip
  * JetBrains IntelliJ IDEA

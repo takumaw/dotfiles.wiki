@@ -12,6 +12,8 @@ TBD
 
 TBD
 
+* Enable Sudo
+
 ### Install PowerToys
 
 See:
@@ -35,7 +37,7 @@ See:
 
 See:
 
-* <https://learn.microsoft.com/ja-jp/virtualization/hyper-v-on-windows/quick-start/enable-hyper-v>
+* <https://learn.microsoft.com/ja-jp/virtualization/hyper-v-on-windows/quick-start/enable-hyper-v/>
 
 ### Enable WSL2
 
@@ -46,26 +48,26 @@ See:
 
 ### Update WSL2
 
-Run on PowerShell in Priviledged mode:
-
 ```powershell
 wsl --update
 ```
 
-This also enables WSLg.
-
-* <https://github.com/microsoft/wslg>
-
 If you are behind WSUS, see:
 
+* <https://www.quora.com/How-do-I-bypass-the-WSUS-server-in-Windows-10>
 * <https://community.spiceworks.com/how_to/138033-wsus-bypass-to-windows-updates-online>
 
 ### Install wslu
 
+For Ubuntu:
+
 ```bash
-sudo add-apt-repository -y --update ppa:wslutilities/wslu
+# add ppa if needed
+sudo add-apt-repository ppa:wslutilities/wslu
 sudo apt install -y wslu
 ```
+
+For RHELs:
 
 ```bash
 sudo dnf copr enable wslutilities/wslu

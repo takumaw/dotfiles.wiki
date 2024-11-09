@@ -84,7 +84,7 @@ Place certs under `/etc/pki/ca-trust/source/anchors/`.
 
 Then,
 
-```
+```bash
 sudo update-ca-trust extract
 ```
 

@@ -123,68 +123,63 @@ See: [[Setup Note: Ubuntu]]
 Graphical Applications
 ------------------------------------------------------------------------
 
-### Web & Email
+### Office
 
- * Google Chrome
- * Gpg4win
- * Microsoft Edge
- * Mozilla Firefox
- * Mozilla Thunderbird
-
-### Office & Documents
-
- * Adobe Reader
- * LibreOffice
- * LyX
- * Mendeley Reference Manager
  * Microsoft Office
  * Microsoft OneNote
  * Microsoft Teams
  * Microsoft To-Do
  * Microsoft Whiteboard
- * Notepad++
+
+ * LibreOffice
+ * Adobe Reader
+ * Mozilla Thunderbird
+ * Gpg4win
+
+### Writing & Reference Management
+
  * TeX Live
+ * LyX
+ * Mendeley Reference Manager
 
 ### Creativity
 
  * Adobe Creative Cloud
- * Audacity
- * Blender
+
  * GIMP
  * Inkscape
-
-### Online Storage
-
- * Microsoft OneDrive
-
-### Utilities
-
- * 7-Zip
- * Caffeine
- * Everything
- * KC Softwares SUMo
- * KC Softwares DUMo
-
-### Development
-
- * Burp Suite
- * Cyberduck
- * DBeaver
- * Docker Desktop for Windows
- * Electron Fiddle
- * Git for Windows
- * JetBrains Datagrip
- * JetBrains IntelliJ IDEA
- * JetBrains PyCharm
- * Micsoroft Visual Studio
- * Micsoroft Visual Studio Code
- * MongoDB Compass
- * PowerShell Core
- * Sourcetree
- * TigerVNC
- * WinSCP
- * Wireshark
+ * Blender
+ * Audacity
+ * MuseScore
 
 ### Scientific
 
+ * Coq
  * Isabelle/HOL
+
+### Utilities
+
+ * PowerToys
+ * Power Automate Desktop
+
+ * Caffeine
+ * Everything
+ * balenaEtcher
+
+### Development
+
+ * Git for Windows
+
+ * Google Chrome
+ * Mozilla Firefox
+ * TorBrowser
+
+ * Micsoroft Visual Studio Code
+ * JetBrains Datagrip
+ * JetBrains IntelliJ IDEA
+
+ * Eclipse
+ * DBeaver
+
+ * Wireshark
+ * Burp Suite

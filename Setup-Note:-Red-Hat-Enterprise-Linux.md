@@ -78,6 +78,12 @@ sudo systemctl restart chronyd
 sudo chronyc -a makestep
 ```
 
+Or,
+
+```bash
+sudo systemctl disable --now chronyd.service
+```
+
 ### Optional: Install Root CA Certificates
 
 Place certs under `/etc/pki/ca-trust/source/anchors/`.
@@ -105,6 +111,43 @@ sudo dnf install -y cifs-utils nfs-utils
 ```bash
 sudo dnf install -y cockpit
 sudo systemctl enable --now cockpit
+```
+
+### Optional: Disable Graphical Boot
+
+```bash
+sudo grubby --update-kernel=ALL --remove-args="quiet rhgb"
+```
+
+### Optional: Disable resource stat
+
+```bash
+sudo systemctl disable --now pmlogger_daily.timer
+sudo systemctl disable --now pmlogger_daily_report.timer
+sudo systemctl disable --now pmlogger_daily_report-poll.timer
+sudo systemctl disable --now pmcd.service pmie.service pmlogger.service
+sudo systemctl disable --now sysstat.service
+```
+
+```bash
+cd /var/log/pcp/pmlogger
+# delete hostname's folder
+
+sudo rm -rf /var/log/sa/*
+```
+
+### Optional: Modify LVM
+
+```bash
+sudo swapoff --all
+sudo lvresize --fs ignore -L {SIZE} /dev/mapper/{VG}-swap
+sudo mkswap /dev/mapper/*-swap
+sudo swapon --all
+```
+
+```bash
+sudo lvextend -l +100%FREE {VG}/root
+sudo xfs_growfs /
 ```
 
 ### Refresh dnf packages

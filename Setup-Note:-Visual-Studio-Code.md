@@ -18,12 +18,12 @@ Must-have Extensions
  * Git Graph <https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph>
  * GitHub Actions <https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-github-actions>
  * GitHub Copilot <https://marketplace.visualstudio.com/items?itemName=GitHub.copilot>
- * GitHub Pull Requests and Issues <https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github>
- * GitHub Theme <https://marketplace.visualstudio.com/items?itemName=GitHub.github-vscode-theme>
+ * GitHub Pull Requests <https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github>
  * GitLab Workflow <https://marketplace.visualstudio.com/items?itemName=GitLab.gitlab-workflow>
  * GitLens <https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens>
  * Go <https://marketplace.visualstudio.com/items?itemName=golang.go>
  * HTMLHint <https://marketplace.visualstudio.com/items?itemName=HTMLHint.vscode-htmlhint>
+ * HTML Preview <https://marketplace.visualstudio.com/items?itemName=tht13.html-preview-vscode>
  * Japanese Language Pack for Visual Studio Code <https://marketplace.visualstudio.com/items?itemName=ms-ceintl.vscode-language-pack-ja>
  * Jupyter <https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter>
  * markdownlint <https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint>
@@ -31,12 +31,11 @@ Must-have Extensions
  * Python <https://marketplace.visualstudio.com/items?itemName=ms-python.python>
  * Remote Development <https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack>
  * Ruff <https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff>
- * SQLite Viewer <https://marketplace.visualstudio.com/items?itemName=qwtel.sqlite-viewer>
  * Stylelint <https://marketplace.visualstudio.com/items?itemName=stylelint.vscode-stylelint>
  * TROFF Syntax <https://marketplace.visualstudio.com/items?itemName=ban.troff>
  * vscode-icons <https://marketplace.visualstudio.com/items?itemName=robertohuertasm.vscode-icons>
+ * vscode-pdf <https://marketplace.visualstudio.com/items?itemName=tomoki1207.pdf>
  * vscode-textlint <https://marketplace.visualstudio.com/items?itemName=taichi.vscode-textlint>
- * vscode-zonefile <https://marketplace.visualstudio.com/items?itemName=Compilenix.vscode-zonefile>
  * XML <https://marketplace.visualstudio.com/items?itemName=redhat.vscode-xml>
  * YAML <https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml>
 

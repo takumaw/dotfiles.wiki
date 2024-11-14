@@ -122,7 +122,7 @@ sudo grubby --update-kernel=ALL --remove-args="quiet rhgb"
 ### Optional: Disable SELinux
 
 ```bash
-sudo grubby --update-kernel=ALL --remove-args="selinux=0"
+sudo grubby --update-kernel=ALL --args="selinux=0"
 ```
 
 ### Optional: Disable resource stat

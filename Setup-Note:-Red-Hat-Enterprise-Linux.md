@@ -119,6 +119,12 @@ sudo systemctl enable --now cockpit
 sudo grubby --update-kernel=ALL --remove-args="quiet rhgb"
 ```
 
+### Optional: Disable SELinux
+
+```bash
+sudo grubby --update-kernel=ALL --remove-args="selinux=0"
+```
+
 ### Optional: Disable resource stat
 
 ```bash

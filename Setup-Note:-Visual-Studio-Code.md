@@ -23,7 +23,6 @@ Must-have Extensions
  * GitLens <https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens>
  * Go <https://marketplace.visualstudio.com/items?itemName=golang.go>
  * HTMLHint <https://marketplace.visualstudio.com/items?itemName=HTMLHint.vscode-htmlhint>
- * HTML Preview <https://marketplace.visualstudio.com/items?itemName=tht13.html-preview-vscode>
  * Japanese Language Pack for Visual Studio Code <https://marketplace.visualstudio.com/items?itemName=ms-ceintl.vscode-language-pack-ja>
  * Jupyter <https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter>
  * markdownlint <https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint>

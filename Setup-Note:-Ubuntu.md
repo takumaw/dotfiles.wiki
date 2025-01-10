@@ -297,7 +297,6 @@ sudo apt install -y golang
 sudo apt install -y \
   cabal-install \
   ghc \
-  haskell-platform \
   haskell-stack
 ```
 

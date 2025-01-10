@@ -122,7 +122,7 @@ sudo apt install -y \
 ### Podman Configuration
 
 ```bash
-vim /etc/containers/registries.conf.d/registries.conf
+sudo vim /etc/containers/registries.conf.d/registries.conf
 ```
 
 ```toml

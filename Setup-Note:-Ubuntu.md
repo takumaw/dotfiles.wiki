@@ -25,7 +25,7 @@ sudo apt install -y vim zsh
 ```
 
 ```bash
-sudo apt install apt-file aptitude
+sudo apt install -y apt-file aptitude
 ```
 
 ### Enable Automatic Update

@@ -118,8 +118,9 @@ See:
 See:
 * [Add or Remove Folders in File Explorer Navigation Pane in Windows 11 | Windows 11 Forum](https://www.elevenforum.com/t/add-or-remove-folders-in-file-explorer-navigation-pane-in-windows-11.15704/)
 * [Add or Remove Gallery in File Explorer Navigation Pane in Windows 11 | Windows 11 Forum](https://www.elevenforum.com/t/add-or-remove-gallery-in-file-explorer-navigation-pane-in-windows-11.14178/)
+* [Add or Remove OneDrive in Navigation Pane of File Explorer in Windows 11 | Windows 11 Forum](https://www.elevenforum.com/t/add-or-remove-onedrive-in-navigation-pane-of-file-explorer-in-windows-11.2478/)
 
-With [Winaero Tweaker](https://winaerotweaker.com/)
+With [Winaero Tweaker](https://winaerotweaker.com/):
 
 * Behavior
   * Ads and Unwanted Apps

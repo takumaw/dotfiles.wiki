@@ -113,6 +113,28 @@ See:
 * <https://learn.microsoft.com/en-my/windows/wsl/faq#why-do-i-not-have-internet-access-from-wsl->
 * <https://knowledge.broadcom.com/external/article/250344/windows-subsystem-for-linux-v2-windows.html>
 
+### Tweak Explorer
+
+See:
+* [Add or Remove Folders in File Explorer Navigation Pane in Windows 11 | Windows 11 Forum](https://www.elevenforum.com/t/add-or-remove-folders-in-file-explorer-navigation-pane-in-windows-11.15704/)
+* [Add or Remove Gallery in File Explorer Navigation Pane in Windows 11 | Windows 11 Forum](https://www.elevenforum.com/t/add-or-remove-gallery-in-file-explorer-navigation-pane-in-windows-11.14178/)
+
+With [Winaero Tweaker](https://winaerotweaker.com/)
+
+* Behavior
+  * Ads and Unwanted Apps
+    * Remove Ads
+* Context Menu
+  * Run As Always Visible
+    * Add Run as different user to the Start Menu
+* File Explorer
+  * Customize This PC Folders
+    * Add Cloud Drives
+  * Navigation Pane - Default Items
+    * Remove Home
+    * Remove Gallery
+
+
 Console Applications
 ------------------------------------------------------------------------
 

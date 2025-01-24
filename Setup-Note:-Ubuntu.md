@@ -25,7 +25,7 @@ sudo apt install -y vim zsh
 ```
 
 ```bash
-sudo apt install -y apt-file aptitude
+sudo apt install -y apt-utils apt-file aptitude
 ```
 
 ### Enable Automatic Update
@@ -119,6 +119,7 @@ sudo apt install -y \
 
 ```bash
 sudo apt install -y \
+  bind9-dnsutils \
   corkscrew \
   iperf \
   mitmproxy \
@@ -173,6 +174,13 @@ See:
 
 * <https://docs.ansible.com/ansible/2.9_ja/installation_guide/intro_installation.html#ubuntu-ansible>
 
+### Remote Management
+
+```
+sudo apt install -y \
+  ipmitool
+```
+
 ### Build Tools
 
 ```bash
@@ -186,6 +194,14 @@ sudo apt install -y \
   automake \
   cmake \
   libtool
+```
+
+### Debugging Tools
+
+```bash
+sudu apt install -y \
+  gdb \
+  crash
 ```
 
 ### Source Code Management

@@ -25,6 +25,7 @@ Must-have Extensions
  * HTMLHint <https://marketplace.visualstudio.com/items?itemName=HTMLHint.vscode-htmlhint>
  * Japanese Language Pack for Visual Studio Code <https://marketplace.visualstudio.com/items?itemName=ms-ceintl.vscode-language-pack-ja>
  * Jupyter <https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter>
+ * Makefile Tools <https://marketplace.visualstudio.com/items?itemName=ms-vscode.makefile-tools>
  * markdownlint <https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint>
  * Mypy Type Checker <https://marketplace.visualstudio.com/items?itemName=ms-python.mypy-type-checker>
  * Python <https://marketplace.visualstudio.com/items?itemName=ms-python.python>

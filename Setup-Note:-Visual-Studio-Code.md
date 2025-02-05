@@ -9,17 +9,13 @@ Must-have Extensions
  * C/C++ <https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools>
  * C/C++ Extension Pack <https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-extension-pack>
  * C/C++ Themes <https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-themes>
- * CMake <https://marketplace.visualstudio.com/items?itemName=twxs.cmake>
  * CMake Tools <https://marketplace.visualstudio.com/items?itemName=ms-vscode.cmake-tools>
  * Docker <https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker>
  * Doxygen Documentation Generator <https://marketplace.visualstudio.com/items?itemName=cschlosser.doxdocgen>
  * EditorConfig for VS Code <https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig>
  * ESLint <https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint>
  * Git Graph <https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph>
- * GitHub Actions <https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-github-actions>
  * GitHub Copilot <https://marketplace.visualstudio.com/items?itemName=GitHub.copilot>
- * GitHub Pull Requests <https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github>
- * GitLab Workflow <https://marketplace.visualstudio.com/items?itemName=GitLab.gitlab-workflow>
  * GitLens <https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens>
  * Go <https://marketplace.visualstudio.com/items?itemName=golang.go>
  * HTMLHint <https://marketplace.visualstudio.com/items?itemName=HTMLHint.vscode-htmlhint>

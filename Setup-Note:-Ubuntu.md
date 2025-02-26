@@ -128,6 +128,13 @@ sudo apt install -y \
   telnet
 ```
 
+```bash
+sudo apt install -y \
+  termshark \
+  tshark \
+  wireshark
+```
+
 ### Text Processing
 
 ```bash

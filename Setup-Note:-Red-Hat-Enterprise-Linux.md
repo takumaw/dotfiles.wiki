@@ -107,7 +107,7 @@ Or,
 sudo systemctl disable --now chronyd.service
 ```
 
-### Optional: DIsable FirewallD
+### Optional: Disable FirewallD
 
 ```bash
 sudo systemctl disable --now firewalld.service
@@ -121,6 +121,29 @@ sudo grubby --update-kernel=ALL --args="selinux=0"
 
 ```
 sudo vim /etc/selinux/config
+```
+
+### Optional: Disable Graphical Boot
+
+```bash
+sudo grubby --update-kernel=ALL --remove-args="quiet rhgb"
+```
+
+### Optional: Disable Graphical Environment
+
+```bash
+sudo systemctl set-default multi-user.target
+sudo systemctl isolate multi-user.target
+```
+
+### Optional: Enable Serial Console
+
+```bash
+for tty in /dev/ttyS*; do echo $tty > $tty; done
+```
+
+```bash
+sudo grubby --update-kernel=ALL --args="console=ttyS*,115200 console=tty0"
 ```
 
 ### Optional: Enable HugePage
@@ -168,10 +191,28 @@ sudo systemctl restart kdump.service
 echo c > /proc/sysrq-trigger
 ```
 
-### Optional: Enable libvirt
+### Optional: Create Bridge
 
 ```bash
-sudo systemctl enable --now libvirtd.socket
+sudo nmcli con del ...
+sudo nmcli connection add type ethernet slave-type bridge con-name ... ifname ... master br0
+sudo nmcli con modify br0 ipv6.method disabled
+sudo nmcli con modify br0 ipv4.method disabled
+sudo nmcli con up br0
+```
+
+```xml
+<network>
+  <name>br0</name>
+  <forward mode='bridge'/>
+  <bridge name='br0'/>
+</network>
+```
+
+```bash
+sudo virsh net-define br0.xml
+sudo virsh net-create br0.xml
+sudo virsh net-autostart br0
 ```
 
 ### Optional: Install Network Filesystems
@@ -186,23 +227,6 @@ sudo dnf install -y cifs-utils nfs-utils
 sudo dnf install -y cockpit
 sudo systemctl enable --now cockpit.socket
 ```
-
-### Optional: Disable Graphical Boot
-
-```bash
-sudo grubby --update-kernel=ALL --remove-args="quiet rhgb"
-```
-
-### Optional: Disable Graphical Environment
-
-```bash
-sudo systemctl set-default multi-user.target
-sudo systemctl isolate multi-user.target
-```
-
-
-
-
 
 ### Optional: Disable resource stat
 
@@ -219,6 +243,16 @@ cd /var/log/pcp/pmlogger
 # delete hostname's folder
 
 sudo rm -rf /var/log/sa/*
+```
+
+### Optional: Enable TPM-based unlocking
+
+```bash
+sudo dnf install clevis-luks
+sudo clevis luks bind -d /dev/... tpm2 '{"hash":"sha256","key":"rsa"}'
+sudo dnf install clevis-dracut
+sudo clevis luks list -d /dev/...
+sudo dracut -fv --regenerate-all
 ```
 
 ### Optional: Modify LVM

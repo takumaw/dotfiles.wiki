@@ -73,8 +73,8 @@ sudo vim /etc/chrony.conf
 ```
 
 ```bash
-sudo systemctl enable chronyd
-sudo systemctl restart chronyd
+sudo systemctl enable chronyd.service
+sudo systemctl restart chronyd.service
 sudo chronyc -a makestep
 ```
 
@@ -110,7 +110,7 @@ sudo dnf install -y cifs-utils nfs-utils
 
 ```bash
 sudo dnf install -y cockpit
-sudo systemctl enable --now cockpit
+sudo systemctl enable --now cockpit.socket
 ```
 
 ### Optional: Disable Graphical Boot

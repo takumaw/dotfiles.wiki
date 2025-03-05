@@ -13,26 +13,49 @@ Initial Setup
    * Development Tools
    * Perfoemance Tools
    * Debugging Tools
+ * Partitioning
 
 ```bash
-sudo dnf group install "Server with GUI"
-sudo dnf group install "Development"
-sudo dnf group install "Performance"
-sudo dnf group install "Debugging"
+sudo dnf group install -y "Server with GUI"
+sudo dnf group install -y "Development"
+sudo dnf group install -y "Performance"
+sudo dnf group install -y "Debugging"
+```
+
+### Optional: Install SSH Keys
+
+```bash
+mkdir -p ~/.ssh
+chmod 700 ~/.ssh
+touch ~/.ssh/authorized_keys
+chmod 600 ~/.ssh/authorized_keys
+vim ~/.ssh/authorized_keys
 ```
 
 ### Optional: Enable Proxy
 
 ```bash
 sudo vim /etc/environment
-# set *_proxy environmental variables
+```
+
+```bash
+sudo vim /etc/yum.conf
+```
+
+### Optional: Install Root CA Certificates
+
+Place certs under `/etc/pki/ca-trust/source/anchors/`.
+
+Then,
+
+```bash
+sudo update-ca-trust extract
 ```
 
 ### Enable Subscription
 
 ```bash
 sudo hostnamectl set-hostname HOSTNAME
-sudo subscription-manager config --server.proxy_hostname=PROXY_HOST --server.proxy_port=PROXY_PORT
 sudo subscription-manager register
 sudo subscription-manager attach
 ```
@@ -84,20 +107,71 @@ Or,
 sudo systemctl disable --now chronyd.service
 ```
 
-### Optional: Install Root CA Certificates
-
-Place certs under `/etc/pki/ca-trust/source/anchors/`.
-
-Then,
+### Optional: DIsable FirewallD
 
 ```bash
-sudo update-ca-trust extract
+sudo systemctl disable --now firewalld.service
 ```
 
-### Optional: Update Folder Names
+### Optional: Disable SELinux
 
 ```bash
-LANG=C xdg-user-dirs-gtk-update
+sudo grubby --update-kernel=ALL --args="selinux=0"
+```
+
+```
+sudo vim /etc/selinux/config
+```
+
+### Optional: Enable HugePage
+
+```bash
+sudo grubby --update-kernel=ALL --args="hugepagesz=2M hugepages=xxx"
+```
+
+### Enable SysRq key
+
+```bash
+sudo sysctl -w kernel.sysrq=1 | sudo tee /etc/sysctl.d/98-sysrq.conf
+```
+
+### Enable kdump
+
+```bash
+sudo kdumpctl estimate
+```
+
+```bash
+sudo mkfs.xfs ...
+sudo xfs_admin -u ...
+```
+
+```bash
+sudo vim /etc/fstab
+```
+
+```bash
+sudo vim /etc/kdump.conf
+```
+
+```text
+xfs UUID=
+path /
+```
+
+```bash
+sudo systemctl enable --now kdump.service
+sudo systemctl restart kdump.service
+```
+
+```bash
+echo c > /proc/sysrq-trigger
+```
+
+### Optional: Enable libvirt
+
+```bash
+sudo systemctl enable --now libvirtd.socket
 ```
 
 ### Optional: Install Network Filesystems
@@ -119,11 +193,16 @@ sudo systemctl enable --now cockpit.socket
 sudo grubby --update-kernel=ALL --remove-args="quiet rhgb"
 ```
 
-### Optional: Disable SELinux
+### Optional: Disable Graphical Environment
 
 ```bash
-sudo grubby --update-kernel=ALL --args="selinux=0"
+sudo systemctl set-default multi-user.target
+sudo systemctl isolate multi-user.target
 ```
+
+
+
+
 
 ### Optional: Disable resource stat
 
@@ -154,6 +233,12 @@ sudo swapon --all
 ```bash
 sudo lvextend -l +100%FREE {VG}/root
 sudo xfs_growfs /
+```
+
+### Optional: Update Folder Names
+
+```bash
+LANG=C xdg-user-dirs-gtk-update
 ```
 
 ### Refresh dnf packages

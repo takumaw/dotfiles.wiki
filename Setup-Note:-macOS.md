@@ -41,8 +41,6 @@ See:
 ```bash
 brew tap homebrew/services
 brew tap homebrew/command-not-found
-brew tap homebrew/cask
-brew tap homebrew/cask-versions
 ```
 
 ### Refresh Homebrew packages
@@ -120,6 +118,12 @@ brew install \
 
 ```bash
 brew install ansible
+```
+
+### Remote Management
+
+```bash
+brew install ipmitool
 ```
 
 ### Build Tools

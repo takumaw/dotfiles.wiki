@@ -22,6 +22,10 @@ sudo vim /etc/pam.d/sudo
 auth       sufficient     pam_tid.so
 ```
 
+or see:
+
+* <https://github.com/artginzburg/sudo-touchid>
+
 ### Install Xcode Command Line Tools
 
 ```bash

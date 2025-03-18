@@ -215,7 +215,7 @@ sudu apt install -y \
 
 ```bash
 sudo add-apt-repository -y --update ppa:git-core/ppa
-sudo apt install -y git
+sudo apt install -y git git-email
 ```
 
 See:

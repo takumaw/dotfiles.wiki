@@ -19,9 +19,9 @@ Initial Setup
    * `swap`: 8-16 GiB
    * `/var/crash`: 8-16 GiB
    * rl (w/ LUKS)
-     * `/`: 200 GiB
-     * `/var/log`: 50 GiB
-     * `/var/ib/libvirt`: 100 GiB -
+     * `rl-root`: `/`: 200 GiB
+     * `rl-log`: `/var/log`: 50 GiB
+     * `rl-libvirt`: `/var/ib/libvirt`: 200 GiB -
 
 ```bash
 sudo dnf group install -y "Server with GUI"

@@ -13,6 +13,7 @@ Initial Setup
    * Development Tools
    * Perfoemance Tools
    * Debugging Tools
+   * Virtualization Host (Optional)
  * Partitioning
    * `/boot/efi`: 1GiB
    * `/boot`: 2 GiB
@@ -28,6 +29,7 @@ sudo dnf group install -y "Server with GUI"
 sudo dnf group install -y "Development"
 sudo dnf group install -y "Performance"
 sudo dnf group install -y "Debugging"
+sudo dnf group install -y "Virtualization Host"
 ```
 
 ### Optional: Install SSH Keys
@@ -157,7 +159,22 @@ sudo grubby --update-kernel=ALL --args="console=ttyS*,115200 console=tty0"
 ### Optional: Enable HugePage
 
 ```bash
-sudo grubby --update-kernel=ALL --args="hugepagesz=2M hugepages=xxx"
+mkdir -p /etc/tuned/virtual-host-custom
+vim /etc/tuned/virtual-host-custom/tuned.conf
+```
+
+```ini
+[main]
+include=virtual-host
+
+[bootloader]
+cmdline="default_hugepagesz=1G hugepagesz=1G hugepages=120"
+```
+
+then,
+
+```bash
+tuned-adm profile virtual-host-custom
 ```
 
 ### Enable SysRq key
@@ -202,10 +219,12 @@ echo c > /proc/sysrq-trigger
 ### Optional: Create Bridge
 
 ```bash
-sudo nmcli con del ...
-sudo nmcli connection add type ethernet slave-type bridge con-name ... ifname ... master br0
+sudo nmcli connection add type bridge con-name br0 ifname br0
 sudo nmcli con modify br0 ipv6.method disabled
 sudo nmcli con modify br0 ipv4.method disabled
+IF_SLAVE_NAME=...
+sudo nmcli con del ${IF_SLAVE_NAME}
+sudo nmcli connection add type ethernet slave-type bridge con-name ${IF_SLAVE_NAME} ifname ${IF_SLAVE_NAME} master br0
 sudo nmcli con up br0
 ```
 

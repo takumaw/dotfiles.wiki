@@ -159,8 +159,8 @@ sudo grubby --update-kernel=ALL --args="console=ttyS*,115200 console=tty0"
 ### Optional: Enable HugePage
 
 ```bash
-mkdir -p /etc/tuned/virtual-host-custom
-vim /etc/tuned/virtual-host-custom/tuned.conf
+sudo mkdir -p /etc/tuned/virtual-host-custom
+sudo vim /etc/tuned/virtual-host-custom/tuned.conf
 ```
 
 ```ini
@@ -174,7 +174,7 @@ cmdline="default_hugepagesz=1G hugepagesz=1G hugepages=..."
 then,
 
 ```bash
-tuned-adm profile virtual-host-custom
+sudo tuned-adm profile virtual-host-custom
 ```
 
 ### Enable SysRq key
@@ -253,6 +253,10 @@ sudo dnf install -y cifs-utils nfs-utils
 ```bash
 sudo dnf install -y cockpit
 sudo systemctl enable --now cockpit.socket
+```
+
+```bash
+sudo vim /etc/cockpit/disallowed-users
 ```
 
 ### Optional: Disable resource stat

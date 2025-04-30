@@ -168,7 +168,7 @@ vim /etc/tuned/virtual-host-custom/tuned.conf
 include=virtual-host
 
 [bootloader]
-cmdline="default_hugepagesz=1G hugepagesz=1G hugepages=120"
+cmdline="default_hugepagesz=1G hugepagesz=1G hugepages=..."
 ```
 
 then,

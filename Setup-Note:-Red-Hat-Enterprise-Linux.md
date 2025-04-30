@@ -14,6 +14,14 @@ Initial Setup
    * Perfoemance Tools
    * Debugging Tools
  * Partitioning
+   * `/boot/efi`: 1GiB
+   * `/boot`: 2 GiB
+   * `swap`: 8-16 GiB
+   * `/var/crash`: 8-16 GiB
+   * rl (w/ LUKS)
+     * `/`: 200 GiB
+     * `/var/log`: 50 GiB
+     * `/var/ib/libvirt`: 100 GiB -
 
 ```bash
 sudo dnf group install -y "Server with GUI"

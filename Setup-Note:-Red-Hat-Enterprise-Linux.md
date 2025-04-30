@@ -259,6 +259,10 @@ sudo systemctl enable --now cockpit.socket
 sudo vim /etc/cockpit/disallowed-users
 ```
 
+```bash
+sudo dnf install -y cockpit-pcp
+```
+
 ### Optional: Disable resource stat
 
 ```bash

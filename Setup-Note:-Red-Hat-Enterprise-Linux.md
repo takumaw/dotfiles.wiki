@@ -259,7 +259,8 @@ sudo virsh net-start br0.xml
 
 ```bash
 sudo virsh pool-define rl.xml
-sudo virsh pool-start rl.xml
+sudo virsh pool-autostart rl
+sudo virsh pool-start rl
 ```
 
 ```xml
@@ -281,7 +282,8 @@ sudo virsh pool-start rl.xml
 
 ```bash
 sudo virsh pool-define default.xml
-sudo virsh pool-start default.xml
+sudo virsh pool-autostart default
+sudo virsh pool-start default
 ```
 
 ### Optional: Install Network Filesystems

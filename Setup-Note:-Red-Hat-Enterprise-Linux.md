@@ -238,8 +238,50 @@ sudo nmcli con up br0
 
 ```bash
 sudo virsh net-define br0.xml
-sudo virsh net-create br0.xml
 sudo virsh net-autostart br0
+sudo virsh net-start br0.xml
+```
+
+### Optional: Define Pool
+
+```xml
+<pool type='logical'>
+  <name>rl</name>
+  <source>
+    <name>rl</name>
+    <format type='lvm2'/>
+  </source>
+  <target>
+    <path>/dev/rl</path>
+  </target>
+</pool>
+```
+
+```bash
+sudo virsh pool-define rl.xml
+sudo virsh pool-start rl.xml
+```
+
+```xml
+<pool type='dir'>
+  <name>default</name>
+  <source>
+  </source>
+  <target>
+    <path>/var/lib/libvirt/images</path>
+    <permissions>
+      <mode>0711</mode>
+      <owner>0</owner>
+      <group>0</group>
+      <label>system_u:object_r:virt_image_t:s0</label>
+    </permissions>
+  </target>
+</pool>
+```
+
+```bash
+sudo virsh pool-define default.xml
+sudo virsh pool-start default.xml
 ```
 
 ### Optional: Install Network Filesystems

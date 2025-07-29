@@ -161,6 +161,11 @@ sudo apt install -y \
   xdvik-ja
 ```
 
+```bash
+sudo apt install -y \
+  fonts-noto
+```
+
 ### Graphcics Processing
 
 ```bash

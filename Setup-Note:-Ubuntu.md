@@ -258,7 +258,9 @@ sudo apt install -y \
 
 ### Containers
 
-See: [Container Setup Note](Setup-Note%3A-Container).
+See:
+
+* [Container Setup Note](Setup-Note%3A-Container).
 
 ### Python-specific
 
@@ -276,7 +278,9 @@ sudo apt install -y \
   python3-venv
 ```
 
-See: [Container Setup Note](Setup-Note%3A-Python).
+See:
+
+* [Python Setup Note](Setup-Note%3A-Python).
 
 ### Node-specific
 
@@ -285,9 +289,10 @@ curl -fsSL https://deb.nodesource.com/setup_x.x | sudo bash -
 sudo apt install -y nodejs
 ```
 
-See: <https://deb.nodesource.com/>
+See:
 
-See: [Container Setup Note](Setup-Note%3A-Node.js).
+* <https://deb.nodesource.com/>
+* [Node.js Setup Note](Setup-Note%3A-Node.js).
 
 ### Java-specific
 

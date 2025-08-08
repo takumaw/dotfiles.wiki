@@ -23,6 +23,5 @@ sudo vim /etc/npmrc
 
 ```ini
 prefix=/usr/local
-globalconfig=/etc/npmrc
 cafile=/etc/ssl/certs/ca-certificates.crt
 ```

@@ -278,6 +278,17 @@ sudo apt install -y \
 
 See: [Container Setup Note](Setup-Note%3A-Python).
 
+### Node-specific
+
+```bash
+curl -fsSL https://deb.nodesource.com/setup_x.x | sudo bash -
+sudo apt install -y nodejs
+```
+
+See: <https://deb.nodesource.com/>
+
+See: [Container Setup Note](Setup-Note%3A-Node.js).
+
 ### Java-specific
 
 ```bash
@@ -286,17 +297,6 @@ sudo apt install -y \
   gradle \
   maven
 ```
-
-### Node-specific
-
-```bash
-curl -fsSL https://deb.nodesource.com/setup_lts.x | sudo -E bash -
-sudo apt install -y nodejs
-```
-
-See:
-
-* <https://github.com/nodesource/distributions/blob/master/README.md>
 
 ### Rust-specific
 

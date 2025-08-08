@@ -258,7 +258,7 @@ sudo apt install -y \
 
 ### Containers
 
-See: [Container Setup Note](Setup-Note:-Container).
+See: [Container Setup Note](Setup-Note%3A-Container).
 
 ### Python-specific
 

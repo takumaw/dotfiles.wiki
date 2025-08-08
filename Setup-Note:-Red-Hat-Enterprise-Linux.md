@@ -363,4 +363,4 @@ sudo dnf update -y; sudo dnf autoremove -y
 Console Applications
 ------------------------------------------------------------------------
 
-See: [Ubuntu Setup Note](Setup-Note:-Ubuntu.md).
+See: [Ubuntu Setup Note](Setup-Note%3A-Ubuntu.md).

@@ -249,12 +249,16 @@ sudo apt install -y \
   sqlite3
 ```
 
-### Terminal-based
+### Terminal accesories
 
 ```bash
 sudo apt install -y \
   dialog
 ```
+
+### Containers
+
+See: [Container Setup Note](Setup-Note:-Container).
 
 ### Python-specific
 

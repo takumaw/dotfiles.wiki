@@ -1,5 +1,16 @@
 # Python Setup Note
 
+## Install Tools
+
+```bash
+pipx install black
+pipx install hatch
+pipx install mypy
+pipx install pipenv
+pipx install poetry
+pipx install ruff
+```
+
 ## Force requests to use host CA bundle
 
 Put these lines to shell env file:

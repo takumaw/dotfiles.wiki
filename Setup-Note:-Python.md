@@ -11,7 +11,7 @@ pipx install poetry
 pipx install ruff
 ```
 
-## Force requests to use host CA bundle
+## Force requests to use host's CA bundle
 
 Put these lines to shell env file:
 

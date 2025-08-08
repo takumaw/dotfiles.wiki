@@ -276,14 +276,7 @@ sudo apt install -y \
   python3-venv
 ```
 
-```bash
-pipx install black
-pipx install hatch
-pipx install mypy
-pipx install pipenv
-pipx install poetry
-pipx install ruff
-```
+See: [Container Setup Note](Setup-Note%3A-Python).
 
 ### Java-specific
 

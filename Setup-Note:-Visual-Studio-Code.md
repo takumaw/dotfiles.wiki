@@ -15,7 +15,6 @@ Must-have Extensions
  * EditorConfig for VS Code <https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig>
  * ESLint <https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint>
  * Git Graph <https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph>
- * GitHub Copilot <https://marketplace.visualstudio.com/items?itemName=GitHub.copilot>
  * GitLens <https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens>
  * Go <https://marketplace.visualstudio.com/items?itemName=golang.go>
  * HTMLHint <https://marketplace.visualstudio.com/items?itemName=HTMLHint.vscode-htmlhint>
@@ -28,10 +27,10 @@ Must-have Extensions
  * Remote Development <https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack>
  * Ruff <https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff>
  * Stylelint <https://marketplace.visualstudio.com/items?itemName=stylelint.vscode-stylelint>
+ * textlint <https://marketplace.visualstudio.com/items?itemName=3w36zj6.textlint>
  * TROFF Syntax <https://marketplace.visualstudio.com/items?itemName=ban.troff>
  * vscode-icons <https://marketplace.visualstudio.com/items?itemName=robertohuertasm.vscode-icons>
  * vscode-pdf <https://marketplace.visualstudio.com/items?itemName=tomoki1207.pdf>
- * vscode-textlint <https://marketplace.visualstudio.com/items?itemName=taichi.vscode-textlint>
  * XML <https://marketplace.visualstudio.com/items?itemName=redhat.vscode-xml>
  * YAML <https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml>
 

@@ -211,7 +211,7 @@ sudo apt install -y \
 ### Debugging Tools
 
 ```bash
-sudu apt install -y \
+sudo apt install -y \
   gdb \
   crash
 ```

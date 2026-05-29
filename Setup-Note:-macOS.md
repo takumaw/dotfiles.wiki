@@ -284,32 +284,31 @@ Graphical Applications
 ### Office
 
  * Pages & Numbers & Keynotes
- * LibreOffice
+ * ONLYOFFICE
  * GPGTools
 
 ### Creativity
 
  * Adobe Creative Cloud
+ * Affinity
  * GIMP
- * Inkscape
  * Blender
- * Audacity
- * MuseScore
  * GarageBand
  * iMovie
+ * MuseScore
 
 ### Scientific
 
  * MacTeX
  * LyX
  * Mendeley
- * Coq
+ * Positron
  * Isabelle/HOL
 
 ### Utilities
 
+ * Updatest
  * AppCleaner
- * MacUpdater
  * Amphetamine
 
 ### Development
@@ -321,8 +320,6 @@ Graphical Applications
  * Micsoroft Visual Studio Code
  * JetBrains DataGrip
  * JetBrains IntelliJ IDEA
- * Eclipse
- * DBeaver
  * Wireshark
  * Burp Suite
 

@@ -74,7 +74,6 @@ brew install \
 
 ```bash
 brew install \
-  corkscrew \
   iperf \
   mitmproxy \
   netcat \
@@ -104,7 +103,6 @@ brew install \
 
 ```bash
 brew install \
-  graphicsmagick \
   graphviz \
   imagemagick
 ```
@@ -144,16 +142,13 @@ brew install subversion
 
 ```bash
 brew install \
-  cloc \
-  sloccount
+  cloc
 ```
 
 ### Databases
 
 ```bash
 brew install \
-  mysql \
-  postgresql@15 \
   sqlite
 ```
 
@@ -189,7 +184,8 @@ brew install \
   mypy \
   pipenv \
   poetry \
-  ruff
+  ruff \
+  uv
 ```
 
 ### Ruby-specific

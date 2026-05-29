@@ -38,11 +38,6 @@ See:
 
 * <https://brew.sh>
 
-```bash
-brew tap homebrew/services
-brew tap homebrew/command-not-found
-```
-
 ### Refresh Homebrew packages
 
 ```bash
@@ -350,3 +345,15 @@ Automater Apps & Workflows
 See:
 
 * <https://dev.to/chanyayun/set-up-keyboard-shortcut-to-open-terminal-in-mac-47f5>
+
+Troubleshooting
+------------------------------------------------------------------------
+
+## Homebrew
+
+### Fix owner
+
+```bash
+sudo chown -R "$(whoami)":admin /opt/homebrew
+chmod -R u+w /opt/homebrew
+```

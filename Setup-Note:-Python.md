@@ -9,6 +9,7 @@ pipx install mypy
 pipx install pipenv
 pipx install poetry
 pipx install ruff
+pipx install uv
 ```
 
 ## Force requests to use host's CA bundle

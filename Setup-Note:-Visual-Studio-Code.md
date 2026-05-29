@@ -8,7 +8,6 @@ Must-have Extensions
  * Black Formatter <https://marketplace.visualstudio.com/items?itemName=ms-python.black-formatter>
  * C/C++ <https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools>
  * C/C++ Extension Pack <https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-extension-pack>
- * C/C++ Themes <https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-themes>
  * CMake Tools <https://marketplace.visualstudio.com/items?itemName=ms-vscode.cmake-tools>
  * Docker <https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker>
  * Doxygen Documentation Generator <https://marketplace.visualstudio.com/items?itemName=cschlosser.doxdocgen>

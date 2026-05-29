@@ -64,7 +64,6 @@ brew install \
 
 ```bash
 brew install \
-  brew-cask-completion \
   launchctl-completion \
   open-completion \
   zsh-completions
@@ -75,7 +74,6 @@ brew install \
 ```bash
 brew install \
   iperf \
-  mitmproxy \
   netcat \
   nmap \
   socat \
@@ -196,10 +194,6 @@ brew install \
 ```
 
 ### Java-specific
-
-```bash
-brew install --cask temurin17
-```
 
 ```bash
 brew install \

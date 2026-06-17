@@ -182,6 +182,7 @@ VS Code already includes strong built-in support for HTML, CSS, JavaScript, Type
 Optional / Niche
 ------------------------------------------------------------------------
 
+ * PDF Viewer <https://marketplace.visualstudio.com/items?itemName=mathematic.vscode-pdf>
  * TROFF Syntax <https://marketplace.visualstudio.com/items?itemName=ban.troff>
 
 Removed / Not Default

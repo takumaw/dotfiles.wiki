@@ -222,7 +222,7 @@ sudo apt install -y \
 sudo add-apt-repository -y --update ppa:git-core/ppa
 sudo apt install -y \
   git \
-  git-email \
+  git-extras \
   git-filter-repo \
   git-lfs
 ```

@@ -131,7 +131,11 @@ brew install \
 ### Source Code Management
 
 ```bash
-brew install git
+brew install \
+  git \
+  git-extras \
+  git-filter-repo \
+  git-lfs
 ```
 
 ```bash

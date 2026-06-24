@@ -13,13 +13,9 @@ See:
 ## Tool Installation
 
 ```bash
-pipx install black
-pipx install hatch
-pipx install mypy
-pipx install pipenv
-pipx install poetry
-pipx install ruff
-pipx install uv
+uv tool install ruff
+uv tool install keyring
+uv tool install hatch
 ```
 
 ## Global Configuration

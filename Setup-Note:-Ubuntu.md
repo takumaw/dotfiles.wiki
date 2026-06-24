@@ -179,7 +179,7 @@ sudo apt install -y ansible
 
 See:
 
-* <https://docs.ansible.com/ansible/2.9_ja/installation_guide/intro_installation.html#ubuntu-ansible>
+* <https://docs.ansible.com/ansible/latest/installation_guide/intro_installation.html#ubuntu-ansible>
 
 ### Remote Management
 

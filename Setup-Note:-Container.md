@@ -34,7 +34,8 @@ sudo vim /etc/docker/daemon.json
   "max-concurrent-downloads": 10,
   "max-concurrent-uploads": 10,
   "registry-mirrors": [
-    "http://DOCKER_REGISTRY_MIRROR/"
+    "http://DOCKER_REGISTRY_MIRROR/",
+    "https://mirror.gcr.io"
   ],
   "insecure-registries": [
     "http://DOCKER_REGISTRY_MIRROR/"

@@ -6,8 +6,8 @@ Initial setup
 
 ### System Configs
 
-* Enable Developer Mode
-* Enable Sudo
+* Enable developer mode
+* Enable sudo
 
 ### Install PowerToys
 
@@ -135,16 +135,16 @@ See:
 With [Winaero Tweaker](https://winaerotweaker.com/):
 
 * Behavior
-  * Ads and Unwanted Apps
-    * Remove Ads
-* Context Menu
-  * Run As Always Visible
-    * Add Run as different user to the Start Menu
+  * Ads and unwanted apps
+    * Remove ads
+* Context menu
+  * Run as always visible
+    * Add "Run as different user" to the Start Menu
 * File Explorer
-  * Customize This PC Folders
-    * Add Cloud Drives
-  * Navigation Pane - Default Items
-    * Remove Gallery
+  * Customize "This PC" folders
+    * Add cloud drives
+  * Navigation pane - default items
+    * Remove gallery
 
 Console applications
 ------------------------------------------------------------------------

@@ -7,10 +7,10 @@ Initial setup
 ### System Settings
 
  * Setup FileVault2
- * Setup Networks (Wi-Fis, VPNs, ...)
- * Setup Printers
- * Install Applications
- * Restore Home Directory (`~/Library`, ...)
+ * Setup networks (Wi-Fis, VPNs, ...)
+ * Setup printers
+ * Install applications
+ * Restore home directory (`~/Library`, ...)
 
 ### Enable Touch ID for sudo
 
@@ -264,7 +264,7 @@ Graphical applications
  * XQuartz
  * Google Chrome
  * Mozilla Firefox
- * Micsoroft Visual Studio Code
+ * Microsoft Visual Studio Code
  * JetBrains DataGrip
  * JetBrains IntelliJ IDEA
  * Wireshark

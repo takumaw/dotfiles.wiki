@@ -232,11 +232,6 @@ See:
 sudo apt install -y subversion
 ```
 
-```bash
-sudo apt install -y \
-  cloc
-```
-
 ### Databases
 
 See:

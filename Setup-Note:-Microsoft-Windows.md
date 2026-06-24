@@ -146,7 +146,6 @@ With [Winaero Tweaker](https://winaerotweaker.com/):
   * Navigation Pane - Default Items
     * Remove Gallery
 
-
 Console Applications
 ------------------------------------------------------------------------
 
@@ -164,6 +163,7 @@ Graphical Applications
  * Microsoft To-Do
  * Microsoft Whiteboard
  * Adobe Reader
+ * Gpg4win
 
 ### Creativity
 
@@ -176,8 +176,9 @@ Graphical Applications
 
 ### Scientific
 
+ * TeX Live
  * Mendeley
- * Coq
+ * Positron
  * Isabelle/HOL
 
 ### Utilities

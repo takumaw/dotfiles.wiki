@@ -64,8 +64,6 @@ brew install \
 
 ```bash
 brew install \
-  launchctl-completion \
-  open-completion \
   zsh-completions
 ```
 
@@ -142,11 +140,6 @@ brew install \
 
 ```bash
 brew install subversion
-```
-
-```bash
-brew install \
-  cloc
 ```
 
 ### Databases

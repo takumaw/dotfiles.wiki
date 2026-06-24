@@ -164,7 +164,7 @@ See:
 
 * <https://kubernetes.io/ja/docs/setup/production-environment/tools/kubeadm/install-kubeadm/>
 
-### k8s Installation
+### k3s Installation
 
 See:
 

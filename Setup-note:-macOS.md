@@ -41,7 +41,7 @@ See:
 ### Refresh Homebrew packages
 
 ```bash
-brew update && brew upgrade
+brew update && brew upgrade && brew autoremove && brew cleanup
 ```
 
 Console applications

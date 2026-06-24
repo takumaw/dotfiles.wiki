@@ -47,7 +47,7 @@ brew update && brew upgrade
 Console Applications
 ------------------------------------------------------------------------
 
-### Essentials
+### Shell Basics
 
 ```bash
 brew install \
@@ -72,7 +72,7 @@ brew install \
 ```bash
 brew install \
   iperf3 \
-  netcat \
+  mitmproxy \
   nmap \
   socat \
   telnet
@@ -99,7 +99,6 @@ brew install \
 
 ```bash
 brew install \
-  graphviz \
   imagemagick
 ```
 
@@ -149,52 +148,27 @@ brew install \
   sqlite
 ```
 
-### Terminal-based
+### Containers
 
-```bash
-brew install \
-  dialog
-```
+See:
+
+* [[Setup Note: Container]]
 
 ### Python-specific
-
-```bash
-brew install \
-  python3
-```
-
-```bash
-brew install \
-  keyring \
-  pipx
-```
-
-```bash
-brew install \
-  pip-completion
-```
-
-```bash
-brew install \
-  black \
-  hatch \
-  mypy \
-  pipenv \
-  poetry \
-  ruff \
-  uv
-```
 
 See:
 
 * [[Setup Note: Python]]
 
-### Ruby-specific
+### Node-specific
 
 ```bash
-brew install \
-  ruby-completion
+brew install node
 ```
+
+See:
+
+* [[Setup Note: Node.js]]
 
 ### Java-specific
 
@@ -209,16 +183,6 @@ brew install \
   gradle-completion \
   maven-completion
 ```
-
-### Node-specific
-
-```bash
-brew install node
-```
-
-See:
-
-* [[Setup Note: Node.js]]
 
 ### Rust-specific
 
@@ -257,8 +221,6 @@ See:
 
 ```bash
 brew install \
-  carthage \
-  cocoapods \
   swiftlint
 ```
 

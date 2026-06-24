@@ -106,7 +106,7 @@ Console Applications
 sudo apt install -y \
   7zip \
   btop \
-  fdupes \
+  jdupes \
   psmisc \
   pv \
   rename \
@@ -165,8 +165,6 @@ sudo apt install -y \
 
 ```bash
 sudo apt install -y \
-  graphicsmagick \
-  graphviz \
   imagemagick
 ```
 
@@ -233,22 +231,10 @@ sudo apt install -y subversion
 ```
 
 ### Databases
-
-See:
-
- * <https://dev.mysql.com/downloads/repo/apt/>
- * <https://www.postgresql.org/download/linux/ubuntu/>
  
 ```bash
 sudo apt install -y \
   sqlite3
-```
-
-### Terminal accesories
-
-```bash
-sudo apt install -y \
-  dialog
 ```
 
 ### Containers
@@ -258,20 +244,6 @@ See:
 * [[Setup Note: Container]]
 
 ### Python-specific
-
-```bash
-sudo apt install -y \
-  python3
-```
-
-```bash
-sudo apt install -y \
-  pipx \
-  python3-keyring \
-  python3-keyrings.alt \
-  python3-pip \
-  python3-venv
-```
 
 See:
 

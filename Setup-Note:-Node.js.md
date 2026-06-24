@@ -8,7 +8,7 @@ Node.js Setup
 
 See:
 
-* <https://deb.nodesource.com/>
+* <https://nodesource.com/products/distributions>
 
 ### Global Configuration
 

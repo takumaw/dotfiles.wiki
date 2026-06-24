@@ -1,6 +1,16 @@
-# Python Setup Note
+Python Setup Note
+========================================================================
 
-## Install Tools
+Python Setup
+------------------------------------------------------------------------
+
+### uv Installation
+
+See:
+
+* <https://docs.astral.sh/uv/getting-started/installation/>
+
+## Tool Installation
 
 ```bash
 pipx install black
@@ -12,7 +22,8 @@ pipx install ruff
 pipx install uv
 ```
 
-## Force requests to use host's CA bundle
+## Global Configuration
+### Use host's CA bundle
 
 Put these lines to shell env file:
 
@@ -24,7 +35,8 @@ export REQUESTS_CA_BUNDLE=/etc/ssl/certs/ca-certificates.crt
 export REQUESTS_CA_BUNDLE=/etc/pki/ca-trust/extracted/pem/tls-ca-bundle.pem
 ```
 
-## Make IPython always apply local dotenv
+## User Configuration
+### Make IPython always apply local dotenv
 
 Create `~/.ipython/profile_default/startup/10-dotenv.py` with following content:
 

@@ -156,6 +156,10 @@ See:
 
 ### Python-specific
 
+```bash
+brew install uv
+```
+
 See:
 
 * [[Setup note: Python]]

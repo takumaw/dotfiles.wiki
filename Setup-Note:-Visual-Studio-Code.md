@@ -41,69 +41,6 @@ Ruff should be configured per workspace when the project uses Ruff:
   }
 }
 
-以下、外側の code block が壊れないように、Markdown 本文はインデント形式で再表示します。
-Visual Studio Code Setup Note
-========================================================================
-
-Policy
-------------------------------------------------------------------------
-
-Use VS Code Settings Sync as the source of truth for user-wide settings.
-Do not keep a separate stale copy of `settings.json` in this repository.
-
-Prefer built-in VS Code features where they are sufficient.
-Install extensions only when they provide a clear workflow benefit.
-
-Main preferences:
-
- * Use Codex as the primary AI assistant.
- * Use Ruff for Python formatting, linting, and import sorting.
- * Use GitLens for blame/history annotations.
- * Use Git Graph for a rich commit graph, especially for private repositories.
- * Do not install WSL-related extensions on macOS.
- * Install remote/container extensions individually instead of using a broad extension pack.
-
-Core Extensions
-------------------------------------------------------------------------
-
- * Codex - OpenAI's coding agent <https://marketplace.visualstudio.com/items?itemName=openai.chatgpt>
- * Japanese Language Pack for Visual Studio Code <https://marketplace.visualstudio.com/items?itemName=ms-ceintl.vscode-language-pack-ja>
- * vscode-icons <https://marketplace.visualstudio.com/items?itemName=vscode-icons-team.vscode-icons>
-
-Python
-------------------------------------------------------------------------
-
-Required:
-
- * Python <https://marketplace.visualstudio.com/items?itemName=ms-python.python>
- * Pylance <https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance>
- * Ruff <https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff>
- * Mypy Type Checker <https://marketplace.visualstudio.com/items?itemName=ms-python.mypy-type-checker>
-
-Optional:
-
- * Jupyter <https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter>
-
-Do not install by default:
-
- * Black Formatter <https://marketplace.visualstudio.com/items?itemName=ms-python.black-formatter>
- * isort <https://marketplace.visualstudio.com/items?itemName=ms-python.isort>
-
-Ruff should be configured per workspace when the project uses Ruff:
-
-```jsonc
-{
-  "[python]": {
-    "editor.defaultFormatter": "charliermarsh.ruff",
-    "editor.formatOnSave": true,
-    "editor.codeActionsOnSave": {
-      "source.fixAll.ruff": "explicit",
-      "source.organizeImports.ruff": "explicit"
-    }
-  }
-}
-```
-
 Put Ruff rules in `pyproject.toml` rather than user-wide VS Code settings.
 
 Git

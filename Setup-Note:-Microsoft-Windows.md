@@ -31,7 +31,7 @@ See:
 See:
 
 * <https://learn.microsoft.com/ja-jp/windows/package-manager/winget/>
-* <https://www.marticliment.com/wingetui/>
+* <https://devolutions.net/unigetui/>
 
 ### Enable Hyper-V
 
@@ -172,7 +172,6 @@ Graphical Applications
 
  * PowerToys
  * Power Automate
- * Caffeine
 
 ### Development
 

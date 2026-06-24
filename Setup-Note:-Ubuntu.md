@@ -154,8 +154,7 @@ sudo apt install -y \
 
 ```bash
 sudo apt install -y \
-  texlive-full \
-  fonts-noto-cjk
+  texlive-full
 ```
 
 ```bash

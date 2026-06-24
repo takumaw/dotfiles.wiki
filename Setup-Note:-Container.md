@@ -10,12 +10,6 @@ See:
 
 * <https://docs.docker.com/engine/install/>
 
-For macOS, also do:
-
-```bash
-brew install docker-completion
-```
-
 ### Daemon Configuration
 
 ```bash
@@ -114,10 +108,8 @@ Podman Setup
 ```bash
 sudo apt install -y \
   podman \
-  podman-remote \
-  podman-docker \
-  podman-compose
-  
+  podman-compose \
+  podman-docker
 ```
 
 ### Podman Configuration
@@ -128,6 +120,18 @@ sudo vim /etc/containers/registries.conf.d/registries.conf
 
 ```toml
 unqualified-search-registries = ["registry.access.redhat.com", "registry.redhat.io", "quay.io", "docker.io"]
+```
+
+```bash
+sudo vim /etc/containers/registries.conf.d/mirror.conf
+```
+
+```toml
+[[registry]]
+location = "docker.io"
+
+[[registry.mirror]]
+location = "mirror.gcr.io"
 ```
 
 See:
@@ -144,19 +148,20 @@ sudo vim /etc/wsl.conf
 
 ```ini
 [boot]
-systemd=false
+systemd=true
 command=mount --make-rshared /
 ```
 
 See:
 
 * <https://github.com/microsoft/WSL/issues/7477>
+* <https://github.com/microsoft/WSL/issues/8922>
 * <https://learn.microsoft.com/ja-jp/windows/wsl/wsl-config>
 
 Kubernetes Installation
 ------------------------------------------------------------------------
 
-### Kubelet Installation
+### kubeadm Installation
 
 See:
 

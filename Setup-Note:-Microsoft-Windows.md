@@ -132,7 +132,6 @@ With [Winaero Tweaker](https://winaerotweaker.com/):
   * Customize This PC Folders
     * Add Cloud Drives
   * Navigation Pane - Default Items
-    * Remove Home
     * Remove Gallery
 
 
@@ -153,21 +152,18 @@ Graphical Applications
  * Microsoft To-Do
  * Microsoft Whiteboard
  * Adobe Reader
- * Gpg4win
 
 ### Creativity
 
  * Adobe Creative Cloud
+ * Affinity
  * GIMP
- * Inkscape
  * Blender
  * Audacity
  * MuseScore
 
 ### Scientific
 
- * TeX Live
- * LyX
  * Mendeley
  * Coq
  * Isabelle/HOL
@@ -186,7 +182,5 @@ Graphical Applications
  * Micsoroft Visual Studio Code
  * JetBrains Datagrip
  * JetBrains IntelliJ IDEA
- * Eclipse
- * DBeaver
  * Wireshark
  * Burp Suite

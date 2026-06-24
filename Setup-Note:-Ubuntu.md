@@ -104,9 +104,9 @@ Console Applications
 
 ```bash
 sudo apt install -y \
+  7zip \
+  btop \
   fdupes \
-  htop \
-  p7zip \
   psmisc \
   pv \
   rename \
@@ -120,8 +120,7 @@ sudo apt install -y \
 ```bash
 sudo apt install -y \
   bind9-dnsutils \
-  corkscrew \
-  iperf \
+  iperf3 \
   mitmproxy \
   nmap \
   socat \
@@ -148,8 +147,8 @@ sudo apt install -y \
   nkf \
   pandoc \
   qpdf \
-  recode \
-  sphinx-doc
+  sphinx-doc \
+  yq
 ```
 
 ```bash
@@ -218,9 +217,11 @@ sudo apt install -y \
 sudo add-apt-repository -y --update ppa:git-core/ppa
 sudo apt install -y \
   git \
+  git-delta \
   git-extras \
   git-filter-repo \
-  git-lfs
+  git-lfs \
+  tig
 ```
 
 See:
@@ -233,8 +234,7 @@ sudo apt install -y subversion
 
 ```bash
 sudo apt install -y \
-  cloc \
-  sloccount
+  cloc
 ```
 
 ### Databases
@@ -260,7 +260,7 @@ sudo apt install -y \
 
 See:
 
-* [Container Setup Note](Setup-Note%3A-Container).
+* [[Setup Note: Container]]
 
 ### Python-specific
 
@@ -280,36 +280,25 @@ sudo apt install -y \
 
 See:
 
-* [Python Setup Note](Setup-Note%3A-Python).
+* [[Setup Note: Python]]
 
 ### Node-specific
 
-```bash
-curl -fsSL https://deb.nodesource.com/setup_x.x | sudo bash -
-sudo apt install -y nodejs
-```
-
 See:
 
-* <https://deb.nodesource.com/>
-* [Node.js Setup Note](Setup-Note%3A-Node.js).
+* [[Setup Note: Node.js]]
 
 ### Java-specific
 
 ```bash
 sudo apt install -y \
-  ant \
   gradle \
   maven
 ```
 
 ### Rust-specific
 
-```bash
-sudo apt install -y rust-all
-```
-
-See also:
+See:
 
 * <https://www.rust-lang.org/tools/install>
 
@@ -319,29 +308,18 @@ See also:
 sudo apt install -y golang
 ```
 
+See also:
+
 * <https://go.dev/doc/install>
 
 ### Haskell-specific
 
-```bash
-sudo apt install -y \
-  cabal-install \
-  ghc \
-  haskell-stack
-```
+See:
 
-See also:
-
-* <https://www.haskell.org/ghcup/>
+* <https://www.haskell.org/ghcup/install/>
 
 ### OCaml-specific
 
-```bash
-sudo apt install -y \
-  ocaml \
-  opam
-```
+See:
 
-See also:
-
-* <https://ocaml.org/install>
+* <https://ocaml.org/install#linux_mac_bsd>

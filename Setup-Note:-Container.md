@@ -34,11 +34,7 @@ sudo vim /etc/docker/daemon.json
   "max-concurrent-downloads": 10,
   "max-concurrent-uploads": 10,
   "registry-mirrors": [
-    "http://DOCKER_REGISTRY_MIRROR/",
     "https://mirror.gcr.io"
-  ],
-  "insecure-registries": [
-    "http://DOCKER_REGISTRY_MIRROR/"
   ],
   "proxies": {
     "http-proxy": "http://HOST:PORT",
@@ -168,25 +164,34 @@ See:
 
 * <https://kubernetes.io/ja/docs/setup/production-environment/tools/kubeadm/install-kubeadm/>
 
-### CRI-O Installation
+### k8s Installation
 
 See:
 
-* <https://cri-o.io/>
-* <https://github.com/cri-o/packaging/blob/main/README.md>
-
-### Minikube Installation
-
-See:
-
-* <https://minikube.sigs.k8s.io/docs/start/?arch=%2Flinux%2Fx86-64%2Fstable%2Fdebian+package>
-
-### Minikube Initialization
+* <https://docs.k3s.io/ja/quick-start>
 
 ```bash
-minikube start --driver=podman --container-runtime=cri-o
+sudo tee /etc/systemd/system/k3s.service.env >/dev/null <<'EOF'
+HTTP_PROXY=http://HOST:PORT
+HTTPS_PROXY=http://HOST:PORT
+NO_PROXY=127.0.0.0/8,10.42.0.0/16,10.43.0.0/16,.svc,.cluster.local
+EOF
 ```
 
 See:
 
-* <https://minikube.sigs.k8s.io/docs/drivers/podman/>
+* <https://docs.k3s.io/advanced#configuring-an-http-proxy>
+
+```bash
+sudo mkdir -p /etc/rancher/k3s
+sudo tee /etc/rancher/k3s/registries.yaml >/dev/null <<'EOF'
+mirrors:
+  docker.io:
+    endpoint:
+      - "https://mirror.gcr.io"
+EOF
+```
+
+See:
+
+* <https://docs.k3s.io/installation/private-registry>

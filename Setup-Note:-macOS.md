@@ -53,7 +53,7 @@ Console Applications
 brew install \
   7zip \
   btop \
-  fdupes \
+  jdupes \
   pstree \
   pv \
   rename \
@@ -226,6 +226,11 @@ See:
 
 * <https://www.rust-lang.org/tools/install>
 
+```bash
+brew install \
+  rustc-completion
+```
+
 ### Go-specific
 
 ```bash
@@ -262,7 +267,9 @@ Graphical Applications
 
 ### Office
 
- * Pages & Numbers & Keynotes
+ * Pages
+ * Numbers
+ * Keynotes
  * ONLYOFFICE
  * GPGTools
 
@@ -279,7 +286,6 @@ Graphical Applications
 ### Scientific
 
  * MacTeX
- * LyX
  * Mendeley
  * Positron
  * Isabelle/HOL
@@ -301,31 +307,3 @@ Graphical Applications
  * JetBrains IntelliJ IDEA
  * Wireshark
  * Burp Suite
-
-
-Automater Apps & Workflows
-------------------------------------------------------------------------
-
-### Reset Launchpad Layout
-
-```bash
-/usr/bin/defaults write com.apple.dock ResetLaunchPad -bool true; /usr/bin/killall Dock
-```
-
-### Launch Terminal
-
-See:
-
-* <https://dev.to/chanyayun/set-up-keyboard-shortcut-to-open-terminal-in-mac-47f5>
-
-Troubleshooting
-------------------------------------------------------------------------
-
-## Homebrew
-
-### Fix owner
-
-```bash
-sudo chown -R "$(whoami)":admin /opt/homebrew
-chmod -R u+w /opt/homebrew
-```

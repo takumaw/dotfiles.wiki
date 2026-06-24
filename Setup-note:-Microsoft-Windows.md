@@ -1,7 +1,7 @@
-Microsoft Windows Setup Note
+Microsoft Windows setup note
 ========================================================================
 
-Initial Setup
+Initial setup
 ------------------------------------------------------------------------
 
 ### System Configs
@@ -68,7 +68,7 @@ See:
 
 * <https://wslutiliti.es/wslu/install.html>
 
-### Enable WSL Tweaks
+### Enable WSL tweaks
 
 For Ubuntu:
 
@@ -90,7 +90,7 @@ sudo systemctl disable --now apport.service apport-autoreport.timer
 sudo systemctl mask e2scrub_reap.service e2scrub_all.timer
 ```
 
-### Enable Ubuntu Automatic Update
+### Enable Ubuntu automatic update
 
 On the Task Scheduler, define a task to run the command below on PowerShell (in Priviledged mode):
 
@@ -146,14 +146,14 @@ With [Winaero Tweaker](https://winaerotweaker.com/):
   * Navigation Pane - Default Items
     * Remove Gallery
 
-Console Applications
+Console applications
 ------------------------------------------------------------------------
 
 Setup console applications inside WSL2.
 
-See: [[Setup Note: Ubuntu]]
+See: [[Setup note: Ubuntu]]
 
-Graphical Applications
+Graphical applications
 ------------------------------------------------------------------------
 
 ### Office

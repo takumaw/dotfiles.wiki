@@ -1,4 +1,4 @@
-Node.js Setup Note
+Node.js setup note
 ========================================================================
 
 Node.js Setup

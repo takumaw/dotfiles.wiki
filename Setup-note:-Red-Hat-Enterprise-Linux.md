@@ -1,7 +1,7 @@
-Red Hat Enterprise Linux Setup Note
+Red Hat Enterprise Linux setup note
 ========================================================================
 
-Initial Setup
+Initial setup
 ------------------------------------------------------------------------
 
 ### Installer Selection
@@ -32,7 +32,7 @@ sudo dnf group install -y "Debugging"
 sudo dnf group install -y "Virtualization Host"
 ```
 
-### Optional: Install SSH Keys
+### Optional: install SSH keys
 
 ```bash
 mkdir -p ~/.ssh
@@ -42,7 +42,7 @@ chmod 600 ~/.ssh/authorized_keys
 vim ~/.ssh/authorized_keys
 ```
 
-### Optional: Enable Proxy
+### Optional: enable proxy
 
 ```bash
 sudo vim /etc/environment
@@ -52,7 +52,7 @@ sudo vim /etc/environment
 sudo vim /etc/yum.conf
 ```
 
-### Optional: Install Root CA Certificates
+### Optional: install root CA certificates
 
 Place certs under `/etc/pki/ca-trust/source/anchors/`.
 
@@ -70,7 +70,7 @@ sudo subscription-manager register
 sudo subscription-manager attach
 ```
 
-### Prepare Essential Utils
+### Prepare essential utils
 
 ```bash
 sudo dnf install -y vim tmux zsh
@@ -80,7 +80,7 @@ sudo dnf install -y vim tmux zsh
 sudo dnf install -y yum-utils
 ```
 
-### Enable Automatic Update
+### Enable automatic update
 
 ```bash
 sudo dnf install -y dnf-automatic
@@ -94,7 +94,7 @@ sudo vim /etc/dnf/automatic.conf
 sudo systemctl enable --now dnf-automatic.timer
 ```
 
-### Enable Time Syncing
+### Enable time syncing
 
 ```bash
 sudo dnf install -y chrony
@@ -117,13 +117,13 @@ Or,
 sudo systemctl disable --now chronyd.service
 ```
 
-### Optional: Disable FirewallD
+### Optional: disable firewalld
 
 ```bash
 sudo systemctl disable --now firewalld.service
 ```
 
-### Optional: Disable SELinux
+### Optional: disable SELinux
 
 ```bash
 sudo grubby --update-kernel=ALL --args="selinux=0"
@@ -133,20 +133,20 @@ sudo grubby --update-kernel=ALL --args="selinux=0"
 sudo vim /etc/selinux/config
 ```
 
-### Optional: Disable Graphical Boot
+### Optional: disable graphical boot
 
 ```bash
 sudo grubby --update-kernel=ALL --remove-args="quiet rhgb"
 ```
 
-### Optional: Disable Graphical Environment
+### Optional: disable graphical environment
 
 ```bash
 sudo systemctl set-default multi-user.target
 sudo systemctl isolate multi-user.target
 ```
 
-### Optional: Enable Serial Console
+### Optional: enable serial console
 
 ```bash
 for tty in /dev/ttyS*; do echo $tty > $tty; done
@@ -156,7 +156,7 @@ for tty in /dev/ttyS*; do echo $tty > $tty; done
 sudo grubby --update-kernel=ALL --args="console=ttyS*,115200 console=tty0"
 ```
 
-### Optional: Enable HugePage
+### Optional: enable HugePage
 
 ```bash
 sudo mkdir -p /etc/tuned/virtual-host-custom
@@ -216,7 +216,7 @@ sudo systemctl restart kdump.service
 echo c > /proc/sysrq-trigger
 ```
 
-### Optional: Create Bridge
+### Optional: create bridge
 
 ```bash
 sudo nmcli connection add type bridge con-name br0 ifname br0
@@ -242,7 +242,7 @@ sudo virsh net-autostart br0
 sudo virsh net-start br0.xml
 ```
 
-### Optional: Define Pool
+### Optional: define pool
 
 ```xml
 <pool type='logical'>
@@ -286,13 +286,13 @@ sudo virsh pool-autostart default
 sudo virsh pool-start default
 ```
 
-### Optional: Install Network Filesystems
+### Optional: install network filesystems
 
 ```bash
 sudo dnf install -y cifs-utils nfs-utils
 ```
 
-### Optional: Enable Cockpit Web Console
+### Optional: enable Cockpit web console
 
 ```bash
 sudo dnf install -y cockpit
@@ -334,7 +334,7 @@ sudo clevis luks list -d /dev/...
 sudo dracut -fv --regenerate-all
 ```
 
-### Optional: Modify LVM
+### Optional: modify LVM
 
 ```bash
 sudo swapoff --all
@@ -348,7 +348,7 @@ sudo lvextend -l +100%FREE {VG}/root
 sudo xfs_growfs /
 ```
 
-### Optional: Update Folder Names
+### Optional: update folder names
 
 ```bash
 LANG=C xdg-user-dirs-gtk-update
@@ -360,7 +360,7 @@ LANG=C xdg-user-dirs-gtk-update
 sudo dnf update -y; sudo dnf autoremove -y
 ```
 
-Console Applications
+Console applications
 ------------------------------------------------------------------------
 
-See: [[Setup Note: Ubuntu]]
+See: [[Setup note: Ubuntu]]

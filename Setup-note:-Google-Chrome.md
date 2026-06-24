@@ -1,4 +1,4 @@
-Google Chrome Setup Note
+Google Chrome setup note
 ========================================================================
 
 Extensions

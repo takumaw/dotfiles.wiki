@@ -1,4 +1,4 @@
-Python Setup Note
+Python setup note
 ========================================================================
 
 Python Setup

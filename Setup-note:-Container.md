@@ -1,4 +1,4 @@
-Container Setup Note
+Container setup note
 ========================================================================
 
 Docker Setup

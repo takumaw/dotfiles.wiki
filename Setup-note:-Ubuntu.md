@@ -1,7 +1,7 @@
-Ubuntu Setup Note
+Ubuntu setup note
 ========================================================================
 
-Initial Setup
+Initial setup
 ------------------------------------------------------------------------
 
 ### Installer Selection
@@ -11,14 +11,14 @@ Initial Setup
  * Updates and other software
    * Server
 
-### Optional: Enable Proxy
+### Optional: enable proxy
 
 ```bash
 sudo vim /etc/environment
 # set *_proxy environmental variables
 ```
 
-### Prepare Essential Utils
+### Prepare essential utils
 
 ```bash
 sudo apt install -y vim zsh
@@ -28,7 +28,7 @@ sudo apt install -y vim zsh
 sudo apt install -y apt-file apt-utils aptitude
 ```
 
-### Enable Automatic Update
+### Enable automatic update
 
 ```bash
 sudo apt install -y unattended-upgrades
@@ -45,7 +45,7 @@ Unattended-Upgrade::Remove-Unused-Dependencies "true";
 Unattended-Upgrade::Automatic-Reboot "true";
 ```
 
-### Enable Time Syncing
+### Enable time syncing
 
 ```bash
 sudo vim /etc/systemd/timesyncd.conf
@@ -56,7 +56,7 @@ sudo vim /etc/systemd/timesyncd.conf
 sudo systemctl restart systemd-timesyncd
 ```
 
-### Optional: Install Root CA Certificates
+### Optional: install root CA certificates
 
 Place certs under `/usr/local/share/ca-certificates/`.
 
@@ -66,26 +66,26 @@ Then,
 sudo update-ca-certificates -v
 ```
 
-### Optional: Update Folder Names
+### Optional: update folder names
 
 ```bash
 LANG=C xdg-user-dirs-gtk-update
 ```
 
-### Optional: Install Network Filesystems
+### Optional: install network filesystems
 
 ```bash
 sudo apt install -y cifs-utils nfs-common
 ```
 
-### Optional: Enable Cockpit Web Console
+### Optional: enable Cockpit web console
 
 ```bash
 sudo apt install -y cockpit
 sudo systemctl enable --now cockpit
 ```
 
-### Optional: Enable Basic Securities
+### Optional: enable basic securities
 
 ```bash
 sudo apt install -y fail2ban logwatch
@@ -97,7 +97,7 @@ sudo apt install -y fail2ban logwatch
 sudo apt update; sudo apt upgrade -y; sudo apt autoremove -y; sudo apt autoclean
 ```
 
-Console Applications
+Console applications
 ------------------------------------------------------------------------
 
 ### Shell Basics
@@ -209,7 +209,7 @@ sudo apt install -y \
   gdb
 ```
 
-### Source Code Management
+### Source code management
 
 ```bash
 sudo add-apt-repository -y --update ppa:git-core/ppa
@@ -241,19 +241,19 @@ sudo apt install -y \
 
 See:
 
-* [[Setup Note: Container]]
+* [[Setup note: Container]]
 
 ### Python-specific
 
 See:
 
-* [[Setup Note: Python]]
+* [[Setup note: Python]]
 
 ### Node-specific
 
 See:
 
-* [[Setup Note: Node.js]]
+* [[Setup note: Node.js]]
 
 ### Java-specific
 

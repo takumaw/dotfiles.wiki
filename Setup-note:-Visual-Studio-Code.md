@@ -1,4 +1,4 @@
-Visual Studio Code Setup Note
+Visual Studio Code setup note
 ========================================================================
 
 Core Extensions

@@ -1,7 +1,7 @@
-macOS Setup Note
+macOS setup note
 ========================================================================
 
-Initial Setup
+Initial setup
 ------------------------------------------------------------------------
 
 ### System Preferences
@@ -26,7 +26,7 @@ or see:
 
 * <https://github.com/artginzburg/sudo-touchid>
 
-### Install Xcode Command Line Tools
+### Install Xcode command line tools
 
 ```bash
 xcode-select --install
@@ -44,7 +44,7 @@ See:
 brew update && brew upgrade
 ```
 
-Console Applications
+Console applications
 ------------------------------------------------------------------------
 
 ### Shell Basics
@@ -125,7 +125,7 @@ brew install \
   libtool
 ```
 
-### Source Code Management
+### Source code management
 
 ```bash
 brew install \
@@ -152,13 +152,13 @@ brew install \
 
 See:
 
-* [[Setup Note: Container]]
+* [[Setup note: Container]]
 
 ### Python-specific
 
 See:
 
-* [[Setup Note: Python]]
+* [[Setup note: Python]]
 
 ### Node-specific
 
@@ -168,7 +168,7 @@ brew install node
 
 See:
 
-* [[Setup Note: Node.js]]
+* [[Setup note: Node.js]]
 
 ### Java-specific
 
@@ -224,7 +224,7 @@ brew install \
   swiftlint
 ```
 
-Graphical Applications
+Graphical applications
 ------------------------------------------------------------------------
 
 ### Office

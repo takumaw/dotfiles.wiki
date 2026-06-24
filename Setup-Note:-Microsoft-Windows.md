@@ -4,14 +4,9 @@ Microsoft Windows Setup Note
 Initial Setup
 ------------------------------------------------------------------------
 
-### Installer Selection
-
-TBD
-
 ### System Configs
 
-TBD
-
+* Enable Developer Mode
 * Enable Sudo
 
 ### Install PowerToys

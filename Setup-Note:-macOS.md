@@ -51,13 +51,13 @@ Console Applications
 
 ```bash
 brew install \
+  btop \
   fdupes \
-  htop \
-  p7zip \
   pstree \
   pv \
   rename \
   rsync \
+  7zip \
   tmux \
   tree
 ```
@@ -73,7 +73,7 @@ brew install \
 
 ```bash
 brew install \
-  iperf \
+  iperf3 \
   netcat \
   nmap \
   socat \
@@ -93,8 +93,8 @@ brew install \
   nkf \
   pandoc \
   qpdf \
-  recode \
-  sphinx-doc
+  sphinx-doc \
+  yq
 ```
 
 ### Graphcics Processing
@@ -133,9 +133,11 @@ brew install \
 ```bash
 brew install \
   git \
+  git-delta \
   git-extras \
   git-filter-repo \
-  git-lfs
+  git-lfs \
+  tig
 ```
 
 ```bash
@@ -190,6 +192,10 @@ brew install \
   uv
 ```
 
+See:
+
+* [[Setup Note: Python]]
+
 ### Ruby-specific
 
 ```bash
@@ -201,7 +207,6 @@ brew install \
 
 ```bash
 brew install \
-  ant \
   gradle \
   maven
 ```
@@ -215,20 +220,16 @@ brew install \
 ### Node-specific
 
 ```bash
-brew install node 
+brew install node
 ```
+
+See:
+
+* [[Setup Note: Node.js]]
 
 ### Rust-specific
 
-```bash
-brew install rust
-```
-
-```bash
-brew install rustc-completion
-```
-
-See also:
+See:
 
 * <https://www.rust-lang.org/tools/install>
 
@@ -244,28 +245,15 @@ See also:
 
 ### Haskell-specific
 
-```bash
-brew install \
-  cabal-install \
-  ghc \
-  haskell-stack
-```
+See:
 
-See also:
-
-* <https://www.haskell.org/ghcup/>
+* <https://www.haskell.org/ghcup/install/>
 
 ### OCaml-specific
 
-```bash
-brew install\
-  ocaml \
-  opam
-```
+See:
 
-See also:
-
-* <https://ocaml.org/install>
+* <https://ocaml.org/install#linux_mac_bsd>
 
 ### Swift-specific
 

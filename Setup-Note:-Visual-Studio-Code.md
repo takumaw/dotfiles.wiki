@@ -40,6 +40,7 @@ Ruff should be configured per workspace when the project uses Ruff:
     }
   }
 }
+```
 
 Put Ruff rules in `pyproject.toml` rather than user-wide VS Code settings.
 

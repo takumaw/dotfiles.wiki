@@ -25,7 +25,7 @@ sudo apt install -y vim zsh
 ```
 
 ```bash
-sudo apt install -y apt-utils apt-file aptitude
+sudo apt install -y apt-file apt-utils aptitude
 ```
 
 ### Enable Automatic Update
@@ -88,7 +88,7 @@ sudo systemctl enable --now cockpit
 ### Optional: Enable Basic Securities
 
 ```bash
-sudo apt install -y logwatch fail2ban
+sudo apt install -y fail2ban logwatch
 ```
 
 ### Refresh apt packages
@@ -207,8 +207,8 @@ sudo apt install -y \
 
 ```bash
 sudo apt install -y \
-  gdb \
-  crash
+  crash \
+  gdb
 ```
 
 ### Source Code Management

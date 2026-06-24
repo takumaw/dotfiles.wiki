@@ -28,7 +28,7 @@ sudo apt install -y vim zsh
 sudo apt install -y apt-file apt-utils aptitude
 ```
 
-### Enable automatic update
+### Enable automatic updates
 
 ```bash
 sudo apt install -y unattended-upgrades
@@ -85,7 +85,7 @@ sudo apt install -y cockpit
 sudo systemctl enable --now cockpit
 ```
 
-### Optional: enable basic securities
+### Optional: enable basic security
 
 ```bash
 sudo apt install -y fail2ban logwatch

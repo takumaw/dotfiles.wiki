@@ -11,7 +11,7 @@ Initial setup
  * Software Selection
    * Server with GUI
    * Development Tools
-   * Perfoemance Tools
+   * Performance tools
    * Debugging Tools
    * Virtualization Host (Optional)
  * Partitioning
@@ -80,7 +80,7 @@ sudo dnf install -y vim tmux zsh
 sudo dnf install -y yum-utils
 ```
 
-### Enable automatic update
+### Enable automatic updates
 
 ```bash
 sudo dnf install -y dnf-automatic

@@ -90,7 +90,7 @@ sudo systemctl disable --now apport.service apport-autoreport.timer
 sudo systemctl mask e2scrub_reap.service e2scrub_all.timer
 ```
 
-### Enable Ubuntu automatic update
+### Enable Ubuntu automatic updates
 
 On the Task Scheduler, define a task to run the command below on PowerShell (in Priviledged mode):
 
@@ -118,7 +118,7 @@ See also:
 * <http://ogawa.s18.xrea.com/tdiary/20201208p01.html>
 * <https://gist.github.com/takumaw/693f1e1071ed3b0f79d981c7c4ec7866>
 
-### Allow firewall to access to the Internet from WSL
+### Allow internet access from WSL through firewall
 
 See:
 

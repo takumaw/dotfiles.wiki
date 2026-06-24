@@ -4,7 +4,7 @@ macOS setup note
 Initial setup
 ------------------------------------------------------------------------
 
-### System Preferences
+### System Settings
 
  * Setup FileVault2
  * Setup Networks (Wi-Fis, VPNs, ...)
@@ -95,7 +95,7 @@ brew install \
   yq
 ```
 
-### Graphcics Processing
+### Graphics processing
 
 ```bash
 brew install \

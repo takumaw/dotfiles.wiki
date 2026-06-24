@@ -40,3 +40,13 @@ Create `~/.ipython/profile_default/startup/10-dotenv.py` with following content:
 import dotenv
 dotenv.load_dotenv(override=True)
 ```
+
+## Project Configuration
+### Make Hatch Project use uv
+
+Put these to `pyproject.toml`:
+
+```
+[tool.hatch.envs.default]
+installer = "uv"
+```

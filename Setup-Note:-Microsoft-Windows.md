@@ -68,6 +68,28 @@ See:
 
 * <https://wslutiliti.es/wslu/install.html>
 
+### Enable WSL Tweaks
+
+For Ubuntu:
+
+```bash
+sudo apt purge -y \
+  landscape-client \
+  landscape-common \
+  snapd \
+  ubuntu-pro-client
+```
+
+```bash
+sudo systemctl disable --now unattended-upgrades.service
+sudo systemctl disable --now apt-daily.timer apt-daily-upgrade.timer
+sudo systemctl mask apt-daily.service apt-daily-upgrade.service
+sudo systemctl mask --now packagekit.service
+sudo systemctl disable --now motd-news.timer motd-news.service
+sudo systemctl disable --now apport.service apport-autoreport.timer
+sudo systemctl mask e2scrub_reap.service e2scrub_all.timer
+```
+
 ### Enable Ubuntu Automatic Update
 
 On the Task Scheduler, define a task to run the command below on PowerShell (in Priviledged mode):

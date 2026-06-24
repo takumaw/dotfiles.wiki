@@ -51,13 +51,13 @@ Console Applications
 
 ```bash
 brew install \
+  7zip \
   btop \
   fdupes \
   pstree \
   pv \
   rename \
   rsync \
-  7zip \
   tmux \
   tree
 ```

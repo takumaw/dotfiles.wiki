@@ -170,16 +170,16 @@ Graphical Applications
 
 ### Utilities
 
- * PowerToys
- * Power Automate
+ * Microsoft PowerToys
+ * Microsoft Power Automate
 
 ### Development
 
  * Git for Windows
  * Google Chrome
  * Mozilla Firefox
- * Micsoroft Visual Studio Code
- * JetBrains Datagrip
+ * Microsoft Visual Studio Code
+ * JetBrains DataGrip
  * JetBrains IntelliJ IDEA
  * Wireshark
  * Burp Suite

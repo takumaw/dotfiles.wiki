@@ -154,11 +154,8 @@ sudo apt install -y \
 
 ```bash
 sudo apt install -y \
-  texlive \
-  texlive-lang-cjk \
-  texlive-fonts-recommended \
-  texlive-fonts-extra \
-  xdvik-ja
+  texlive-full \
+  fonts-noto-cjk
 ```
 
 ```bash

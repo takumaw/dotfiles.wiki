@@ -100,7 +100,7 @@ brew install ansible
 brew install ipmitool
 ```
 
-### Development tools
+### Build tools
 
 ```bash
 brew install \
@@ -110,6 +110,13 @@ brew install \
   cmake \
   libtool \
   pkg-config
+```
+
+### C/C++-specific
+
+```bash
+brew install \
+  clang-format
 ```
 
 ### Source code management

@@ -181,7 +181,7 @@ sudo apt install -y \
   ipmitool
 ```
 
-### Development tools
+### Build tools
 
 ```bash
 sudo apt install -y build-essential
@@ -197,10 +197,27 @@ sudo apt install -y \
   pkg-config
 ```
 
+### C/C++-specific
+
 ```bash
 sudo apt install -y \
+  clang-format \
+  gdb \
+  strace \
+  valgrind
+```
+
+### Kernel-specific
+
+```bash
+sudo apt install -y \
+  bpftrace \
+  bpfcc-tools \
   crash \
-  gdb
+  linux-tools-common \
+  sysstat \
+  systemtap \
+  trace-cmd
 ```
 
 ### Source code management

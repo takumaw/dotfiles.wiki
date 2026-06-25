@@ -210,6 +210,12 @@ brew install \
   maven-completion
 ```
 
+### R-specific
+
+```bash
+brew install r
+```
+
 ### Haskell-specific
 
 See:

@@ -289,6 +289,12 @@ sudo apt install -y \
   maven
 ```
 
+### R-specific
+
+See:
+
+* <https://cloud.r-project.org/bin/linux/ubuntu/>
+
 ### Haskell-specific
 
 See:

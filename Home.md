@@ -1,4 +1,6 @@
-Welcome to the dotfiles setup wiki! This wiki contains personal setup notes and installation guides for configuring various development environments.
+# Configs
+
+Personal system configuration notes and setup guides, complementary to the [dotfiles](https://github.com/takumaw/dotfiles) repository.
 
 ## OS-specific setup notes
 

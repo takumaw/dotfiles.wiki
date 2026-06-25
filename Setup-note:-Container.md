@@ -155,6 +155,25 @@ See:
 * <https://github.com/microsoft/WSL/issues/8922>
 * <https://learn.microsoft.com/ja-jp/windows/wsl/wsl-config>
 
+Apple container setup
+------------------------------------------------------------------------
+
+### Apple container installation
+
+```bash
+brew install container
+```
+
+See:
+
+* <https://github.com/apple/container>
+
+### Start the service
+
+```bash
+container system start
+```
+
 Kubernetes installation
 ------------------------------------------------------------------------
 
@@ -195,24 +214,3 @@ EOF
 See:
 
 * <https://docs.k3s.io/installation/private-registry>
-
-Apple container setup
-------------------------------------------------------------------------
-
-Optimized, native Swift-based runtime to run Linux containers on Apple Silicon Macs (macOS 15.0 or later).
-
-### Apple container installation
-
-See:
-
-* <https://github.com/apple/container>
-
-Download the latest signed `.pkg` installer from the GitHub Releases page and install it.
-
-### Start the service
-
-```bash
-container system start
-```
-
-*(During the first startup, follow the prompt to download and install the default Linux kernel).

@@ -220,7 +220,7 @@ sudo apt install -y \
   trace-cmd
 ```
 
-### Source code management
+### Version control
 
 ```bash
 sudo add-apt-repository -y --update ppa:git-core/ppa

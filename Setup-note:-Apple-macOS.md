@@ -119,7 +119,7 @@ brew install \
   clang-format
 ```
 
-### Source code management
+### Version control
 
 ```bash
 brew install \

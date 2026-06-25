@@ -235,7 +235,7 @@ Graphical applications
 
  * Pages
  * Numbers
- * Keynotes
+ * Keynote
  * ONLYOFFICE
  * GPGTools
 

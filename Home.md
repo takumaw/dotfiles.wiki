@@ -4,7 +4,7 @@ Personal system configuration notes and setup guides, complementary to the [dotf
 
 ## OS-specific setup notes
 
-* [[Setup note: macOS]]
+* [[Setup note: Apple macOS]]
 * [[Setup note: Microsoft Windows]]
 * [[Setup note: Ubuntu]]
 * [[Setup note: Red Hat Enterprise Linux]]

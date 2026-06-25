@@ -1,4 +1,4 @@
-macOS setup note
+Apple macOS setup note
 ========================================================================
 
 Initial setup

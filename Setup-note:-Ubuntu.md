@@ -4,7 +4,7 @@ Ubuntu setup note
 Initial setup
 ------------------------------------------------------------------------
 
-### Installer Selection
+### Installer selection
 
  * Language & Keyboard
    * Japanese
@@ -201,7 +201,7 @@ sudo apt install -y \
   libtool
 ```
 
-### Debugging Tools
+### Debugging tools
 
 ```bash
 sudo apt install -y \

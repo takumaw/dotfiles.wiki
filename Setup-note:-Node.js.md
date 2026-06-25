@@ -1,16 +1,16 @@
 Node.js setup note
 ========================================================================
 
-Node.js Setup
+Node.js setup
 ------------------------------------------------------------------------
 
-### Node.js Installation
+### Node.js installation
 
 See:
 
 * <https://nodesource.com/products/distributions>
 
-### Global Configuration
+### Global configuration
 
 ```bash
 sudo touch /etc/npmrc

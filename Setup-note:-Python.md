@@ -1,16 +1,16 @@
 Python setup note
 ========================================================================
 
-Python Setup
+Python setup
 ------------------------------------------------------------------------
 
-### uv Installation
+### uv installation
 
 See:
 
 * <https://docs.astral.sh/uv/getting-started/installation/>
 
-## Tool Installation
+## Tool installation
 
 ```bash
 uv tool install ruff
@@ -18,7 +18,7 @@ uv tool install keyring
 uv tool install hatch
 ```
 
-## Global Configuration
+## Global configuration
 ### Use host's CA bundle
 
 Put these lines to shell env file:
@@ -33,7 +33,7 @@ export SSL_CERT_FILE=/etc/pki/ca-trust/extracted/pem/tls-ca-bundle.pem
 export REQUESTS_CA_BUNDLE=/etc/pki/ca-trust/extracted/pem/tls-ca-bundle.pem
 ```
 
-## User Configuration
+## User configuration
 ### Make IPython always apply local dotenv
 
 Create `~/.ipython/profile_default/startup/10-dotenv.py` with following content:
@@ -43,8 +43,8 @@ import dotenv
 dotenv.load_dotenv(override=True)
 ```
 
-## Project Configuration
-### Make Hatch Project use uv
+## Project configuration
+### Make Hatch project use uv
 
 Put these to `pyproject.toml`:
 

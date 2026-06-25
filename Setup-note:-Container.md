@@ -1,16 +1,16 @@
 Container setup note
 ========================================================================
 
-Docker Setup
+Docker setup
 ------------------------------------------------------------------------
 
-### Docker Installation
+### Docker installation
 
 See:
 
 * <https://docs.docker.com/engine/install/>
 
-### Daemon Configuration
+### Daemon configuration
 
 ```bash
 sudo vim /etc/docker/daemon.json
@@ -56,7 +56,7 @@ See also:
  * <https://docs.docker.com/engine/logging/drivers/json-file/>
  * <https://docs.docker.com/reference/cli/dockerd/>
  
-### Client Configuration
+### Client configuration
 
 ```bash
 mkdir -p ~/.docker
@@ -80,7 +80,7 @@ See also:
 
  * <https://docs.docker.com/engine/cli/proxy/>
 
-### WSL2 Workarounds
+### WSL2 workarounds
 
 Enable systemd:
 
@@ -97,10 +97,10 @@ See:
 
 * <https://learn.microsoft.com/ja-jp/windows/wsl/wsl-config>
 
-Podman Setup
+Podman setup
 ------------------------------------------------------------------------
 
-### Podman Installation
+### Podman installation
 
 ```bash
 sudo apt install -y \
@@ -109,7 +109,7 @@ sudo apt install -y \
   podman-docker
 ```
 
-### Podman Configuration
+### Podman configuration
 
 ```bash
 sudo vim /etc/containers/registries.conf.d/registries.conf
@@ -135,7 +135,7 @@ See:
 
 * <https://github.com/containers/image/blob/main/docs/containers-registries.conf.5.md>
 
-### WSL2 Workarounds
+### WSL2 workarounds
 
 Mount / as recursively shared:
 
@@ -155,16 +155,16 @@ See:
 * <https://github.com/microsoft/WSL/issues/8922>
 * <https://learn.microsoft.com/ja-jp/windows/wsl/wsl-config>
 
-Kubernetes Installation
+Kubernetes installation
 ------------------------------------------------------------------------
 
-### kubeadm Installation
+### kubeadm installation
 
 See:
 
 * <https://kubernetes.io/ja/docs/setup/production-environment/tools/kubeadm/install-kubeadm/>
 
-### k3s Installation
+### k3s installation
 
 See:
 

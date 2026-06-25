@@ -4,7 +4,7 @@ Apple macOS setup note
 Initial setup
 ------------------------------------------------------------------------
 
-### System Settings
+### System settings
 
  * Setup FileVault2
  * Setup networks (Wi-Fis, VPNs, ...)
@@ -43,7 +43,7 @@ brew update && brew upgrade && brew autoremove && brew cleanup
 Console applications
 ------------------------------------------------------------------------
 
-### Shell Basics
+### Shell basics
 
 ```bash
 brew install \

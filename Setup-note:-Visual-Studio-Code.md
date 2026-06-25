@@ -1,7 +1,7 @@
 Visual Studio Code setup note
 ========================================================================
 
-Core Extensions
+Core extensions
 ------------------------------------------------------------------------
 
  * Codex - OpenAI's coding agent <https://marketplace.visualstudio.com/items?itemName=openai.chatgpt>
@@ -66,7 +66,7 @@ Use Git Graph for:
 GitLens Commit Graph is useful, but private repository support requires a paid plan or trial.
 For free private-repository workflows, keep both GitLens and Git Graph.
 
-Remote / Containers
+Remote / containers
 ------------------------------------------------------------------------
 
  * Remote - SSH <https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh>
@@ -105,7 +105,7 @@ Optional:
 Prefer installing the individual C/C++ extensions above.
 The extension pack is convenient for initial setup, but not required once the needed extensions are known.
 
-Languages / Web / Docs
+Languages / web / docs
 ------------------------------------------------------------------------
 
  * Go <https://marketplace.visualstudio.com/items?itemName=golang.go>
@@ -117,13 +117,13 @@ Languages / Web / Docs
 Install these when the corresponding project config exists.
 VS Code already includes strong built-in support for HTML, CSS, JavaScript, TypeScript, and Markdown basics.
 
-Optional / Niche
+Optional / niche
 ------------------------------------------------------------------------
 
  * PDF Viewer <https://marketplace.visualstudio.com/items?itemName=mathematic.vscode-pdf>
  * TROFF Syntax <https://marketplace.visualstudio.com/items?itemName=ban.troff>
 
-Removed / Not Default
+Removed / not default
 ------------------------------------------------------------------------
 
 These used to be in the setup note, but are no longer default choices:

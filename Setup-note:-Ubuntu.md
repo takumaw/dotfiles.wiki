@@ -161,7 +161,7 @@ sudo apt install -y \
   fonts-noto
 ```
 
-### Graphcics Processing
+### Graphics Processing
 
 ```bash
 sudo apt install -y \

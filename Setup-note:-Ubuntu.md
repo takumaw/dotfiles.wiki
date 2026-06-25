@@ -11,7 +11,7 @@ Initial setup
  * Updates and other software
    * Server
 
-### Optional: enable proxy
+### Enable proxy (optional)
 
 ```bash
 sudo vim /etc/environment
@@ -56,7 +56,7 @@ sudo vim /etc/systemd/timesyncd.conf
 sudo systemctl restart systemd-timesyncd
 ```
 
-### Optional: install root CA certificates
+### Install root CA certificates (optional)
 
 Place certs under `/usr/local/share/ca-certificates/`.
 
@@ -66,26 +66,26 @@ Then,
 sudo update-ca-certificates -v
 ```
 
-### Optional: update folder names
+### Update folder names (optional)
 
 ```bash
 LANG=C xdg-user-dirs-gtk-update
 ```
 
-### Optional: install network filesystems
+### Install network filesystems (optional)
 
 ```bash
 sudo apt install -y cifs-utils nfs-common
 ```
 
-### Optional: enable Cockpit web console
+### Enable Cockpit web console (optional)
 
 ```bash
 sudo apt install -y cockpit
 sudo systemctl enable --now cockpit
 ```
 
-### Optional: enable basic security
+### Enable basic security (optional)
 
 ```bash
 sudo apt install -y fail2ban logwatch

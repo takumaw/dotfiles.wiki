@@ -32,7 +32,7 @@ sudo dnf group install -y "Debugging"
 sudo dnf group install -y "Virtualization Host"
 ```
 
-### Optional: install SSH keys
+### Install SSH keys (optional)
 
 ```bash
 mkdir -p ~/.ssh
@@ -42,7 +42,7 @@ chmod 600 ~/.ssh/authorized_keys
 vim ~/.ssh/authorized_keys
 ```
 
-### Optional: enable proxy
+### Enable proxy (optional)
 
 ```bash
 sudo vim /etc/environment
@@ -52,7 +52,7 @@ sudo vim /etc/environment
 sudo vim /etc/yum.conf
 ```
 
-### Optional: install root CA certificates
+### Install root CA certificates (optional)
 
 Place certs under `/etc/pki/ca-trust/source/anchors/`.
 
@@ -117,13 +117,13 @@ Or,
 sudo systemctl disable --now chronyd.service
 ```
 
-### Optional: disable firewalld
+### Disable firewalld (optional)
 
 ```bash
 sudo systemctl disable --now firewalld.service
 ```
 
-### Optional: disable SELinux
+### Disable SELinux (optional)
 
 ```bash
 sudo grubby --update-kernel=ALL --args="selinux=0"
@@ -133,20 +133,20 @@ sudo grubby --update-kernel=ALL --args="selinux=0"
 sudo vim /etc/selinux/config
 ```
 
-### Optional: disable graphical boot
+### Disable graphical boot (optional)
 
 ```bash
 sudo grubby --update-kernel=ALL --remove-args="quiet rhgb"
 ```
 
-### Optional: disable graphical environment
+### Disable graphical environment (optional)
 
 ```bash
 sudo systemctl set-default multi-user.target
 sudo systemctl isolate multi-user.target
 ```
 
-### Optional: enable serial console
+### Enable serial console (optional)
 
 ```bash
 for tty in /dev/ttyS*; do echo $tty > $tty; done
@@ -156,7 +156,7 @@ for tty in /dev/ttyS*; do echo $tty > $tty; done
 sudo grubby --update-kernel=ALL --args="console=ttyS*,115200 console=tty0"
 ```
 
-### Optional: enable HugePage
+### Enable HugePage (optional)
 
 ```bash
 sudo mkdir -p /etc/tuned/virtual-host-custom
@@ -216,7 +216,7 @@ sudo systemctl restart kdump.service
 echo c > /proc/sysrq-trigger
 ```
 
-### Optional: create bridge
+### Create bridge (optional)
 
 ```bash
 sudo nmcli connection add type bridge con-name br0 ifname br0
@@ -242,7 +242,7 @@ sudo virsh net-autostart br0
 sudo virsh net-start br0
 ```
 
-### Optional: define pool
+### Define pool (optional)
 
 ```xml
 <pool type='logical'>
@@ -286,13 +286,13 @@ sudo virsh pool-autostart default
 sudo virsh pool-start default
 ```
 
-### Optional: install network filesystems
+### Install network filesystems (optional)
 
 ```bash
 sudo dnf install -y cifs-utils nfs-utils
 ```
 
-### Optional: enable Cockpit web console
+### Enable Cockpit web console (optional)
 
 ```bash
 sudo dnf install -y cockpit
@@ -307,7 +307,7 @@ sudo vim /etc/cockpit/disallowed-users
 sudo dnf install -y cockpit-pcp
 ```
 
-### Optional: disable resource stat
+### Disable resource stat (optional)
 
 ```bash
 sudo systemctl disable --now pmlogger_daily.timer
@@ -324,7 +324,7 @@ cd /var/log/pcp/pmlogger
 sudo rm -rf /var/log/sa/*
 ```
 
-### Optional: enable TPM-based unlocking
+### Enable TPM-based unlocking (optional)
 
 ```bash
 sudo dnf install clevis-luks
@@ -334,7 +334,7 @@ sudo clevis luks list -d /dev/...
 sudo dracut -fv --regenerate-all
 ```
 
-### Optional: modify LVM
+### Modify LVM (optional)
 
 ```bash
 sudo swapoff --all
@@ -348,7 +348,7 @@ sudo lvextend -l +100%FREE {VG}/root
 sudo xfs_growfs /
 ```
 
-### Optional: update folder names
+### Update folder names (optional)
 
 ```bash
 LANG=C xdg-user-dirs-gtk-update

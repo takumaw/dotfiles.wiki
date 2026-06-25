@@ -107,7 +107,6 @@ Console applications
 ```bash
 sudo apt install -y \
   7zip \
-  btop \
   psmisc \
   pv \
   rsync \

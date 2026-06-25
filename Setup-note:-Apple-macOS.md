@@ -44,7 +44,6 @@ Console applications
 ```bash
 brew install \
   7zip \
-  btop \
   pstree \
   pv \
   rsync \

@@ -15,16 +15,12 @@ Initial setup
 ### Enable Touch ID for sudo
 
 ```bash
-sudo vim /etc/pam.d/sudo
+sudo vim /etc/pam.d/sudo_local
 ```
 
 ```
 auth       sufficient     pam_tid.so
 ```
-
-or see:
-
-* <https://github.com/artginzburg/sudo-touchid>
 
 ### Install Xcode command line tools
 

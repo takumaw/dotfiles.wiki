@@ -1,4 +1,4 @@
-Red Hat Enterprise Linux setup note
+RHEL setup note
 ========================================================================
 
 Initial setup

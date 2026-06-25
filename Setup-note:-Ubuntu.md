@@ -14,8 +14,11 @@ Initial setup
 ### Enable proxy (optional)
 
 ```bash
-sudo vim /etc/environment
-# set *_proxy environmental variables
+sudo tee -a /etc/environment >/dev/null <<'EOF'
+http_proxy="http://HOST:PORT"
+https_proxy="http://HOST:PORT"
+no_proxy="localhost,127.0.0.1"
+EOF
 ```
 
 ### Prepare essential utils
@@ -36,20 +39,18 @@ sudo dpkg-reconfigure -plow unattended-upgrades
 ```
 
 ```bash
-sudo vim /etc/apt/apt.conf.d/50unattended-upgrades
-```
-
-```
-// Uncomment Unattended-Upgrade::Allowed-Origins
+# Configure custom unattended-upgrades settings in a separate conf file
+sudo tee /etc/apt/apt.conf.d/99local-unattended-upgrades >/dev/null <<'EOF'
 Unattended-Upgrade::Remove-Unused-Dependencies "true";
 Unattended-Upgrade::Automatic-Reboot "true";
+EOF
 ```
 
 ### Enable time syncing
 
 ```bash
-sudo vim /etc/systemd/timesyncd.conf
-# => modify ntp server(s)
+# Set NTP server
+sudo sed -i 's/#NTP=/NTP=YOUR_NTP_SERVER/' /etc/systemd/timesyncd.conf
 ```
 
 ```bash

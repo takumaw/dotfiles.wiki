@@ -37,19 +37,22 @@ sudo dnf group install -y "Virtualization Host"
 ```bash
 mkdir -p ~/.ssh
 chmod 700 ~/.ssh
-touch ~/.ssh/authorized_keys
+echo "ssh-ed25519 AAAAC3..." >> ~/.ssh/authorized_keys
 chmod 600 ~/.ssh/authorized_keys
-vim ~/.ssh/authorized_keys
 ```
 
 ### Enable proxy (optional)
 
 ```bash
-sudo vim /etc/environment
+sudo tee -a /etc/environment >/dev/null <<'EOF'
+http_proxy="http://HOST:PORT"
+https_proxy="http://HOST:PORT"
+no_proxy="localhost,127.0.0.1"
+EOF
 ```
 
 ```bash
-sudo vim /etc/yum.conf
+echo "proxy=http://HOST:PORT" | sudo tee -a /etc/dnf/dnf.conf >/dev/null
 ```
 
 ### Install root CA certificates (optional)
@@ -87,7 +90,7 @@ sudo dnf install -y dnf-automatic
 ```
 
 ```bash
-sudo vim /etc/dnf/automatic.conf
+sudo sed -i 's/apply_updates = no/apply_updates = yes/' /etc/dnf/automatic.conf
 ```
 
 ```bash
@@ -101,8 +104,9 @@ sudo dnf install -y chrony
 ```
 
 ```bash
-sudo vim /etc/chrony.conf
-# => modify ntp server(s)
+# Comment out default pools and add custom server
+sudo sed -i 's/^pool/# pool/' /etc/chrony.conf
+echo "server YOUR_NTP_SERVER iburst" | sudo tee -a /etc/chrony.conf >/dev/null
 ```
 
 ```bash
@@ -129,8 +133,8 @@ sudo systemctl disable --now firewalld.service
 sudo grubby --update-kernel=ALL --args="selinux=0"
 ```
 
-```
-sudo vim /etc/selinux/config
+```bash
+sudo sed -i 's/SELINUX=enforcing/SELINUX=disabled/' /etc/selinux/config
 ```
 
 ### Disable graphical boot (optional)
@@ -160,15 +164,13 @@ sudo grubby --update-kernel=ALL --args="console=ttyS*,115200 console=tty0"
 
 ```bash
 sudo mkdir -p /etc/tuned/virtual-host-custom
-sudo vim /etc/tuned/virtual-host-custom/tuned.conf
-```
-
-```ini
+sudo tee /etc/tuned/virtual-host-custom/tuned.conf >/dev/null <<'EOF'
 [main]
 include=virtual-host
 
 [bootloader]
 cmdline="default_hugepagesz=1G hugepagesz=1G hugepages=..."
+EOF
 ```
 
 then,
@@ -195,16 +197,16 @@ sudo xfs_admin -u ...
 ```
 
 ```bash
-sudo vim /etc/fstab
+# Add partition to /etc/fstab (e.g. for /var/crash)
+echo "UUID=YOUR_UUID /var/crash xfs defaults 0 0" | sudo tee -a /etc/fstab >/dev/null
 ```
 
 ```bash
-sudo vim /etc/kdump.conf
-```
-
-```text
-xfs UUID=
+# Configure kdump.conf
+sudo tee /etc/kdump.conf >/dev/null <<'EOF'
+xfs UUID=YOUR_UUID
 path /
+EOF
 ```
 
 ```bash
@@ -300,7 +302,8 @@ sudo systemctl enable --now cockpit.socket
 ```
 
 ```bash
-sudo vim /etc/cockpit/disallowed-users
+# Allow root login to Cockpit if needed (comment out root)
+sudo sed -i 's/^root$/#root/' /etc/cockpit/disallowed-users
 ```
 
 ```bash

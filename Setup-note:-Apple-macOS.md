@@ -13,13 +13,9 @@ Initial setup
  * Restore home directory (`~/Library`, ...)
 
 ### Enable Touch ID for sudo
-
 ```bash
-sudo vim /etc/pam.d/sudo_local
-```
-
-```
-auth       sufficient     pam_tid.so
+[ ! -f /etc/pam.d/sudo_local ] && sudo cp /etc/pam.d/sudo_local.template /etc/pam.d/sudo_local
+echo "auth       sufficient     pam_tid.so" | sudo tee -a /etc/pam.d/sudo_local >/dev/null
 ```
 
 ### Install Xcode command line tools

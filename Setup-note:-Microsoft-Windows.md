@@ -91,10 +91,7 @@ sudo systemctl mask e2scrub_reap.service e2scrub_all.timer
 ```
 
 ```bash
-sudo vim /etc/environment.sh
-```
-
-```bash
+sudo tee /etc/environment.sh >/dev/null <<'EOF'
 # Shared loader: export KEY=VALUE pairs from /etc/environment.
 # Sourced by /etc/zsh/zshenv (all zsh) and /etc/profile.d/load-environment.sh
 # (POSIX login shells). WSL2 launches shells via its relay path, bypassing
@@ -117,22 +114,17 @@ if [ -r /etc/environment ]; then
   done < /etc/environment
   unset _envline _envkey _envval
 fi
+EOF
 ```
 
 ```bash
-sudo vim /etc/zsh/zshenv
+echo "[ -r /etc/environment.sh ] && emulate sh -c '. /etc/environment.sh'" | sudo tee -a /etc/zsh/zshenv >/dev/null
 ```
 
 ```bash
-[ -r /etc/environment.sh ] && emulate sh -c '. /etc/environment.sh'
-```
-
-```bash
-sudo vim /etc/profile.d/load-environment.sh
-```
-
-```bash
+sudo tee /etc/profile.d/load-environment.sh >/dev/null <<'EOF'
 [ -r /etc/environment.sh ] && . /etc/environment.sh
+EOF
 ```
 
 ### Enable Ubuntu automatic updates

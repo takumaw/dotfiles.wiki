@@ -13,17 +13,13 @@ See:
 ### Global configuration
 
 ```bash
-sudo touch /etc/npmrc
-sudo chmod 644 /etc/npmrc
 sudo mkdir /usr/etc
 cd /usr/etc
 sudo ln -s /etc/npmrc
-sudo vim /etc/npmrc
-```
-
-```ini
+sudo tee /etc/npmrc >/dev/null <<'EOF'
 prefix=/usr/local
 cafile=/etc/ssl/certs/ca-certificates.crt
+EOF
 ```
 
 ### Use host's CA bundle

@@ -13,10 +13,7 @@ See:
 ### Daemon configuration
 
 ```bash
-sudo vim /etc/docker/daemon.json
-```
-
-```json
+sudo tee /etc/docker/daemon.json >/dev/null <<'EOF'
 {
   "log-driver": "json-file",
   "log-opts": {
@@ -42,6 +39,7 @@ sudo vim /etc/docker/daemon.json
     "no-proxy": "NO_PROXY_HOSTS"
   }
 }
+EOF
 ```
 
 ```bash
@@ -60,10 +58,7 @@ See also:
 
 ```bash
 mkdir -p ~/.docker
-vim ~/.docker/config.json
-```
-
-```json
+tee ~/.docker/config.json >/dev/null <<'EOF'
 {
   "proxies": {
     "default": {
@@ -74,6 +69,7 @@ vim ~/.docker/config.json
     }
   }
 }
+EOF
 ```
 
 See also:
@@ -85,12 +81,10 @@ See also:
 Enable systemd:
 
 ```bash
-sudo vim /etc/wsl.conf
-```
-
-```ini
+sudo tee /etc/wsl.conf >/dev/null <<'EOF'
 [boot]
 systemd=true
+EOF
 ```
 
 See:
@@ -112,23 +106,20 @@ sudo apt install -y \
 ### Podman configuration
 
 ```bash
-sudo vim /etc/containers/registries.conf.d/registries.conf
-```
-
-```toml
+sudo mkdir -p /etc/containers/registries.conf.d
+sudo tee /etc/containers/registries.conf.d/registries.conf >/dev/null <<'EOF'
 unqualified-search-registries = ["registry.access.redhat.com", "registry.redhat.io", "quay.io", "docker.io"]
+EOF
 ```
 
 ```bash
-sudo vim /etc/containers/registries.conf.d/mirror.conf
-```
-
-```toml
+sudo tee /etc/containers/registries.conf.d/mirror.conf >/dev/null <<'EOF'
 [[registry]]
 location = "docker.io"
 
 [[registry.mirror]]
 location = "mirror.gcr.io"
+EOF
 ```
 
 See:
@@ -140,13 +131,11 @@ See:
 Mount / as recursively shared:
 
 ```bash
-sudo vim /etc/wsl.conf
-```
-
-```ini
+sudo tee /etc/wsl.conf >/dev/null <<'EOF'
 [boot]
 systemd=true
 command=mount --make-rshared /
+EOF
 ```
 
 See:

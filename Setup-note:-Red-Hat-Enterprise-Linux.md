@@ -22,7 +22,7 @@ Initial setup
    * rl (w/ LUKS)
      * `rl-root`: `/`: 200 GiB
      * `rl-log`: `/var/log`: 50 GiB
-     * `rl-libvirt`: `/var/ib/libvirt`: 200 GiB -
+     * `rl-libvirt`: `/var/lib/libvirt`: 200 GiB -
 
 ```bash
 sudo dnf group install -y "Server with GUI"

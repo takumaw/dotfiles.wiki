@@ -92,7 +92,7 @@ sudo systemctl mask e2scrub_reap.service e2scrub_all.timer
 
 ### Enable Ubuntu automatic updates
 
-On the Task Scheduler, define a task to run the command below on PowerShell (in Priviledged mode):
+On the Task Scheduler, define a task to run the command below on PowerShell (in Privileged mode):
 
 ```powershell
 wsl --distribution Ubuntu --user root --cd ~ -- /bin/zsh -c " sudo apt update; sudo apt upgrade -y; sudo apt autoremove -y; sudo apt autoclean"
@@ -104,7 +104,7 @@ See also:
 
 ### Enable WSL2-Hyper-V access
 
-On the Task Scheduler, define a task to run the command below on PowerShell (in Priviledged mode):
+On the Task Scheduler, define a task to run the command below on PowerShell (in Privileged mode):
 
 ```powershell
 wsl --distribution Ubuntu --user root --cd ~ -- true

@@ -124,12 +124,6 @@ sudo apt install -y \
   socat
 ```
 
-```bash
-sudo apt install -y \
-  termshark \
-  tshark \
-  wireshark
-```
 
 ### Text processing
 

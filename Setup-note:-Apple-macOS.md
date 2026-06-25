@@ -258,5 +258,4 @@ Graphical applications
  * Microsoft Visual Studio Code
  * JetBrains DataGrip
  * JetBrains IntelliJ IDEA
- * Wireshark
  * Burp Suite

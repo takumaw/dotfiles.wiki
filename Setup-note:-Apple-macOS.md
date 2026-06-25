@@ -69,13 +69,10 @@ brew install \
 
 ```bash
 brew install \
-  asciidoc \
-  docbook \
-  dos2unix \
+  asciidoctor \
   doxygen \
   help2man \
   jq \
-  nkf \
   pandoc \
   qpdf \
   sphinx-doc \

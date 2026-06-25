@@ -129,13 +129,10 @@ sudo apt install -y \
 
 ```bash
 sudo apt install -y \
-  asciidoc \
-  docbook \
-  dos2unix \
+  asciidoctor \
   doxygen \
   help2man \
   jq \
-  nkf \
   pandoc \
   qpdf \
   sphinx-doc \

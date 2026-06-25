@@ -61,10 +61,8 @@ brew install \
 ```bash
 brew install \
   iperf3 \
-  mitmproxy \
   nmap \
-  socat \
-  telnet
+  socat
 ```
 
 ### Text processing

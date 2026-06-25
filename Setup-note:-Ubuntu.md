@@ -120,10 +120,8 @@ sudo apt install -y \
 sudo apt install -y \
   bind9-dnsutils \
   iperf3 \
-  mitmproxy \
   nmap \
-  socat \
-  telnet
+  socat
 ```
 
 ```bash

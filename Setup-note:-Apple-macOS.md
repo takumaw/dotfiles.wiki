@@ -47,6 +47,7 @@ brew install \
   pstree \
   pv \
   rsync \
+  tealdeer \
   tmux \
   tree
 ```

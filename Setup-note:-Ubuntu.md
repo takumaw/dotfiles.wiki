@@ -110,6 +110,7 @@ sudo apt install -y \
   psmisc \
   pv \
   rsync \
+  tealdeer \
   tmux \
   tree
 ```

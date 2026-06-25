@@ -108,10 +108,8 @@ Console applications
 sudo apt install -y \
   7zip \
   btop \
-  jdupes \
   psmisc \
   pv \
-  rename \
   rsync \
   tmux \
   tree

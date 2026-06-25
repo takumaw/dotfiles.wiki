@@ -45,10 +45,8 @@ Console applications
 brew install \
   7zip \
   btop \
-  jdupes \
   pstree \
   pv \
-  rename \
   rsync \
   tmux \
   tree

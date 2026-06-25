@@ -195,3 +195,24 @@ EOF
 See:
 
 * <https://docs.k3s.io/installation/private-registry>
+
+Apple container setup
+------------------------------------------------------------------------
+
+Optimized, native Swift-based runtime to run Linux containers on Apple Silicon Macs (macOS 15.0 or later).
+
+### Apple container installation
+
+See:
+
+* <https://github.com/apple/container>
+
+Download the latest signed `.pkg` installer from the GitHub Releases page and install it.
+
+### Start the service
+
+```bash
+container system start
+```
+
+*(During the first startup, follow the prompt to download and install the default Linux kernel).

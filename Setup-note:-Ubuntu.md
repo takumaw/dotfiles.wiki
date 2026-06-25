@@ -142,12 +142,17 @@ sudo apt install -y \
 
 ```bash
 sudo apt install -y \
+  fonts-ipafont \
+  fonts-ipaexfont \
+  fonts-morisawa-bizud \
+  fonts-noto \
+  fonts-noto-cjk \
   texlive-full
 ```
 
 ```bash
-sudo apt install -y \
-  fonts-noto
+# Configure TeX Live to use Noto fonts as default
+sudo kanji-config-updmap-sys noto
 ```
 
 ### Graphics processing

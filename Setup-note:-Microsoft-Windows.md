@@ -90,6 +90,51 @@ sudo systemctl disable --now apport.service apport-autoreport.timer
 sudo systemctl mask e2scrub_reap.service e2scrub_all.timer
 ```
 
+```bash
+sudo vim /etc/environment.sh
+```
+
+```bash
+# Shared loader: export KEY=VALUE pairs from /etc/environment.
+# Sourced by /etc/zsh/zshenv (all zsh) and /etc/profile.d/load-environment.sh
+# (POSIX login shells). WSL2 launches shells via its relay path, bypassing
+# PAM/pam_env, so /etc/environment is not auto-loaded there (unlike sudo/ssh,
+# which go through PAM). PATH is skipped: WSL init already built it.
+# Keep this POSIX sh so both interpreters can source it.
+if [ -r /etc/environment ]; then
+  while IFS= read -r _envline; do
+    case $_envline in
+      ''|'#'*|PATH=*) continue ;;
+      *=*)
+        _envkey=${_envline%%=*}
+        _envval=${_envline#*=}
+        case $_envval in
+          '"'*'"') _envval=${_envval#\"}; _envval=${_envval%\"} ;;
+        esac
+        export "$_envkey=$_envval"
+        ;;
+    esac
+  done < /etc/environment
+  unset _envline _envkey _envval
+fi
+```
+
+```bash
+sudo vim /etc/zsh/zshenv
+```
+
+```bash
+[ -r /etc/environment.sh ] && emulate sh -c '. /etc/environment.sh'
+```
+
+```bash
+sudo vim /etc/profile.d/load-environment.sh
+```
+
+```bash
+[ -r /etc/environment.sh ] && . /etc/environment.sh
+```
+
 ### Enable Ubuntu automatic updates
 
 On the Task Scheduler, define a task to run the command below on PowerShell (in Privileged mode):

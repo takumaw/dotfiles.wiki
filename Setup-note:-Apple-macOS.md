@@ -57,15 +57,6 @@ brew install \
   zsh-completions
 ```
 
-### Networking
-
-```bash
-brew install \
-  iperf3 \
-  nmap \
-  socat
-```
-
 ### Text processing
 
 ```bash
@@ -88,16 +79,54 @@ brew install \
   imagemagick
 ```
 
-### Automation
+### Networking
 
 ```bash
-brew install ansible
+brew install \
+  iperf3 \
+  nmap \
+  socat
 ```
 
 ### Remote management
 
 ```bash
 brew install ipmitool
+```
+
+### Automation
+
+```bash
+brew install ansible
+```
+
+### Version control
+
+```bash
+brew install \
+  git \
+  git-delta \
+  git-extras \
+  git-filter-repo \
+  git-lfs \
+  tig
+```
+
+```bash
+brew install subversion
+```
+
+### Containers
+
+See:
+
+* [[Setup note: Container]]
+
+### Databases
+
+```bash
+brew install \
+  sqlite
 ```
 
 ### Build tools
@@ -119,35 +148,6 @@ brew install \
   clang-format
 ```
 
-### Version control
-
-```bash
-brew install \
-  git \
-  git-delta \
-  git-extras \
-  git-filter-repo \
-  git-lfs \
-  tig
-```
-
-```bash
-brew install subversion
-```
-
-### Databases
-
-```bash
-brew install \
-  sqlite
-```
-
-### Containers
-
-See:
-
-* [[Setup note: Container]]
-
 ### Python-specific
 
 ```bash
@@ -168,6 +168,34 @@ See:
 
 * [[Setup note: Node.js]]
 
+### Go-specific
+
+```bash
+brew install go
+```
+
+See also:
+
+* <https://go.dev/doc/install>
+
+### Rust-specific
+
+See:
+
+* <https://www.rust-lang.org/tools/install>
+
+```bash
+brew install \
+  rustc-completion
+```
+
+### Swift-specific
+
+```bash
+brew install \
+  swiftlint
+```
+
 ### Java-specific
 
 ```bash
@@ -182,27 +210,6 @@ brew install \
   maven-completion
 ```
 
-### Rust-specific
-
-See:
-
-* <https://www.rust-lang.org/tools/install>
-
-```bash
-brew install \
-  rustc-completion
-```
-
-### Go-specific
-
-```bash
-brew install go
-```
-
-See also:
-
-* <https://go.dev/doc/install>
-
 ### Haskell-specific
 
 See:
@@ -214,13 +221,6 @@ See:
 See:
 
 * <https://ocaml.org/install#linux_mac_bsd>
-
-### Swift-specific
-
-```bash
-brew install \
-  swiftlint
-```
 
 Graphical applications
 ------------------------------------------------------------------------

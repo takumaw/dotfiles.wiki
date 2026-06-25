@@ -115,17 +115,6 @@ sudo apt install -y \
   tree
 ```
 
-### Networking
-
-```bash
-sudo apt install -y \
-  bind9-dnsutils \
-  iperf3 \
-  nmap \
-  socat
-```
-
-
 ### Text processing
 
 ```bash
@@ -163,6 +152,23 @@ sudo apt install -y \
   imagemagick
 ```
 
+### Networking
+
+```bash
+sudo apt install -y \
+  bind9-dnsutils \
+  iperf3 \
+  nmap \
+  socat
+```
+
+### Remote management
+
+```
+sudo apt install -y \
+  ipmitool
+```
+
 ### Automation
  
 ```bash
@@ -174,11 +180,38 @@ See:
 
 * <https://docs.ansible.com/ansible/latest/installation_guide/intro_installation.html#ubuntu-ansible>
 
-### Remote management
+### Version control
 
-```
+```bash
+sudo add-apt-repository -y --update ppa:git-core/ppa
 sudo apt install -y \
-  ipmitool
+  git \
+  git-delta \
+  git-extras \
+  git-filter-repo \
+  git-lfs \
+  tig
+```
+
+See:
+
+* <https://git-scm.com/download/linux>
+
+```bash
+sudo apt install -y subversion
+```
+
+### Containers
+
+See:
+
+* [[Setup note: Container]]
+
+### Databases
+ 
+```bash
+sudo apt install -y \
+  sqlite3
 ```
 
 ### Build tools
@@ -220,40 +253,6 @@ sudo apt install -y \
   trace-cmd
 ```
 
-### Version control
-
-```bash
-sudo add-apt-repository -y --update ppa:git-core/ppa
-sudo apt install -y \
-  git \
-  git-delta \
-  git-extras \
-  git-filter-repo \
-  git-lfs \
-  tig
-```
-
-See:
-
-* <https://git-scm.com/download/linux>
-
-```bash
-sudo apt install -y subversion
-```
-
-### Databases
- 
-```bash
-sudo apt install -y \
-  sqlite3
-```
-
-### Containers
-
-See:
-
-* [[Setup note: Container]]
-
 ### Python-specific
 
 See:
@@ -266,20 +265,6 @@ See:
 
 * [[Setup note: Node.js]]
 
-### Java-specific
-
-```bash
-sudo apt install -y \
-  gradle \
-  maven
-```
-
-### Rust-specific
-
-See:
-
-* <https://www.rust-lang.org/tools/install>
-
 ### Go-specific
 
 ```bash
@@ -289,6 +274,20 @@ sudo apt install -y golang
 See also:
 
 * <https://go.dev/doc/install>
+
+### Rust-specific
+
+See:
+
+* <https://www.rust-lang.org/tools/install>
+
+### Java-specific
+
+```bash
+sudo apt install -y \
+  gradle \
+  maven
+```
 
 ### Haskell-specific
 

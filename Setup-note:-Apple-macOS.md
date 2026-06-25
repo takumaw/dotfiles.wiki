@@ -15,7 +15,7 @@ Initial setup
 ### Enable Touch ID for sudo
 ```bash
 [ ! -f /etc/pam.d/sudo_local ] && sudo cp /etc/pam.d/sudo_local.template /etc/pam.d/sudo_local
-echo "auth       sufficient     pam_tid.so" | sudo tee -a /etc/pam.d/sudo_local >/dev/null
+echo "auth       sufficient     pam_tid.so" | sudo tee -a /etc/pam.d/sudo_local
 ```
 
 ### Install Xcode command line tools

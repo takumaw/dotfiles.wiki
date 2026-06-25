@@ -14,7 +14,7 @@ Initial setup
 ### Enable proxy (optional)
 
 ```bash
-sudo tee -a /etc/environment >/dev/null <<'EOF'
+sudo tee -a /etc/environment <<'EOF'
 http_proxy="http://HOST:PORT"
 https_proxy="http://HOST:PORT"
 no_proxy="localhost,127.0.0.1"
@@ -40,7 +40,7 @@ sudo dpkg-reconfigure -plow unattended-upgrades
 
 ```bash
 # Configure custom unattended-upgrades settings in a separate conf file
-sudo tee /etc/apt/apt.conf.d/99local-unattended-upgrades >/dev/null <<'EOF'
+sudo tee /etc/apt/apt.conf.d/99local-unattended-upgrades <<'EOF'
 Unattended-Upgrade::Remove-Unused-Dependencies "true";
 Unattended-Upgrade::Automatic-Reboot "true";
 EOF
@@ -51,6 +51,7 @@ EOF
 ```bash
 # Set NTP server
 sudo sed -i 's/#NTP=/NTP=YOUR_NTP_SERVER/' /etc/systemd/timesyncd.conf
+grep NTP /etc/systemd/timesyncd.conf
 ```
 
 ```bash

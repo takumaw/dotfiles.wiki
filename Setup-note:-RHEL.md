@@ -44,7 +44,7 @@ chmod 600 ~/.ssh/authorized_keys
 ### Enable proxy (optional)
 
 ```bash
-sudo tee -a /etc/environment >/dev/null <<'EOF'
+sudo tee -a /etc/environment <<'EOF'
 http_proxy="http://HOST:PORT"
 https_proxy="http://HOST:PORT"
 no_proxy="localhost,127.0.0.1"
@@ -52,7 +52,7 @@ EOF
 ```
 
 ```bash
-echo "proxy=http://HOST:PORT" | sudo tee -a /etc/dnf/dnf.conf >/dev/null
+echo "proxy=http://HOST:PORT" | sudo tee -a /etc/dnf/dnf.conf
 ```
 
 ### Install root CA certificates (optional)
@@ -91,6 +91,7 @@ sudo dnf install -y dnf-automatic
 
 ```bash
 sudo sed -i 's/apply_updates = no/apply_updates = yes/' /etc/dnf/automatic.conf
+grep apply_updates /etc/dnf/automatic.conf
 ```
 
 ```bash
@@ -106,7 +107,7 @@ sudo dnf install -y chrony
 ```bash
 # Comment out default pools and add custom server
 sudo sed -i 's/^pool/# pool/' /etc/chrony.conf
-echo "server YOUR_NTP_SERVER iburst" | sudo tee -a /etc/chrony.conf >/dev/null
+echo "server YOUR_NTP_SERVER iburst" | sudo tee -a /etc/chrony.conf
 ```
 
 ```bash
@@ -135,6 +136,7 @@ sudo grubby --update-kernel=ALL --args="selinux=0"
 
 ```bash
 sudo sed -i 's/SELINUX=enforcing/SELINUX=disabled/' /etc/selinux/config
+grep SELINUX= /etc/selinux/config
 ```
 
 ### Disable graphical boot (optional)
@@ -164,7 +166,7 @@ sudo grubby --update-kernel=ALL --args="console=ttyS*,115200 console=tty0"
 
 ```bash
 sudo mkdir -p /etc/tuned/virtual-host-custom
-sudo tee /etc/tuned/virtual-host-custom/tuned.conf >/dev/null <<'EOF'
+sudo tee /etc/tuned/virtual-host-custom/tuned.conf <<'EOF'
 [main]
 include=virtual-host
 
@@ -198,12 +200,12 @@ sudo xfs_admin -u ...
 
 ```bash
 # Add partition to /etc/fstab (e.g. for /var/crash)
-echo "UUID=YOUR_UUID /var/crash xfs defaults 0 0" | sudo tee -a /etc/fstab >/dev/null
+echo "UUID=YOUR_UUID /var/crash xfs defaults 0 0" | sudo tee -a /etc/fstab
 ```
 
 ```bash
 # Configure kdump.conf
-sudo tee /etc/kdump.conf >/dev/null <<'EOF'
+sudo tee /etc/kdump.conf <<'EOF'
 xfs UUID=YOUR_UUID
 path /
 EOF
@@ -304,6 +306,7 @@ sudo systemctl enable --now cockpit.socket
 ```bash
 # Allow root login to Cockpit if needed (comment out root)
 sudo sed -i 's/^root$/#root/' /etc/cockpit/disallowed-users
+cat /etc/cockpit/disallowed-users
 ```
 
 ```bash

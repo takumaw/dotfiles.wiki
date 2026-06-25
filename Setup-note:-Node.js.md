@@ -16,7 +16,7 @@ See:
 sudo mkdir /usr/etc
 cd /usr/etc
 sudo ln -s /etc/npmrc
-sudo tee /etc/npmrc >/dev/null <<'EOF'
+sudo tee /etc/npmrc <<'EOF'
 prefix=/usr/local
 cafile=/etc/ssl/certs/ca-certificates.crt
 EOF

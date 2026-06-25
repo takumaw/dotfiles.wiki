@@ -13,7 +13,7 @@ See:
 ### Daemon configuration
 
 ```bash
-sudo tee /etc/docker/daemon.json >/dev/null <<'EOF'
+sudo tee /etc/docker/daemon.json <<'EOF'
 {
   "log-driver": "json-file",
   "log-opts": {
@@ -58,7 +58,7 @@ See also:
 
 ```bash
 mkdir -p ~/.docker
-tee ~/.docker/config.json >/dev/null <<'EOF'
+tee ~/.docker/config.json <<'EOF'
 {
   "proxies": {
     "default": {
@@ -81,7 +81,7 @@ See also:
 Enable systemd:
 
 ```bash
-sudo tee /etc/wsl.conf >/dev/null <<'EOF'
+sudo tee /etc/wsl.conf <<'EOF'
 [boot]
 systemd=true
 EOF
@@ -107,13 +107,13 @@ sudo apt install -y \
 
 ```bash
 sudo mkdir -p /etc/containers/registries.conf.d
-sudo tee /etc/containers/registries.conf.d/registries.conf >/dev/null <<'EOF'
+sudo tee /etc/containers/registries.conf.d/registries.conf <<'EOF'
 unqualified-search-registries = ["registry.access.redhat.com", "registry.redhat.io", "quay.io", "docker.io"]
 EOF
 ```
 
 ```bash
-sudo tee /etc/containers/registries.conf.d/mirror.conf >/dev/null <<'EOF'
+sudo tee /etc/containers/registries.conf.d/mirror.conf <<'EOF'
 [[registry]]
 location = "docker.io"
 
@@ -131,7 +131,7 @@ See:
 Mount / as recursively shared:
 
 ```bash
-sudo tee /etc/wsl.conf >/dev/null <<'EOF'
+sudo tee /etc/wsl.conf <<'EOF'
 [boot]
 systemd=true
 command=mount --make-rshared /
@@ -179,7 +179,7 @@ See:
 * <https://docs.k3s.io/ja/quick-start>
 
 ```bash
-sudo tee /etc/systemd/system/k3s.service.env >/dev/null <<'EOF'
+sudo tee /etc/systemd/system/k3s.service.env <<'EOF'
 HTTP_PROXY=http://HOST:PORT
 HTTPS_PROXY=http://HOST:PORT
 NO_PROXY=127.0.0.0/8,10.42.0.0/16,10.43.0.0/16,.svc,.cluster.local
@@ -192,7 +192,7 @@ See:
 
 ```bash
 sudo mkdir -p /etc/rancher/k3s
-sudo tee /etc/rancher/k3s/registries.yaml >/dev/null <<'EOF'
+sudo tee /etc/rancher/k3s/registries.yaml <<'EOF'
 mirrors:
   docker.io:
     endpoint:

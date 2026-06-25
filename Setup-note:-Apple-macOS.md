@@ -80,10 +80,11 @@ brew install \
   yq
 ```
 
-### Graphics processing
+### Media processing
 
 ```bash
 brew install \
+  ffmpeg \
   imagemagick
 ```
 

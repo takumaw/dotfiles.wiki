@@ -155,10 +155,11 @@ sudo apt install -y \
 sudo kanji-config-updmap-sys noto
 ```
 
-### Graphics processing
+### Media processing
 
 ```bash
 sudo apt install -y \
+  ffmpeg \
   imagemagick
 ```
 

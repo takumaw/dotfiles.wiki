@@ -181,7 +181,7 @@ sudo apt install -y \
   ipmitool
 ```
 
-### Build tools
+### Development tools
 
 ```bash
 sudo apt install -y build-essential
@@ -193,10 +193,9 @@ sudo apt install -y \
   autogen \
   automake \
   cmake \
-  libtool
+  libtool \
+  pkg-config
 ```
-
-### Debugging tools
 
 ```bash
 sudo apt install -y \

@@ -100,7 +100,7 @@ sudo apt update; sudo apt upgrade -y; sudo apt autoremove -y; sudo apt autoclean
 Console applications
 ------------------------------------------------------------------------
 
-### Shell Basics
+### Shell basics
 
 ```bash
 sudo apt install -y \
@@ -134,7 +134,7 @@ sudo apt install -y \
   wireshark
 ```
 
-### Text Processing
+### Text processing
 
 ```bash
 sudo apt install -y \
@@ -161,7 +161,7 @@ sudo apt install -y \
   fonts-noto
 ```
 
-### Graphics Processing
+### Graphics processing
 
 ```bash
 sudo apt install -y \
@@ -179,14 +179,14 @@ See:
 
 * <https://docs.ansible.com/ansible/latest/installation_guide/intro_installation.html#ubuntu-ansible>
 
-### Remote Management
+### Remote management
 
 ```
 sudo apt install -y \
   ipmitool
 ```
 
-### Build Tools
+### Build tools
 
 ```bash
 sudo apt install -y build-essential

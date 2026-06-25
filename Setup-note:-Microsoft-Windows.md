@@ -4,7 +4,7 @@ Microsoft Windows setup note
 Initial setup
 ------------------------------------------------------------------------
 
-### System Configs
+### System configs
 
 * Enable developer mode
 * Enable sudo
@@ -95,7 +95,7 @@ sudo systemctl mask e2scrub_reap.service e2scrub_all.timer
 On the Task Scheduler, define a task to run the command below on PowerShell (in Privileged mode):
 
 ```powershell
-wsl --distribution Ubuntu --user root --cd ~ -- /bin/zsh -c " sudo apt update; sudo apt upgrade -y; sudo apt autoremove -y; sudo apt autoclean"
+wsl --distribution Ubuntu --user root --cd ~ -- /bin/zsh -c "sudo apt update; sudo apt upgrade -y; sudo apt autoremove -y; sudo apt autoclean"
 ```
 
 See also:

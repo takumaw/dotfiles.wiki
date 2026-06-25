@@ -4,7 +4,7 @@ Red Hat Enterprise Linux setup note
 Initial setup
 ------------------------------------------------------------------------
 
-### Installer Selection
+### Installer selection
 
  * Language & Keyboard
    * Japanese
@@ -62,7 +62,7 @@ Then,
 sudo update-ca-trust extract
 ```
 
-### Enable Subscription
+### Enable subscription
 
 ```bash
 sudo hostnamectl set-hostname HOSTNAME
@@ -239,7 +239,7 @@ sudo nmcli con up br0
 ```bash
 sudo virsh net-define br0.xml
 sudo virsh net-autostart br0
-sudo virsh net-start br0.xml
+sudo virsh net-start br0
 ```
 
 ### Optional: define pool
@@ -307,7 +307,7 @@ sudo vim /etc/cockpit/disallowed-users
 sudo dnf install -y cockpit-pcp
 ```
 
-### Optional: Disable resource stat
+### Optional: disable resource stat
 
 ```bash
 sudo systemctl disable --now pmlogger_daily.timer
@@ -324,7 +324,7 @@ cd /var/log/pcp/pmlogger
 sudo rm -rf /var/log/sa/*
 ```
 
-### Optional: Enable TPM-based unlocking
+### Optional: enable TPM-based unlocking
 
 ```bash
 sudo dnf install clevis-luks

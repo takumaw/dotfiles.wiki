@@ -74,7 +74,7 @@ brew install \
   telnet
 ```
 
-### Text Processing
+### Text processing
 
 ```bash
 brew install \
@@ -104,13 +104,13 @@ brew install \
 brew install ansible
 ```
 
-### Remote Management
+### Remote management
 
 ```bash
 brew install ipmitool
 ```
 
-### Build Tools
+### Build tools
 
 ```bash
 brew install \

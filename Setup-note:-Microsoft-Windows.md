@@ -47,27 +47,6 @@ See:
 wsl --update
 ```
 
-### Install wslu
-
-For Ubuntu:
-
-```bash
-# add ppa if needed
-sudo add-apt-repository ppa:wslutilities/wslu
-sudo apt install -y wslu
-```
-
-For RHELs:
-
-```bash
-sudo dnf copr enable wslutilities/wslu
-sudo dnf install wslu
-```
-
-See:
-
-* <https://wslutiliti.es/wslu/install.html>
-
 ### Enable WSL tweaks
 
 For Ubuntu:

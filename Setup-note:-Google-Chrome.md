@@ -9,7 +9,7 @@ sudo apt-get install -y libnss3-tools
 ```
 
 ```bash
-sudo tee -a "${HOME}/load-local-cas-into-nssdb.sh" << 'EOF' >/dev/null
+tee -a "${HOME}/load-local-cas-into-nssdb.sh" << 'EOF' >/dev/null
 #!/usr/bin/env bash
 #
 # Import every CA certificate under /usr/local/share/ca-certificates/ into the

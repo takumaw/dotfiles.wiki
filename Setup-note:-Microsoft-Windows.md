@@ -141,6 +141,127 @@ See:
 * <https://learn.microsoft.com/en-my/windows/wsl/faq#why-do-i-not-have-internet-access-from-wsl->
 * <https://knowledge.broadcom.com/external/article/250344/windows-subsystem-for-linux-v2-windows.html>
 
+### Enable SSH agent relay (KeePassXC → Windows OpenSSH agent → WSL2)
+
+KeePassXC adds keys to the Windows OpenSSH agent, and wsl2-ssh-agent exposes that agent to WSL2 as a UNIX socket.
+
+On PowerShell (in Privileged mode):
+
+```powershell
+Set-Service ssh-agent -StartupType Automatic
+Start-Service ssh-agent
+```
+
+On KeePassXC:
+
+* Settings → SSH Agent
+  * Enable SSH Agent integration
+  * Use OpenSSH (not Pageant)
+* For each key entry: SSH Agent → Add key to agent when database is opened/unlocked
+
+On WSL2:
+
+```bash
+curl -fsSLO https://github.com/mame/wsl2-ssh-agent/releases/download/v0.9.7/wsl2-ssh-agent
+curl -fsSLO https://github.com/mame/wsl2-ssh-agent/releases/download/v0.9.7/checksums.txt
+grep ' wsl2-ssh-agent$' checksums.txt | sha256sum -c -
+sudo install -m 755 wsl2-ssh-agent /usr/local/bin/wsl2-ssh-agent
+```
+
+Put it in `/etc/zsh/zshenv`, not `zshrc`, so that non-interactive shells (e.g. `wsl --shell-type login <<'EOF'` from Windows, `wsl -e zsh -c ...`) also get `SSH_AUTH_SOCK`.
+Skip root (zshenv is read by root shells too, e.g. scheduled `wsl --user root ...` jobs) and keep an inherited `SSH_AUTH_SOCK` (e.g. a forwarded agent).
+
+```bash
+sudo tee -a /etc/zsh/zshenv <<'EOF'
+
+# wsl2-ssh-agent: bridge to Windows OpenSSH agent (KeePassXC-managed keys)
+if [[ $EUID -ne 0 && -z "$SSH_AUTH_SOCK" && -x /usr/local/bin/wsl2-ssh-agent ]]; then
+  eval "$(/usr/local/bin/wsl2-ssh-agent)"
+fi
+EOF
+```
+
+Check on a new shell:
+
+```bash
+ssh-add -l
+```
+
+See:
+
+* <https://github.com/mame/wsl2-ssh-agent>
+* <https://keepassxc.org/docs/KeePassXC_UserGuide#_ssh_agent>
+
+### Enable Secret Service backed by Windows Credential Manager (credrelay)
+
+WSL2 has no PAM login, so gnome-keyring's login keyring is never unlocked and apps (Chrome, gh, glab, Python keyring) either prompt for a new keyring password or fall back to plaintext.
+credrelay serves `org.freedesktop.secrets` on the session bus and stores every secret in the Windows Credential Manager, which Windows unlocks at logon.
+
+Notes:
+
+* systemd is not required. The D-Bus activation file starts credrelay on demand and again after it exits. The file in `/usr/local/share` takes precedence over gnome-keyring's in `/usr/share`.
+* Chrome and Python keyring only honor `DBUS_SESSION_BUS_ADDRESS`, so `/etc/zsh/zshenv` exports the address of the session bus that WSLg autolaunches via X11. Chrome started without it can't decrypt cookies encrypted with the keyring key (`v11`).
+* Credential names: gh and glab use the go-keyring format (`gh:github.com:<user>`, `glab:<host>:token:`), shared with their Windows builds. Others are `credrelay:<attributes>`.
+
+On WSL2:
+
+```bash
+v=v0.1.2
+for f in credrelay-client-linux-amd64 credrelay-server-windows-amd64.exe SHA256SUMS; do
+  curl -fsSLO "https://github.com/SvarogLab/credrelay/releases/download/$v/$f"
+done
+grep -E ' credrelay-(client-linux-amd64|server-windows-amd64\.exe)$' SHA256SUMS | sha256sum -c -
+sudo install -m 755 credrelay-client-linux-amd64 /usr/local/bin/credrelay-client
+sudo install -m 755 credrelay-server-windows-amd64.exe /usr/local/bin/credrelay-server.exe
+```
+
+```bash
+sudo install -d -m 755 /usr/local/share/dbus-1/services
+sudo tee /usr/local/share/dbus-1/services/org.freedesktop.secrets.service <<'EOF'
+[D-BUS Service]
+Name=org.freedesktop.secrets
+Exec=/usr/local/bin/credrelay-client --server-exe /usr/local/bin/credrelay-server.exe
+EOF
+```
+
+```bash
+sudo tee -a /etc/zsh/zshenv <<'EOF'
+
+# Export the session bus that WSLg autolaunches via X11, for clients that
+# only honor DBUS_SESSION_BUS_ADDRESS (e.g. Chrome, Python keyring).
+if [[ -z "$DBUS_SESSION_BUS_ADDRESS" && -n "$DISPLAY" && -x /usr/bin/dbus-launch ]]; then
+  eval "$(dbus-launch --autolaunch="$(</etc/machine-id)" --sh-syntax --close-stderr 2>/dev/null)"
+fi
+EOF
+```
+
+Restart WSL2 so that gnome-keyring, if already activated, releases the bus name:
+
+```powershell
+wsl --shutdown
+```
+
+Move tokens into the keyring (on a new shell):
+
+```bash
+gh auth login
+glab auth login --hostname <host> --stdin --use-keyring < <file-containing-PAT>
+```
+
+Check:
+
+```bash
+gh auth status   # shows "(keyring)"
+cmd.exe /c 'cmdkey /list:gh:* & cmdkey /list:glab:* & cmdkey /list:credrelay*'
+```
+
+Rollback: remove the activation file and stop `credrelay-client`; gnome-keyring is activated again on the next request. Chrome cookies written as `v11` become unreadable, so log in again.
+
+See:
+
+* <https://github.com/SvarogLab/credrelay>
+* <https://github.com/microsoft/WSL/issues/4254>
+
 ### Tweak Explorer
 
 See:

@@ -262,6 +262,27 @@ See:
 * <https://github.com/SvarogLab/credrelay>
 * <https://github.com/microsoft/WSL/issues/4254>
 
+### Use Git Credential Manager from WSL2
+
+Let Git on WSL2 use Git Credential Manager from Git for Windows, so that HTTPS credentials are stored in the Windows Credential Manager and shared with Git on Windows.
+Requires Git for Windows.
+
+On WSL2:
+
+```bash
+sudo git config --system credential.helper '/mnt/c/Program\ Files/Git/mingw64/bin/git-credential-manager.exe'
+```
+
+Check:
+
+```bash
+git config --show-origin --get-all credential.helper
+```
+
+See:
+
+* <https://github.com/git-ecosystem/git-credential-manager/blob/main/docs/wsl.md>
+
 ### Tweak Explorer
 
 See:

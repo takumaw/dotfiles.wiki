@@ -270,13 +270,20 @@ Requires Git for Windows.
 On WSL2:
 
 ```bash
-sudo git config --system credential.helper '/mnt/c/Program\ Files/Git/mingw64/bin/git-credential-manager.exe'
+sudo git config --system credential.helper '/mnt/c/Program\ Files/Git/ucrt64/bin/git-credential-manager.exe'
 ```
+
+The path depends on the Git for Windows layout.
+Recent releases (confirmed with 2.56.1) ship GCM under `ucrt64`; older ones used `mingw64`.
+When Git for Windows switches layouts, the old path stops existing and HTTPS authentication on WSL2 fails with `git-credential-manager.exe: not found`, so update the path after upgrading Git for Windows.
+
+GCM runs as a Windows application, so it reads its own settings (such as `credential.provider`) from the Git for Windows configuration (`%USERPROFILE%\.gitconfig`), not from the WSL2 one.
 
 Check:
 
 ```bash
 git config --show-origin --get-all credential.helper
+sh -c "$(git config --system --get credential.helper) --version"
 ```
 
 See:

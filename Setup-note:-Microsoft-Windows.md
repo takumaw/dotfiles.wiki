@@ -229,6 +229,19 @@ sudo tee -a /etc/zsh/zshenv <<'EOF'
 
 # Export the session bus that WSLg autolaunches via X11, for clients that
 # only honor DBUS_SESSION_BUS_ADDRESS (e.g. Chrome, Python keyring).
+# First drop an inherited address whose bus is gone: shells that outlive a WSL
+# restart keep the old one. Connect to it rather than test for the file, since
+# dead socket files stay in /tmp across restarts.
+if [[ "$DBUS_SESSION_BUS_ADDRESS" == unix:path=* ]] && zmodload zsh/net/socket 2>/dev/null; then
+  () {
+    local REPLY
+    if zsocket "${${DBUS_SESSION_BUS_ADDRESS#unix:path=}%%,*}" 2>/dev/null; then
+      exec {REPLY}>&-
+    else
+      unset DBUS_SESSION_BUS_ADDRESS
+    fi
+  }
+fi
 if [[ -z "$DBUS_SESSION_BUS_ADDRESS" && -n "$DISPLAY" && -x /usr/bin/dbus-launch ]]; then
   eval "$(dbus-launch --autolaunch="$(</etc/machine-id)" --sh-syntax --close-stderr 2>/dev/null)"
 fi

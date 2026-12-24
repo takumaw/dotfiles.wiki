@@ -141,9 +141,10 @@ See:
 * <https://learn.microsoft.com/en-my/windows/wsl/faq#why-do-i-not-have-internet-access-from-wsl->
 * <https://knowledge.broadcom.com/external/article/250344/windows-subsystem-for-linux-v2-windows.html>
 
-### Enable SSH agent relay (KeePassXC → Windows OpenSSH agent → WSL2)
+### Enable SSH agent relay (Windows OpenSSH agent → WSL2)
 
-KeePassXC adds keys to the Windows OpenSSH agent, and wsl2-ssh-agent exposes that agent to WSL2 as a UNIX socket.
+wsl2-ssh-agent exposes the Windows OpenSSH agent to WSL2 as a UNIX socket.
+The relay does not care how keys get into the agent: load them with KeePassXC or with `ssh-add` (below).
 
 On PowerShell (in Privileged mode):
 
@@ -152,12 +153,18 @@ Set-Service ssh-agent -StartupType Automatic
 Start-Service ssh-agent
 ```
 
-On KeePassXC:
+Load keys into the agent, either:
 
-* Settings → SSH Agent
-  * Enable SSH Agent integration
-  * Use OpenSSH (not Pageant)
-* For each key entry: SSH Agent → Add key to agent when database is opened/unlocked
+* With KeePassXC, which adds the keys while the database is unlocked:
+  * Settings → SSH Agent
+    * Enable SSH Agent integration
+    * Use OpenSSH (not Pageant)
+  * For each key entry: SSH Agent → Add key to agent when database is opened/unlocked
+* With `ssh-add` on Windows (not in Privileged mode). The agent keeps the keys in the registry (`HKCU\Software\OpenSSH\Agent\Keys`) across reboots:
+
+  ```powershell
+  ssh-add $env:USERPROFILE\.ssh\<key>
+  ```
 
 On WSL2:
 
@@ -174,7 +181,7 @@ Skip root (zshenv is read by root shells too, e.g. scheduled `wsl --user root ..
 ```bash
 sudo tee -a /etc/zsh/zshenv <<'EOF'
 
-# wsl2-ssh-agent: bridge to Windows OpenSSH agent (KeePassXC-managed keys)
+# wsl2-ssh-agent: bridge to Windows OpenSSH agent
 if [[ $EUID -ne 0 && -z "$SSH_AUTH_SOCK" && -x /usr/local/bin/wsl2-ssh-agent ]]; then
   eval "$(/usr/local/bin/wsl2-ssh-agent)"
 fi

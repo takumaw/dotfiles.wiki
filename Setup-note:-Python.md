@@ -33,6 +33,24 @@ export SSL_CERT_FILE=/etc/pki/ca-trust/extracted/pem/tls-ca-bundle.pem
 export REQUESTS_CA_BUNDLE=/etc/pki/ca-trust/extracted/pem/tls-ca-bundle.pem
 ```
 
+### uv system-wide configuration
+
+For machines behind a TLS-intercepting proxy.
+uv merges `/etc/uv/uv.toml` with the user's `~/.config/uv/uv.toml`; the user's file wins on conflicts.
+
+```bash
+sudo mkdir -p /etc/uv
+sudo tee /etc/uv/uv.toml <<'EOF'
+# Trust the OS certificate store, which holds the proxy's CA.
+system-certs = true
+# Fetch credentials for private indexes with the keyring CLI.
+keyring-provider = "subprocess"
+EOF
+```
+
+uv also honors `SSL_CERT_FILE` (above), but only in processes that inherit it from the shell.
+The config file applies however uv is started.
+
 ### Global sitecustomize.py
 
 ```
@@ -117,6 +135,12 @@ EOF
 ```
 
 ## User configuration
+### uv user configuration
+
+`install.sh` links `~/.config/uv/uv.toml` to `Python/uv.toml` in this repository.
+uv has no include, so put machine-specific settings in `/etc/uv/uv.toml` instead (see above).
+Declare private indexes per project (`[[tool.uv.index]]` with `explicit = true`) or per tool (`uv tool install --index`), not here: a non-explicit global index takes priority over PyPI in every project, and a project that needs an index should declare it so that everyone resolves the same way.
+
 ### Make IPython always apply local dotenv
 
 Create `~/.ipython/profile_default/startup/10-dotenv.py` with following content:

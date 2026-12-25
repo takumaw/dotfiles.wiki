@@ -78,7 +78,7 @@ See also:
 
 ### WSL2 workarounds
 
-Enable systemd:
+Docker Engine needs systemd. The default WSL2 setup in [[Setup note: Microsoft Windows]] keeps it off, so turn it on only when running Docker Engine:
 
 ```bash
 sudo tee /etc/wsl.conf <<'EOF'
@@ -128,14 +128,13 @@ See:
 
 ### WSL2 workarounds
 
-Mount / as recursively shared:
+Podman runs without systemd (cgroupfs, events in a file), but needs `/` mounted as recursively shared.
+The `/etc/wsl.conf` in [[Setup note: Microsoft Windows]] already does this:
 
-```bash
-sudo tee /etc/wsl.conf <<'EOF'
+```ini
 [boot]
-systemd=true
+systemd=false
 command=mount --make-rshared /
-EOF
 ```
 
 See:

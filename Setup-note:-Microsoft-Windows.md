@@ -47,17 +47,55 @@ See:
 wsl --update
 ```
 
+### Configure WSL2
+
+On Windows, `%USERPROFILE%\.wslconfig`:
+
+```ini
+[wsl2]
+autoProxy=false
+
+[experimental]
+sparseVhd=true
+hostAddressLoopback=true
+```
+
+`hostAddressLoopback` only takes effect in mirrored networking mode; it is kept so that switching to mirrored mode needs no further change.
+
+In the distribution, `/etc/wsl.conf` (systemd is off; mounting `/` as recursively shared is for Podman):
+
+```bash
+sudo tee /etc/wsl.conf <<'EOF'
+[boot]
+systemd=false
+command=mount --make-rshared /
+
+[automount]
+options="umask=022"
+EOF
+```
+
+Then run `wsl --shutdown` on Windows to apply both.
+
+See:
+
+* <https://learn.microsoft.com/ja-jp/windows/wsl/wsl-config>
+
 ### Enable WSL tweaks
 
 For Ubuntu:
 
 ```bash
+# unattended-upgrades never runs without systemd; upgrade by hand instead
 sudo apt purge -y \
   landscape-client \
   landscape-common \
   snapd \
-  ubuntu-pro-client
+  ubuntu-pro-client \
+  unattended-upgrades
 ```
+
+Only if systemd is enabled:
 
 ```bash
 sudo systemctl disable --now unattended-upgrades.service

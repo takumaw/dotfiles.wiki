@@ -4,6 +4,16 @@ Python setup note
 Python setup
 ------------------------------------------------------------------------
 
+### System Python
+
+```bash
+# Debian-like: keep the metapackage, not just python3.X-venv, so that `python3 -m venv`
+# keeps working after the default Python moves to a new minor version.
+sudo apt install -y python3-venv
+```
+
+Use libraries with `uv run --with PKG` instead of installing them into the system Python.
+
 ### uv installation
 
 See:
@@ -16,6 +26,13 @@ See:
 uv tool install ruff
 uv tool install keyring
 uv tool install hatch
+```
+
+To update uv itself and every tool:
+
+```bash
+uv self update
+uv tool upgrade --all
 ```
 
 ## Global configuration

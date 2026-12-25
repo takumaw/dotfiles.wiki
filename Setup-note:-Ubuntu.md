@@ -169,7 +169,8 @@ sudo apt install -y \
 
 ```bash
 # Configure TeX Live to use Noto fonts as default
-sudo kanji-config-updmap-sys noto
+# (fonts-noto-cjk provides the family as noto-otc; there is no plain noto family)
+sudo kanji-config-updmap-sys noto-otc
 ```
 
 ### Media processing
@@ -294,6 +295,7 @@ sudo apt install -y \
 ```bash
 # Build the kernel
 sudo apt install -y \
+  bc \
   bison \
   dwarves \
   flex \
@@ -336,6 +338,8 @@ See also:
 sudo apt install -y rustup
 rustup default stable
 ```
+
+rustup replaces Ubuntu's rustc and cargo packages if they are installed.
 
 See:
 

@@ -137,6 +137,17 @@ systemd=false
 command=mount --make-rshared /
 ```
 
+A storage created while systemd was on remembers `/run/user/<uid>` as its run root, and podman then fails with `mkdir /run/user/<uid>: permission denied`.
+Reset it (this deletes all images, containers and volumes); `podman system reset` needs the old directory to open its database:
+
+```bash
+sudo install -d -o "$(id -u)" -g "$(id -g)" -m 700 "/run/user/$(id -u)"
+podman system reset --force
+sudo rm -rf "/run/user/$(id -u)"
+```
+
+The new storage keeps its run root under `$XDG_RUNTIME_DIR`, which WSLg provides.
+
 See:
 
 * <https://github.com/microsoft/WSL/issues/7477>

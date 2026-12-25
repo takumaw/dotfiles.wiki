@@ -4,12 +4,18 @@ Google Chrome setup note
 Google Chrome setup
 ------------------------------------------------------------------------
 
+### Trust local CAs (for TLS-intercepting proxies)
+
+On Linux, Chrome ignores the system trust store and reads only its own root store and the user's NSS database (`~/.pki/nssdb`).
+Behind a TLS-intercepting (MITM) proxy, after placing its CAs under `/usr/local/share/ca-certificates/` (see [[Setup note: Ubuntu]]), import them into the NSS database too.
+
 ```bash
 sudo apt-get install -y libnss3-tools
 ```
 
 ```bash
-tee -a "${HOME}/load-local-cas-into-nssdb.sh" << 'EOF' >/dev/null
+mkdir -p "${HOME}/.local/bin"
+tee "${HOME}/.local/bin/load-local-cas-into-nssdb.sh" << 'EOF' >/dev/null
 #!/usr/bin/env bash
 #
 # Import every CA certificate under /usr/local/share/ca-certificates/ into the
@@ -111,8 +117,14 @@ certutil -d "sql:$NSSDB" -L
 echo
 echo "Fully quit Chrome (pkill chrome) and restart it for changes to take effect."
 EOF
-chmod +x "${HOME}/load-local-cas-into-nssdb.sh"
+chmod +x "${HOME}/.local/bin/load-local-cas-into-nssdb.sh"
 ```
+
+```bash
+load-local-cas-into-nssdb.sh
+```
+
+Run it again whenever the CAs under `/usr/local/share/ca-certificates/` change.
 
 Extensions
 ------------------------------------------------------------------------

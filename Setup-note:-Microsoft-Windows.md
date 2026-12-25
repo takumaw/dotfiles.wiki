@@ -86,18 +86,6 @@ See:
 For Ubuntu:
 
 ```bash
-# unattended-upgrades never runs without systemd; upgrade by hand instead
-sudo apt purge -y \
-  landscape-client \
-  landscape-common \
-  snapd \
-  ubuntu-pro-client \
-  unattended-upgrades
-```
-
-Only if systemd is enabled:
-
-```bash
 sudo systemctl disable --now unattended-upgrades.service
 sudo systemctl disable --now apt-daily.timer apt-daily-upgrade.timer
 sudo systemctl mask apt-daily.service apt-daily-upgrade.service
@@ -105,6 +93,8 @@ sudo systemctl mask --now packagekit.service
 sudo systemctl disable --now motd-news.timer motd-news.service
 sudo systemctl disable --now apport.service apport-autoreport.timer
 sudo systemctl mask e2scrub_reap.service e2scrub_all.timer
+sudo systemctl mask --now snapd.service snapd.socket snapd.seeded.service
+sudo systemctl disable --now landscape-client.service
 ```
 
 ```bash

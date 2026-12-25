@@ -31,6 +31,15 @@ sudo apt install -y vim zsh
 sudo apt install -y apt-file apt-utils aptitude
 ```
 
+### Enable Japanese language support (optional)
+
+```bash
+sudo apt install -y \
+  language-pack-ja \
+  manpages-ja \
+  manpages-ja-dev
+```
+
 ### Enable automatic updates
 
 ```bash
@@ -124,8 +133,8 @@ sudo apt install -y \
   help2man \
   jq \
   pandoc \
+  python3-sphinx \
   qpdf \
-  sphinx-doc \
   yq
 ```
 
@@ -133,9 +142,11 @@ sudo apt install -y \
 sudo apt install -y \
   fonts-ipafont \
   fonts-ipaexfont \
-  fonts-morisawa-bizud \
+  fonts-morisawa-bizud-gothic \
+  fonts-morisawa-bizud-mincho \
   fonts-noto \
   fonts-noto-cjk \
+  fonts-noto-cjk-extra \
   texlive-full
 ```
 
@@ -149,8 +160,12 @@ sudo kanji-config-updmap-sys noto
 ```bash
 sudo apt install -y \
   ffmpeg \
-  imagemagick
+  imagemagick \
+  inkscape \
+  librsvg2-bin
 ```
+
+For converting SVG, prefer `rsvg-convert` (librsvg2-bin) to Inkscape.
 
 ### Networking
 
@@ -172,7 +187,6 @@ sudo apt install -y \
 ### Automation
  
 ```bash
-sudo apt-add-repository -y --update ppa:ansible/ansible
 sudo apt install -y ansible
 ```
 
@@ -187,6 +201,7 @@ sudo add-apt-repository -y --update ppa:git-core/ppa
 sudo apt install -y \
   git \
   git-delta \
+  git-email \
   git-extras \
   git-filter-repo \
   git-lfs \
@@ -235,9 +250,15 @@ sudo apt install -y \
 ```bash
 sudo apt install -y \
   clang-format \
+  clangd \
   gdb \
   strace \
   valgrind
+```
+
+```bash
+# Cross-compile small Windows helpers (e.g. shims that call into WSL)
+sudo apt install -y gcc-mingw-w64-x86-64-win32
 ```
 
 ### Kernel-specific
@@ -251,6 +272,18 @@ sudo apt install -y \
   sysstat \
   systemtap \
   trace-cmd
+```
+
+```bash
+# Build the kernel
+sudo apt install -y \
+  bison \
+  dwarves \
+  flex \
+  libelf-dev \
+  libncurses-dev \
+  libssl-dev \
+  zstd
 ```
 
 ### Python-specific
@@ -271,11 +304,21 @@ See:
 sudo apt install -y golang
 ```
 
+```bash
+go install golang.org/x/tools/gopls@latest
+go install github.com/golangci/golangci-lint/v2/cmd/golangci-lint@latest
+```
+
 See also:
 
 * <https://go.dev/doc/install>
 
 ### Rust-specific
+
+```bash
+sudo apt install -y rustup
+rustup default stable
+```
 
 See:
 

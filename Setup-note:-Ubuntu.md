@@ -102,6 +102,23 @@ sudo systemctl enable --now cockpit
 sudo apt install -y fail2ban logwatch
 ```
 
+### Disable phased updates
+
+Ubuntu rolls some updates out to a growing share of machines over several days, and apt holds them back until then.
+Take them right away:
+
+```bash
+sudo tee /etc/apt/apt.conf.d/99-phased-updates <<'EOF'
+// Take phased updates right away instead of waiting for the rollout.
+APT::Get::Always-Include-Phased-Updates "true";
+Update-Manager::Always-Include-Phased-Updates "true";
+EOF
+```
+
+See:
+
+* <https://ubuntu.com/server/docs/explanation/software/about-apt-upgrade-and-phased-updates/>
+
 ### Refresh apt packages
 
 ```bash
